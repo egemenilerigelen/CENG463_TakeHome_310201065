@@ -1100,10 +1100,32 @@ Report & \disclosuretext{Begin the report using the completed, audited experimen
 \end{tabular}
 \end{table}
 \clearpage
-\section{References and Reproducibility Appendix}
+\section{References and reproducibility appendix}
+
+\paragraph{Reproduce the study.}
+The \href{https://github.com/egemenilerigelen/CENG463_TakeHome_310201065}{project repository}
+contains the Python code, UCI source archives, fixed partitions, and
+saved results. Section~\ref{sec:scheme} gives the tuning grids, validation
+schemes, and environment. The primary seed is 463.
+
+From the repository root in a fresh development copy, use Python 3.9.6
+to set up the environment and regenerate the fixed partitions. Tectonic
+builds the report from the supplied tables and figures.
+{\small
+\begin{verbatim}
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+bash run_stage1.sh
+tectonic report.tex
+\end{verbatim}
+}
+The \href{https://github.com/egemenilerigelen/CENG463_TakeHome_310201065/blob/main/README.md\#reproduction-and-verification}{reproduction guide}
+gives the complete Q1--Q5 command sequence and the checks for both
+preserved final evaluations.
+
 \begingroup
-% Use the standard bibliography heading at subsection level here.
-\renewcommand{\section}[2]{\subsection{#2}}
+% Keep the bibliography within Section 9 without a second section number.
+\renewcommand{\section}[2]{\subsection*{#2}}
 \begin{thebibliography}{9}
 \bibitem{uci-student}
 Realinho, V., Vieira Martins, M., Machado, J., and Baptista, L. (2021).
@@ -1130,24 +1152,6 @@ Pedregosa, F., et al. (2011). Scikit-learn: Machine Learning in Python.
 \url{https://jmlr.org/papers/v12/pedregosa11a.html}
 \end{thebibliography}
 \endgroup
-
-\subsection{Repository Link and Reproduction Commands}
-\begin{itemize}
-\item \textbf{GitHub repository.}\\
-\url{https://github.com/egemenilerigelen/CENG463_TakeHome_310201065}
-
-\item \textbf{Environment setup.} Use Python 3.9.6.\\
-\texttt{python3 -m venv .venv}\\
-\texttt{.venv/bin/python -m pip install -r requirements.txt}
-
-\item \textbf{Execution order.} In a fresh development copy, run
-\mbox{\texttt{bash run\_stage1.sh}}, then follow the Q1--Q5 sequence in the
-\href{https://github.com/egemenilerigelen/CENG463_TakeHome_310201065/blob/main/README.md\#reproduction-and-verification}{README reproduction guide}.
-The seed is 463. Section~\ref{sec:scheme} lists the validation schemes,
-tuning grids, and environment. Build the PDF with
-\mbox{\texttt{tectonic report.tex}}. The guide includes commands to verify the
-two preserved final runs.
-\end{itemize}
 
 \clearpage
 \appendix
