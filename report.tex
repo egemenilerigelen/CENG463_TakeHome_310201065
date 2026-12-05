@@ -1129,124 +1129,39 @@ Pedregosa, F., et al. (2011). Scikit-learn: Machine Learning in Python.
 \appendix
 \section{Reproduction commands and configuration}
 
-\paragraph{Code and data.}
-The source code and recorded results are available in the
-\href{https://github.com/egemenilerigelen/CENG463_TakeHome_310201065}{GitHub repository}.
-The UCI source archives, licenses, and SHA-256 records are listed in
-\path{data/raw/SOURCES.json}.
-Both datasets are licensed under CC BY 4.0.
-Source archives were retained as received. Parsing, partitioning, and
-model preprocessing create the derived artifacts.
+\paragraph{Code, data, and settings.}
+The \href{https://github.com/egemenilerigelen/CENG463_TakeHome_310201065}{GitHub repository}
+includes the archived inputs and results. Its
+\href{https://github.com/egemenilerigelen/CENG463_TakeHome_310201065/blob/main/README.md\#reproduction-and-verification}{README reproduction guide}
+lists all Q1--Q5 commands, timing replays, report asset generation, and
+numerical diagnostics. Section~\ref{sec:scheme} records the seed,
+validation schemes, grids, and software environment. The original
+UCI archives are licensed under CC BY 4.0. Their source URLs, licenses,
+and SHA-256 records are in \path{data/raw/SOURCES.json}.
 
-\paragraph{Development reproduction.}
-From the project root in a fresh copy, run the following in order.
-\path{run_stage1.sh} verifies the original data and writes processed
-data, audit files, and fixed split metadata under \path{outputs/}.
-Subsequent commands write to the matching question directories.
-The shared environment and grid definitions are given in Section~\ref{sec:scheme}.
+\paragraph{Quick start.}
+Run from the project root. Use a fresh development copy to regenerate
+the fixed partitions with \path{run_stage1.sh}. Tectonic can compile
+the report directly from the saved figures and table sources.
 {\small
 \begin{verbatim}
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 bash run_stage1.sh
-
-p=.venv/bin/python
-$p scripts/check_preprocessing.py
-$p scripts/q1d_leakage_demo.py
-$p scripts/q2a_baselines.py
-$p scripts/q2b_tuning.py
-$p scripts/q2c_validation.py
-$p scripts/q2d_class_weight.py
-$p scripts/q2e_error_analysis.py
-
-$p scripts/q3a_data_audit.py
-$p scripts/q3b_baselines.py
-$p scripts/q3c_tree_depth.py
-$p scripts/q3d_regularization.py
-$p scripts/q3e_validation.py
-
-$p scripts/q4a_baselines.py
-$p scripts/q4b_tree_tuning.py
-$p scripts/q4c_random_forest.py
-$p scripts/q4d_boosting.py
-$p scripts/q4e_validation_importance.py
-
-$p scripts/q5a_finalists.py
-$p scripts/q5b_robustness.py
-$p scripts/q5c_bootstrap.py
-$p scripts/q5d_selection.py
-\end{verbatim}
-}
-For the recorded Q5(d) decision, keep the original timings. Verify the
-scoring without new fits by using the following command from the copy
-containing the recorded Q5 tables.
-{\small
-\begin{verbatim}
-$p scripts/q5d_selection.py --from-timing outputs/q5d \
-  --out-dir outputs/q5d_rescore
-\end{verbatim}
-}
-For the extra robustness definition, replace the robustness criterion
-by the reverse min--max score of clean Macro-F1 minus the mean
-corrupted Macro-F1. Reapply each weight vector in
-\path{outputs/q5d/q5d_scenarios.csv} to the adjusted criterion
-and the other four saved Q5(d) scores.
-
-\paragraph{Preserved final runs.}
-The canonical test evidence is in \path{outputs/q5e_final/}
-and \path{outputs/q3_final/}. The candidate settings, source hashes
-and rules are in \path{outputs/q5e/q5e_frozen_manifest.json}
-and \path{outputs/q3/q3_frozen_manifest.json}. The recorded
-commands below document the completed runs. The final mode requires
-the hash-bound frozen inputs and an unused canonical output directory.
-The reports can be reproduced directly from the saved test predictions.
-Keep the frozen sources and final output directories with the report,
-since regenerated development logs and timings can have different bytes.
-{\small
-\begin{verbatim}
-# Recorded commands for the two one-time final evaluations
-$p scripts/q5e_final.py --mode final --confirm-final-test
-$p scripts/q3_final.py --mode final --confirm-final-test
-
-# Inspect completed concrete outputs without an additional fit
-$p scripts/q3_final.py --verify outputs/q3_final
-\end{verbatim}
-}
-For either task, use the recorded fit membership and test predictions to
-verify partition separation, candidate counts, and reported metrics.
-Read the student test probabilities with pandas
-\texttt{float\_precision="round\_trip"} when recomputing AUC.
-The outer SHA-256 records are in
-\path{outputs/q5e_final_run/q5e_final_outputs.sha256} and
-\path{outputs/q3_final_hashes/q3_final_sha256.txt}.
-The student rehearsal used training and validation students, while
-the concrete rehearsal used synthetic groups.
-
-\paragraph{Numerical diagnostics.}
-Some dense matrix operations emitted \texttt{matmul} runtime warnings
-on macOS arm64, including 360 LR warnings in the student test and
-12 warnings in the concrete final linear fits or predictions. The
-saved results were finite and passed metric and output checks.
-A sparse Q1(d) check reproduced all class predictions. Independent
-development checks used direct products for linear predictions and
-a Cholesky solution for Ridge, with maximum differences of order
-\(10^{-14}\) MPa in Q3(b) predictions and \(10^{-13}\) in Ridge
-coefficients. Student LR uses the fixed tolerance \(10^{-4}\);
-a tighter-tolerance check changed one of 885 validation decisions.
-This check did not enter model selection.
-
-\paragraph{Report build.}
-The two table generators read saved results. The Q2--Q5 table
-generator also writes a SHA-256 inventory of the source CSVs.
-The experiment plots are embedded directly from their saved PDFs.
-The report was compiled with Tectonic.
-{\small
-\begin{verbatim}
-$p scripts/q1e_report_assets.py
-$p scripts/report_assets_q2q5.py
-tectonic --outdir report_assets \
-  report_assets/q1e_protocol_diagram.tex
 tectonic report.tex
+\end{verbatim}
+}
+
+\paragraph{Verify the preserved final runs.}
+The final directories are \path{outputs/q5e_final/} and
+\path{outputs/q3_final/}. The freeze manifests in \path{outputs/q5e/}
+and \path{outputs/q3/} document the settings, selection rules, and
+source hashes. Use the saved fit memberships and predictions to verify
+the results. The commands below inspect the preserved files.
+{\small
+\begin{verbatim}
+.venv/bin/python scripts/q3_final.py --verify outputs/q3_final
+(cd outputs && shasum -a 256 -c q5e_final_run/q5e_final_outputs.sha256)
 \end{verbatim}
 }
 
