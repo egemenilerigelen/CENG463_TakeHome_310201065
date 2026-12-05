@@ -1099,7 +1099,11 @@ Report & \disclosuretext{Begin the report using the completed, audited experimen
 \bottomrule
 \end{tabular}
 \end{table}
-\FloatBarrier
+\clearpage
+\section{References and Reproducibility Appendix}
+\begingroup
+% Use the standard bibliography heading at subsection level here.
+\renewcommand{\section}[2]{\subsection{#2}}
 \begin{thebibliography}{9}
 \bibitem{uci-student}
 Realinho, V., Vieira Martins, M., Machado, J., and Baptista, L. (2021).
@@ -1125,47 +1129,28 @@ Pedregosa, F., et al. (2011). Scikit-learn: Machine Learning in Python.
 \emph{Journal of Machine Learning Research}, 12, 2825--2830.
 \url{https://jmlr.org/papers/v12/pedregosa11a.html}
 \end{thebibliography}
+\endgroup
 
-\appendix
-\section{Reproduction commands and configuration}
+\subsection{Repository Link and Reproduction Commands}
+\begin{itemize}
+\item \textbf{GitHub repository.}\\
+\url{https://github.com/egemenilerigelen/CENG463_TakeHome_310201065}
 
-\paragraph{Code, data, and settings.}
-The \href{https://github.com/egemenilerigelen/CENG463_TakeHome_310201065}{GitHub repository}
-includes the archived inputs and results. Its
-\href{https://github.com/egemenilerigelen/CENG463_TakeHome_310201065/blob/main/README.md\#reproduction-and-verification}{README reproduction guide}
-lists all Q1--Q5 commands, timing replays, report asset generation, and
-numerical diagnostics. Section~\ref{sec:scheme} records the seed,
-validation schemes, grids, and software environment. The original
-UCI archives are licensed under CC BY 4.0. Their source URLs, licenses,
-and SHA-256 records are in \path{data/raw/SOURCES.json}.
+\item \textbf{Environment setup.} Use Python 3.9.6.\\
+\texttt{python3 -m venv .venv}\\
+\texttt{.venv/bin/python -m pip install -r requirements.txt}
 
-\paragraph{Quick start.}
-Run from the project root. Use a fresh development copy to regenerate
-the fixed partitions with \path{run_stage1.sh}. Tectonic can compile
-the report directly from the saved figures and table sources.
-{\small
-\begin{verbatim}
-python3 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-bash run_stage1.sh
-tectonic report.tex
-\end{verbatim}
-}
-
-\paragraph{Verify the preserved final runs.}
-The final directories are \path{outputs/q5e_final/} and
-\path{outputs/q3_final/}. The freeze manifests in \path{outputs/q5e/}
-and \path{outputs/q3/} document the settings, selection rules, and
-source hashes. Use the saved fit memberships and predictions to verify
-the results. The commands below inspect the preserved files.
-{\small
-\begin{verbatim}
-.venv/bin/python scripts/q3_final.py --verify outputs/q3_final
-(cd outputs && shasum -a 256 -c q5e_final_run/q5e_final_outputs.sha256)
-\end{verbatim}
-}
+\item \textbf{Execution order.} In a fresh development copy, run
+\mbox{\texttt{bash run\_stage1.sh}}, then follow the Q1--Q5 sequence in the
+\href{https://github.com/egemenilerigelen/CENG463_TakeHome_310201065/blob/main/README.md\#reproduction-and-verification}{README reproduction guide}.
+The seed is 463. Section~\ref{sec:scheme} lists the validation schemes,
+tuning grids, and environment. Build the PDF with
+\mbox{\texttt{tectonic report.tex}}. The guide includes commands to verify the
+two preserved final runs.
+\end{itemize}
 
 \clearpage
+\appendix
 \section{Detailed classification and selection results}
 \setcounter{totalnumber}{5}
 \setcounter{topnumber}{5}
