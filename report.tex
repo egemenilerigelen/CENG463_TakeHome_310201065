@@ -22,9 +22,12 @@
 \DeclareFontShape{OMS}{cmsy}{m}{n}{<->cmsy10}{}
 \usepackage[hidelinks]{hyperref}
 
-\title{CENG 463 Machine Learning Take-Home Midterm}
-\author{\normalsize Egemen \.{I}lerigelen}
-\date{}
+% Title page. Set \showidfalse to omit the student ID (public repository copy).
+\newif\ifshowid
+\showidfalse
+\hypersetup{%
+  pdftitle={CENG 463 Machine Learning Take-Home Midterm Examination Report},
+  pdfauthor={Egemen \.{I}lerigelen}}
 
 \input{report_assets/results_tables.tex}
 \makeatletter
@@ -49,8 +52,41 @@
 \newcommand{\disclosuretext}[1]{{\raggedright #1\par}}
 
 \begin{document}
-\maketitle
-\vspace{-2em}
+\pagenumbering{roman}
+\begin{titlepage}
+\centering
+\vspace*{12mm}
+{\large\bfseries \.{I}ZM\.{I}R INSTITUTE OF TECHNOLOGY\par}
+\vspace{2mm}
+{\large Department of Computer Engineering\par}
+\vspace{30mm}
+\rule{\linewidth}{1.2pt}\par
+\vspace{7mm}
+{\Large\bfseries CENG 463 -- Machine Learning\par}
+\vspace{5mm}
+{\LARGE\bfseries Take-Home Midterm Examination Report\par}
+\vspace{7mm}
+{\large\itshape Leakage-Controlled Student Outcome Classification and\\
+Concrete Compressive Strength Regression\par}
+\vspace{7mm}
+\rule{\linewidth}{1.2pt}\par
+\vspace{32mm}
+{\renewcommand{\arraystretch}{1.45}%
+\large
+\begin{tabular}{@{}r@{\hspace{1.2em}}l@{}}
+\textbf{Prepared by} & Egemen \.{I}lerigelen \\
+\ifshowid\textbf{Student ID} & 310201065 \\\fi
+\textbf{Instructor} & Prof.\ Dr.\ Aytu\u{g} Onan \\
+\textbf{Term} & Fall 2026--2027 \\
+\end{tabular}\par}
+\vfill
+{\small Code, data, and saved outputs:\\
+\url{https://github.com/egemenilerigelen/CENG463_TakeHome_310201065}\par}
+\vspace{6mm}
+{\large December 2026\par}
+\vspace*{6mm}
+\end{titlepage}
+\pagenumbering{arabic}
 
 \section{Introduction, research questions, and datasets}
 
