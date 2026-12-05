@@ -1,0 +1,11 @@
+condition,fold,n_fit,n_eval,scaler_n_samples_seen,lr_n_iter,convergence_warnings,blas_runtime_warnings,numerics_match_blas_free,max_abs_coef,classes,n_model_inputs,n_raw_inputs
+VALID,0,2123,531,2123,92,0,594,True,2.140369970041237,Dropout;Enrolled;Graduate,193,24
+VALID,1,2123,531,2123,102,0,660,True,1.9345661706774293,Dropout;Enrolled;Graduate,203,24
+VALID,2,2123,531,2123,97,0,666,True,2.028984373529902,Dropout;Enrolled;Graduate,199,24
+VALID,3,2123,531,2123,93,0,648,True,2.0713866610315663,Dropout;Enrolled;Graduate,200,24
+VALID,4,2124,530,2124,94,0,624,True,2.0853787039646856,Dropout;Enrolled;Graduate,205,24
+INVALID_SEM2,0,2123,531,2123,98,0,636,True,1.9145916099567657,Dropout;Enrolled;Graduate,199,30
+INVALID_SEM2,1,2123,531,2123,107,0,696,True,2.0689502550579357,Dropout;Enrolled;Graduate,209,30
+INVALID_SEM2,2,2123,531,2123,98,0,624,True,2.114699818781632,Dropout;Enrolled;Graduate,205,30
+INVALID_SEM2,3,2123,531,2123,102,0,684,True,2.1904094255538396,Dropout;Enrolled;Graduate,206,30
+INVALID_SEM2,4,2124,530,2124,93,0,612,True,1.9331390438604485,Dropout;Enrolled;Graduate,211,30

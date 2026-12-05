@@ -1,0 +1,177 @@
+candidate_id,check,pass,source,detail
+membership,"membership: header is row_id,split,cv_fold,Target",True,outputs/splits/student_splits.csv,"row_id,split,cv_fold,Target"
+membership,membership: row_id unique (checked before any merge),True,outputs/splits/student_splits.csv,0 duplicates
+membership,"membership: split values in {train, val, test}",True,outputs/splits/student_splits.csv,"['test', 'train', 'val']"
+membership,membership: Target parsed one-to-one for every train row_id,True,outputs/splits/student_splits.csv,train=2654 targets=2654
+membership,"membership: 2,654 train rows",True,outputs/splits/student_splits.csv,2654
+membership,"membership: train folds are 0..4, no -1",True,outputs/splits/student_splits.csv,"[0, 1, 2, 3, 4]"
+membership,membership: train/val/test row_ids disjoint,True,outputs/splits/student_splits.csv,val=885 test=885
+membership,membership: train Target inside class order,True,outputs/splits/student_splits.csv,"['Dropout', 'Enrolled', 'Graduate']"
+lr_C0.1_cwbalanced,selection: candidate_id matches task table,True,outputs/q2b/q2b_selected.json,lr_C0.1_cwbalanced
+lr_C0.1_cwbalanced,selection: C = 0.1,True,outputs/q2b/q2b_selected.json,0.1
+lr_C0.1_cwbalanced,selection: class_weight = balanced,True,outputs/q2b/q2b_selected.json,balanced
+lr_C0.1_cwbalanced,oof: required columns present,True,outputs/q2b/q2b_oof_predictions.csv,[]
+lr_C0.1_cwbalanced,"oof: 2,654 rows",True,outputs/q2b/q2b_oof_predictions.csv,2654
+lr_C0.1_cwbalanced,oof: row_id unique,True,outputs/q2b/q2b_oof_predictions.csv,0
+lr_C0.1_cwbalanced,oof: row_id set equals train split,True,outputs/q2b/q2b_oof_predictions.csv,missing=0 extra=0
+lr_C0.1_cwbalanced,oof: zero overlap with validation,True,outputs/q2b/q2b_oof_predictions.csv,0
+lr_C0.1_cwbalanced,oof: zero overlap with test,True,outputs/q2b/q2b_oof_predictions.csv,0
+lr_C0.1_cwbalanced,oof: cv_fold equals saved fold for every row,True,outputs/q2b/q2b_oof_predictions.csv,0
+lr_C0.1_cwbalanced,oof: y_true equals saved train Target,True,outputs/q2b/q2b_oof_predictions.csv,0
+lr_C0.1_cwbalanced,oof: y_pred inside class order,True,outputs/q2b/q2b_oof_predictions.csv,"['Dropout', 'Enrolled', 'Graduate']"
+lr_C0.1_cwbalanced,fold scores: exactly folds 0..4,True,outputs/q2b/q2b_grid_fold_scores.csv,"[0, 1, 2, 3, 4]"
+lr_C0.1_cwbalanced,fold 0: Macro-F1 and Accuracy match source,True,outputs/q2b/q2b_grid_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+lr_C0.1_cwbalanced,fold 1: Macro-F1 and Accuracy match source,True,outputs/q2b/q2b_grid_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+lr_C0.1_cwbalanced,fold 2: Macro-F1 and Accuracy match source,True,outputs/q2b/q2b_grid_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+lr_C0.1_cwbalanced,fold 3: Macro-F1 and Accuracy match source,True,outputs/q2b/q2b_grid_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+lr_C0.1_cwbalanced,fold 4: Macro-F1 and Accuracy match source,True,outputs/q2b/q2b_grid_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+lr_C0.1_cwbalanced,summary: Macro-F1 mean matches selection JSON,True,outputs/q2b/q2b_selected.json,|d|=0.0e+00
+lr_C0.1_cwbalanced,summary: Macro-F1 SD matches selection JSON,True,outputs/q2b/q2b_selected.json,|d|=0.0e+00
+lr_C0.1_cwbalanced,summary: Accuracy mean matches selection JSON,True,outputs/q2b/q2b_selected.json,|d|=0.0e+00
+lr_C0.1_cwbalanced,summary: Accuracy SD matches selection JSON,True,outputs/q2b/q2b_selected.json,|d|=0.0e+00
+gnb_vs1e-03_raw,selection: candidate_id matches task table,True,outputs/q2b/q2b_selected.json,gnb_vs1e-03_raw
+gnb_vs1e-03_raw,selection: var_smoothing = 0.001,True,outputs/q2b/q2b_selected.json,0.001
+gnb_vs1e-03_raw,selection: representation = raw,True,outputs/q2b/q2b_selected.json,raw
+gnb_vs1e-03_raw,oof: required columns present,True,outputs/q2b/q2b_oof_predictions.csv,[]
+gnb_vs1e-03_raw,"oof: 2,654 rows",True,outputs/q2b/q2b_oof_predictions.csv,2654
+gnb_vs1e-03_raw,oof: row_id unique,True,outputs/q2b/q2b_oof_predictions.csv,0
+gnb_vs1e-03_raw,oof: row_id set equals train split,True,outputs/q2b/q2b_oof_predictions.csv,missing=0 extra=0
+gnb_vs1e-03_raw,oof: zero overlap with validation,True,outputs/q2b/q2b_oof_predictions.csv,0
+gnb_vs1e-03_raw,oof: zero overlap with test,True,outputs/q2b/q2b_oof_predictions.csv,0
+gnb_vs1e-03_raw,oof: cv_fold equals saved fold for every row,True,outputs/q2b/q2b_oof_predictions.csv,0
+gnb_vs1e-03_raw,oof: y_true equals saved train Target,True,outputs/q2b/q2b_oof_predictions.csv,0
+gnb_vs1e-03_raw,oof: y_pred inside class order,True,outputs/q2b/q2b_oof_predictions.csv,"['Dropout', 'Enrolled', 'Graduate']"
+gnb_vs1e-03_raw,fold scores: exactly folds 0..4,True,outputs/q2b/q2b_grid_fold_scores.csv,"[0, 1, 2, 3, 4]"
+gnb_vs1e-03_raw,fold 0: Macro-F1 and Accuracy match source,True,outputs/q2b/q2b_grid_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+gnb_vs1e-03_raw,fold 1: Macro-F1 and Accuracy match source,True,outputs/q2b/q2b_grid_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+gnb_vs1e-03_raw,fold 2: Macro-F1 and Accuracy match source,True,outputs/q2b/q2b_grid_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+gnb_vs1e-03_raw,fold 3: Macro-F1 and Accuracy match source,True,outputs/q2b/q2b_grid_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+gnb_vs1e-03_raw,fold 4: Macro-F1 and Accuracy match source,True,outputs/q2b/q2b_grid_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+gnb_vs1e-03_raw,summary: Macro-F1 mean matches selection JSON,True,outputs/q2b/q2b_selected.json,|d|=0.0e+00
+gnb_vs1e-03_raw,summary: Macro-F1 SD matches selection JSON,True,outputs/q2b/q2b_selected.json,|d|=0.0e+00
+gnb_vs1e-03_raw,summary: Accuracy mean matches selection JSON,True,outputs/q2b/q2b_selected.json,|d|=0.0e+00
+gnb_vs1e-03_raw,summary: Accuracy SD matches selection JSON,True,outputs/q2b/q2b_selected.json,|d|=0.0e+00
+knn_k9_uniform_b0.5,selection: candidate_id matches task table,True,outputs/q2b/q2b_selected.json,knn_k9_uniform_b0.5
+knn_k9_uniform_b0.5,selection: n_neighbors = 9,True,outputs/q2b/q2b_selected.json,9.0
+knn_k9_uniform_b0.5,selection: weights = uniform,True,outputs/q2b/q2b_selected.json,uniform
+knn_k9_uniform_b0.5,selection: block_weight = 0.5,True,outputs/q2b/q2b_selected.json,0.5
+knn_k9_uniform_b0.5,oof: required columns present,True,outputs/q2b/q2b_oof_predictions.csv,[]
+knn_k9_uniform_b0.5,"oof: 2,654 rows",True,outputs/q2b/q2b_oof_predictions.csv,2654
+knn_k9_uniform_b0.5,oof: row_id unique,True,outputs/q2b/q2b_oof_predictions.csv,0
+knn_k9_uniform_b0.5,oof: row_id set equals train split,True,outputs/q2b/q2b_oof_predictions.csv,missing=0 extra=0
+knn_k9_uniform_b0.5,oof: zero overlap with validation,True,outputs/q2b/q2b_oof_predictions.csv,0
+knn_k9_uniform_b0.5,oof: zero overlap with test,True,outputs/q2b/q2b_oof_predictions.csv,0
+knn_k9_uniform_b0.5,oof: cv_fold equals saved fold for every row,True,outputs/q2b/q2b_oof_predictions.csv,0
+knn_k9_uniform_b0.5,oof: y_true equals saved train Target,True,outputs/q2b/q2b_oof_predictions.csv,0
+knn_k9_uniform_b0.5,oof: y_pred inside class order,True,outputs/q2b/q2b_oof_predictions.csv,"['Dropout', 'Enrolled', 'Graduate']"
+knn_k9_uniform_b0.5,fold scores: exactly folds 0..4,True,outputs/q2b/q2b_grid_fold_scores.csv,"[0, 1, 2, 3, 4]"
+knn_k9_uniform_b0.5,fold 0: Macro-F1 and Accuracy match source,True,outputs/q2b/q2b_grid_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+knn_k9_uniform_b0.5,fold 1: Macro-F1 and Accuracy match source,True,outputs/q2b/q2b_grid_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+knn_k9_uniform_b0.5,fold 2: Macro-F1 and Accuracy match source,True,outputs/q2b/q2b_grid_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+knn_k9_uniform_b0.5,fold 3: Macro-F1 and Accuracy match source,True,outputs/q2b/q2b_grid_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+knn_k9_uniform_b0.5,fold 4: Macro-F1 and Accuracy match source,True,outputs/q2b/q2b_grid_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+knn_k9_uniform_b0.5,summary: Macro-F1 mean matches selection JSON,True,outputs/q2b/q2b_selected.json,|d|=0.0e+00
+knn_k9_uniform_b0.5,summary: Macro-F1 SD matches selection JSON,True,outputs/q2b/q2b_selected.json,|d|=0.0e+00
+knn_k9_uniform_b0.5,summary: Accuracy mean matches selection JSON,True,outputs/q2b/q2b_selected.json,|d|=0.0e+00
+knn_k9_uniform_b0.5,summary: Accuracy SD matches selection JSON,True,outputs/q2b/q2b_selected.json,|d|=0.0e+00
+dt_gini_d12_leaf15_ccp0.0005,selection: candidate_id matches task table,True,outputs/q4b/q4b_selection.json,dt_gini_d12_leaf15_ccp0.0005
+dt_gini_d12_leaf15_ccp0.0005,selection: criterion = gini,True,outputs/q4b/q4b_selection.json,gini
+dt_gini_d12_leaf15_ccp0.0005,selection: max_depth = 12,True,outputs/q4b/q4b_selection.json,12
+dt_gini_d12_leaf15_ccp0.0005,selection: min_samples_leaf = 15,True,outputs/q4b/q4b_selection.json,15
+dt_gini_d12_leaf15_ccp0.0005,selection: ccp_alpha = 0.0005,True,outputs/q4b/q4b_selection.json,0.0005
+dt_gini_d12_leaf15_ccp0.0005,oof: required columns present,True,outputs/q4b/q4b_oof_predictions.csv,missing=[]
+dt_gini_d12_leaf15_ccp0.0005,"oof: 2,654 rows",True,outputs/q4b/q4b_oof_predictions.csv,2654
+dt_gini_d12_leaf15_ccp0.0005,oof: row_id unique,True,outputs/q4b/q4b_oof_predictions.csv,0
+dt_gini_d12_leaf15_ccp0.0005,oof: row_id set equals train split,True,outputs/q4b/q4b_oof_predictions.csv,missing=0 extra=0
+dt_gini_d12_leaf15_ccp0.0005,oof: zero overlap with validation,True,outputs/q4b/q4b_oof_predictions.csv,0
+dt_gini_d12_leaf15_ccp0.0005,oof: zero overlap with test,True,outputs/q4b/q4b_oof_predictions.csv,0
+dt_gini_d12_leaf15_ccp0.0005,oof: cv_fold equals saved fold for every row,True,outputs/q4b/q4b_oof_predictions.csv,0
+dt_gini_d12_leaf15_ccp0.0005,oof: y_true equals saved train Target,True,outputs/q4b/q4b_oof_predictions.csv,0
+dt_gini_d12_leaf15_ccp0.0005,oof: y_pred inside class order,True,outputs/q4b/q4b_oof_predictions.csv,"['Dropout', 'Enrolled', 'Graduate']"
+dt_gini_d12_leaf15_ccp0.0005,fold scores: exactly folds 0..4,True,outputs/q4b/q4b_fold_scores.csv,"[0, 1, 2, 3, 4]"
+dt_gini_d12_leaf15_ccp0.0005,fold scores: n_eval equals saved fold size,True,outputs/q4b/q4b_fold_scores.csv,"[531, 531, 531, 531, 530]"
+dt_gini_d12_leaf15_ccp0.0005,fold 0: Macro-F1 and Accuracy match source,True,outputs/q4b/q4b_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+dt_gini_d12_leaf15_ccp0.0005,fold 1: Macro-F1 and Accuracy match source,True,outputs/q4b/q4b_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+dt_gini_d12_leaf15_ccp0.0005,fold 2: Macro-F1 and Accuracy match source,True,outputs/q4b/q4b_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+dt_gini_d12_leaf15_ccp0.0005,fold 3: Macro-F1 and Accuracy match source,True,outputs/q4b/q4b_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+dt_gini_d12_leaf15_ccp0.0005,fold 4: Macro-F1 and Accuracy match source,True,outputs/q4b/q4b_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+dt_gini_d12_leaf15_ccp0.0005,summary: Macro-F1 mean matches selection JSON,True,outputs/q4b/q4b_selection.json,|d|=0.0e+00
+dt_gini_d12_leaf15_ccp0.0005,summary: Macro-F1 SD matches selection JSON,True,outputs/q4b/q4b_selection.json,|d|=0.0e+00
+dt_gini_d12_leaf15_ccp0.0005,summary: Accuracy mean matches selection JSON,True,outputs/q4b/q4b_selection.json,|d|=0.0e+00
+dt_gini_d12_leaf15_ccp0.0005,summary: Accuracy SD matches selection JSON,True,outputs/q4b/q4b_selection.json,|d|=0.0e+00
+rf_n100_d12_mf1.0,selection: candidate_id matches task table,True,outputs/q4c/q4c_selection_frozen.json,rf_n100_d12_mf1.0
+rf_n100_d12_mf1.0,selection: n_estimators = 100,True,outputs/q4c/q4c_selection_frozen.json,100
+rf_n100_d12_mf1.0,selection: max_depth = 12,True,outputs/q4c/q4c_selection_frozen.json,12
+rf_n100_d12_mf1.0,selection: max_features = 1.0,True,outputs/q4c/q4c_selection_frozen.json,1.0
+rf_n100_d12_mf1.0,selection: file is the frozen selection,True,outputs/q4c/q4c_selection_frozen.json,Q4(c) Random Forest grid on the 5 saved train folds (frozen before validation)
+rf_n100_d12_mf1.0,oof: required columns present,True,outputs/q4c/q4c_oof_predictions.csv,missing=[]
+rf_n100_d12_mf1.0,"oof: 2,654 rows",True,outputs/q4c/q4c_oof_predictions.csv,2654
+rf_n100_d12_mf1.0,oof: row_id unique,True,outputs/q4c/q4c_oof_predictions.csv,0
+rf_n100_d12_mf1.0,oof: row_id set equals train split,True,outputs/q4c/q4c_oof_predictions.csv,missing=0 extra=0
+rf_n100_d12_mf1.0,oof: zero overlap with validation,True,outputs/q4c/q4c_oof_predictions.csv,0
+rf_n100_d12_mf1.0,oof: zero overlap with test,True,outputs/q4c/q4c_oof_predictions.csv,0
+rf_n100_d12_mf1.0,oof: cv_fold equals saved fold for every row,True,outputs/q4c/q4c_oof_predictions.csv,0
+rf_n100_d12_mf1.0,oof: y_true equals saved train Target,True,outputs/q4c/q4c_oof_predictions.csv,0
+rf_n100_d12_mf1.0,oof: y_pred inside class order,True,outputs/q4c/q4c_oof_predictions.csv,"['Dropout', 'Enrolled', 'Graduate']"
+rf_n100_d12_mf1.0,fold scores: exactly folds 0..4,True,outputs/q4c/q4c_fold_scores.csv,"[0, 1, 2, 3, 4]"
+rf_n100_d12_mf1.0,fold scores: n_eval equals saved fold size,True,outputs/q4c/q4c_fold_scores.csv,"[531, 531, 531, 531, 530]"
+rf_n100_d12_mf1.0,fold 0: Macro-F1 and Accuracy match source,True,outputs/q4c/q4c_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+rf_n100_d12_mf1.0,fold 1: Macro-F1 and Accuracy match source,True,outputs/q4c/q4c_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+rf_n100_d12_mf1.0,fold 2: Macro-F1 and Accuracy match source,True,outputs/q4c/q4c_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+rf_n100_d12_mf1.0,fold 3: Macro-F1 and Accuracy match source,True,outputs/q4c/q4c_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+rf_n100_d12_mf1.0,fold 4: Macro-F1 and Accuracy match source,True,outputs/q4c/q4c_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+rf_n100_d12_mf1.0,summary: Macro-F1 mean matches selection JSON,True,outputs/q4c/q4c_selection_frozen.json,|d|=0.0e+00
+rf_n100_d12_mf1.0,summary: Macro-F1 SD matches selection JSON,True,outputs/q4c/q4c_selection_frozen.json,|d|=0.0e+00
+rf_n100_d12_mf1.0,summary: Accuracy mean matches selection JSON,True,outputs/q4c/q4c_selection_frozen.json,|d|=0.0e+00
+rf_n100_d12_mf1.0,summary: Accuracy SD matches selection JSON,True,outputs/q4c/q4c_selection_frozen.json,|d|=0.0e+00
+ada_n200_lr1,selection: candidate_id matches task table,True,outputs/q4d/q4d_selection_frozen.json,ada_n200_lr1
+ada_n200_lr1,selection: n_estimators = 200,True,outputs/q4d/q4d_selection_frozen.json,200
+ada_n200_lr1,selection: learning_rate = 1.0,True,outputs/q4d/q4d_selection_frozen.json,1.0
+ada_n200_lr1,selection: file is the frozen selection,True,outputs/q4d/q4d_selection_frozen.json,Q4(d) AdaBoost and Gradient Boosting n_estimators x learning_rate on the 5 saved train folds
+ada_n200_lr1,oof: required columns present (role mandatory),True,outputs/q4d/q4d_oof_predictions.csv,missing=[]
+ada_n200_lr1,"oof: 2,654 rows",True,outputs/q4d/q4d_oof_predictions.csv,2654
+ada_n200_lr1,oof: row_id unique,True,outputs/q4d/q4d_oof_predictions.csv,0
+ada_n200_lr1,oof: row_id set equals train split,True,outputs/q4d/q4d_oof_predictions.csv,missing=0 extra=0
+ada_n200_lr1,oof: zero overlap with validation,True,outputs/q4d/q4d_oof_predictions.csv,0
+ada_n200_lr1,oof: zero overlap with test,True,outputs/q4d/q4d_oof_predictions.csv,0
+ada_n200_lr1,oof: cv_fold equals saved fold for every row,True,outputs/q4d/q4d_oof_predictions.csv,0
+ada_n200_lr1,oof: y_true equals saved train Target,True,outputs/q4d/q4d_oof_predictions.csv,0
+ada_n200_lr1,oof: y_pred inside class order,True,outputs/q4d/q4d_oof_predictions.csv,"['Dropout', 'Enrolled', 'Graduate']"
+ada_n200_lr1,oof: role == selected on every row,True,outputs/q4d/q4d_oof_predictions.csv,non-selected rows=0 values=['selected']
+ada_n200_lr1,fold scores: exactly folds 0..4,True,outputs/q4d/q4d_fold_scores.csv,"[0, 1, 2, 3, 4]"
+ada_n200_lr1,fold scores: n_eval equals saved fold size,True,outputs/q4d/q4d_fold_scores.csv,"[531, 531, 531, 531, 530]"
+ada_n200_lr1,fold 0: Macro-F1 and Accuracy match source,True,outputs/q4d/q4d_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+ada_n200_lr1,fold 1: Macro-F1 and Accuracy match source,True,outputs/q4d/q4d_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+ada_n200_lr1,fold 2: Macro-F1 and Accuracy match source,True,outputs/q4d/q4d_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+ada_n200_lr1,fold 3: Macro-F1 and Accuracy match source,True,outputs/q4d/q4d_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+ada_n200_lr1,fold 4: Macro-F1 and Accuracy match source,True,outputs/q4d/q4d_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+ada_n200_lr1,summary: Macro-F1 mean matches selection JSON,True,outputs/q4d/q4d_selection_frozen.json,|d|=0.0e+00
+ada_n200_lr1,summary: Macro-F1 SD matches selection JSON,True,outputs/q4d/q4d_selection_frozen.json,|d|=0.0e+00
+ada_n200_lr1,summary: Accuracy mean matches selection JSON,True,outputs/q4d/q4d_selection_frozen.json,|d|=0.0e+00
+ada_n200_lr1,summary: Accuracy SD matches selection JSON,True,outputs/q4d/q4d_selection_frozen.json,|d|=0.0e+00
+gb_n200_lr0.1,selection: candidate_id matches task table,True,outputs/q4d/q4d_selection_frozen.json,gb_n200_lr0.1
+gb_n200_lr0.1,selection: n_estimators = 200,True,outputs/q4d/q4d_selection_frozen.json,200
+gb_n200_lr0.1,selection: learning_rate = 0.1,True,outputs/q4d/q4d_selection_frozen.json,0.1
+gb_n200_lr0.1,selection: file is the frozen selection,True,outputs/q4d/q4d_selection_frozen.json,Q4(d) AdaBoost and Gradient Boosting n_estimators x learning_rate on the 5 saved train folds
+gb_n200_lr0.1,oof: required columns present (role mandatory),True,outputs/q4d/q4d_oof_predictions.csv,missing=[]
+gb_n200_lr0.1,"oof: 2,654 rows",True,outputs/q4d/q4d_oof_predictions.csv,2654
+gb_n200_lr0.1,oof: row_id unique,True,outputs/q4d/q4d_oof_predictions.csv,0
+gb_n200_lr0.1,oof: row_id set equals train split,True,outputs/q4d/q4d_oof_predictions.csv,missing=0 extra=0
+gb_n200_lr0.1,oof: zero overlap with validation,True,outputs/q4d/q4d_oof_predictions.csv,0
+gb_n200_lr0.1,oof: zero overlap with test,True,outputs/q4d/q4d_oof_predictions.csv,0
+gb_n200_lr0.1,oof: cv_fold equals saved fold for every row,True,outputs/q4d/q4d_oof_predictions.csv,0
+gb_n200_lr0.1,oof: y_true equals saved train Target,True,outputs/q4d/q4d_oof_predictions.csv,0
+gb_n200_lr0.1,oof: y_pred inside class order,True,outputs/q4d/q4d_oof_predictions.csv,"['Dropout', 'Enrolled', 'Graduate']"
+gb_n200_lr0.1,oof: role == selected on every row,True,outputs/q4d/q4d_oof_predictions.csv,non-selected rows=0 values=['selected']
+gb_n200_lr0.1,fold scores: exactly folds 0..4,True,outputs/q4d/q4d_fold_scores.csv,"[0, 1, 2, 3, 4]"
+gb_n200_lr0.1,fold scores: n_eval equals saved fold size,True,outputs/q4d/q4d_fold_scores.csv,"[531, 531, 531, 531, 530]"
+gb_n200_lr0.1,fold 0: Macro-F1 and Accuracy match source,True,outputs/q4d/q4d_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+gb_n200_lr0.1,fold 1: Macro-F1 and Accuracy match source,True,outputs/q4d/q4d_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+gb_n200_lr0.1,fold 2: Macro-F1 and Accuracy match source,True,outputs/q4d/q4d_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+gb_n200_lr0.1,fold 3: Macro-F1 and Accuracy match source,True,outputs/q4d/q4d_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+gb_n200_lr0.1,fold 4: Macro-F1 and Accuracy match source,True,outputs/q4d/q4d_fold_scores.csv,|dF1|=0.0e+00 |dAcc|=0.0e+00
+gb_n200_lr0.1,summary: Macro-F1 mean matches selection JSON,True,outputs/q4d/q4d_selection_frozen.json,|d|=0.0e+00
+gb_n200_lr0.1,summary: Macro-F1 SD matches selection JSON,True,outputs/q4d/q4d_selection_frozen.json,|d|=0.0e+00
+gb_n200_lr0.1,summary: Accuracy mean matches selection JSON,True,outputs/q4d/q4d_selection_frozen.json,|d|=0.0e+00
+gb_n200_lr0.1,summary: Accuracy SD matches selection JSON,True,outputs/q4d/q4d_selection_frozen.json,|d|=0.0e+00
+,all 7 candidates share identical row_id -> cv_fold assignment,True,,each matched the saved membership

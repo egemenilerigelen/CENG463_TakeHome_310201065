@@ -1,0 +1,19 @@
+check,pass,detail
+"independent loader: 2,654 train + 885 validation rows, no test row",True,
+independent 24-input list == config.FEATURES_MAIN (as a set),True,
+independent pipeline reproduces Q2(c) validation predictions,True,mismatches=0
+independent probabilities match Q2(c) (|dp| < 1e-9),True,max |dp|=4.4e-16
+284 errors; pair counts 68/39/28/43/39/67,True,"[68, 39, 28, 43, 39, 67]"
+independent selection == the 12 saved examples (same order),True,"[4263, 4091, 2918, 856, 1727, 3335, 3098, 1633, 3275, 684, 1185, 2280]"
+smallest selected margin is strictly positive (no exact probability tie decided by class order),True,min margin=1.33e-04
+"independent top-3 fields == saved Q2(e) top-3 for both baselines (train mean, zero)",True,
+"doc claim: D->G median approved 6, grade 13.2 (13.167)",True,
+doc claim: D->G 34/39 ratio >= 0.8,True,
+doc claim: D->D zero-approved 63.3%,True,
+"doc claim: E->D median approved 2.5, zero-approved 35.7%",True,
+doc claim: G->D enrolled==0: 12 (30.8%),True,
+"doc claim: eval medians: D->E 10, E->E 11, G->E 10; D->D 6, G->G 7",True,
+doc claim: saved cell profiles n == independent counts,True,
+"Q2(b) selected logreg candidate is lr_C0.1_cwbalanced (C=0.1, balanced)",True,
+"saved OOF rows == independently loaded train rows (2,654 unique row_ids)",True,
+"enrolled==0 train rows: OOF prediction present, raw Target == OOF y_true, split cv_fold == OOF fold (0-4)",True,n=108

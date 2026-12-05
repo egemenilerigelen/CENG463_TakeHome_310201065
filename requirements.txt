@@ -1,0 +1,9 @@
+# Python 3.9.6 (macOS system python, venv). Versions used for the experiments.
+numpy==2.0.2
+pandas==2.3.3
+scikit-learn==1.6.1
+scipy==1.13.1
+joblib==1.5.3
+xlrd==2.0.2
+matplotlib==3.9.4
+threadpoolctl==3.7.0

@@ -1,0 +1,9 @@
+{
+  "reserved_at": "2026-12-05T00:11:48",
+  "frozen_manifest": {
+    "path": "outputs/q5e/q5e_frozen_manifest.json",
+    "sha256": "58301195c3aea56cd589b1d5593d69c50ed85171f6e03423d8e47c94e22f6f5c"
+  },
+  "script_sha256": "94357631d95d2df20d1c86308de49fc165b2bc1948aa100ca0232057ee979a9e",
+  "note": "single final pass; this directory is never reused"
+}

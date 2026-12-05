@@ -1,0 +1,21 @@
+check,pass,detail
+"membership file has only the 5 membership columns; row_id 0..1029 unique, one-to-one with raw",True,n=1030
+target column strength_mpa is the raw 'compressive strength (MPa)' column,True,"'Concrete compressive strength(MPa, megapascals)'"
+analysis frame = 618 train rows (validation/test feature values not used),True,
+train: no missing and no non-finite cell in the 8 inputs and the target,True,missing=0 nonfinite=0
+train: no negative values; zeros only in components (age and strength > 0),True,
+every same-mix-same-age cell lies in one split_group (repeats stay on one side),True,
+histogram bins cover all 618 target values,True,
+"correlation tables: 28 input pairs, 8 input-target values, all finite, symmetric matrix",True,
+outlier flags == per-field counts; flagged rows kept (frame still 618 rows),True,
+partition rows 618/206/206 and split groups 188/64/63 (315 total) as documented,True,"{'train': 618, 'val': 206, 'test': 206}"
+split_group and mix_group intersections between train/val/test are all zero,True,
+every mix_group lies inside exactly one split_group,True,
+validation and test rows carry cv_fold == -1; train rows cv_fold in 0..4,True,
+make_concrete_scaler() returns an unfitted step,True,
+fold sizes 129/124/115/115/135 as documented; fit + cv_val = 618 per fold,True,"[129, 124, 115, 115, 135]"
+"fit vs CV-validation: split_group, mix_group and row intersections are zero in all 5 folds",True,
+fit and CV-validation rows are train rows only,True,
+CV coverage: each of the 618 train rows is CV-validated exactly once (618/618),True,
+scaler n_samples_seen_ == fit rows; mean_ and var_ (ddof=0) == direct fit-row statistics,True,"max |mean diff|=0.0e+00, max rel var diff=0.0e+00"
+"scaler uses exactly the 8 inputs (row_id, groups, split, fold, target dropped); CV transform == manual",True,

@@ -1,0 +1,265 @@
+profile,fold,check,pass,detail
+all,-1,feature list is FEATURES_MAIN (24 columns),True,24
+all,-1,no 2nd-semester / ambiguous / id / label column in inputs,True,
+all,-1,"block sizes numeric+ordinal 10, nominal 9, binary 5",True,"{'numeric': 10, 'nominal': 9, 'binary': 5}"
+all,-1,raw training features contain no NaN (only stress copies do),True,
+all,-1,UNSEEN_CODE absent from every training nominal column,True,
+all,0,fit and eval rows disjoint,True,
+all,0,fit/eval rows all from train split,True,
+all,1,fit and eval rows disjoint,True,
+all,1,fit/eval rows all from train split,True,
+all,2,fit and eval rows disjoint,True,
+all,2,fit/eval rows all from train split,True,
+all,3,fit and eval rows disjoint,True,
+all,3,fit/eval rows all from train split,True,
+all,4,fit and eval rows disjoint,True,
+all,4,fit/eval rows all from train split,True,
+all,-1,eval folds partition the train split,True,2654
+scaled,-1,"clone() of Pipeline([('prep', ct)]) keeps params",True,
+tree,-1,"clone() of Pipeline([('prep', ct)]) keeps params",True,
+gnb,-1,"clone() of Pipeline([('prep', ct)]) keeps params",True,
+scaled,0,fit transform finite and column count stable,True,
+scaled,0,transformer sees exactly the 24 main inputs,True,24
+scaled,0,numeric medians == fit-row medians,True,cols differing from all-train median=1/10
+scaled,0,"scaler mean/var == fit-row mean/var, n_samples_seen == n_fit",True,max|mean_fit-mean_alltrain|=0.1267
+scaled,0,control: scaler mean differs from all-train mean,True,
+scaled,0,nominal most-frequent == fit-row modes,True,
+scaled,0,one-hot categories == codes seen in fit rows,True,train codes absent from fit rows (unknown at eval)=18
+scaled,0,binary most-frequent == fit-row modes,True,
+scaled,0,negative control: fit on fit+eval rows is detected by the stats check,True,
+scaled,0,"clean eval transform finite, n_cols == n_feature_names",True,"(531, 193)"
+scaled,0,"scaled numeric inverts to raw values (zeros kept, not imputed)",True,raw zeros=1164
+scaled,0,binary output == raw 0/1,True,
+scaled,0,A: output finite,True,n_nonfinite=0
+scaled,0,A: same column count as fit/clean transform,True,193 vs 193
+scaled,0,A: NaN first-semester cells -> fit-row median (scaled if profile scales),True,
+scaled,0,A: untouched numeric columns unchanged,True,
+scaled,0,A: unseen nominal code -> all-zero one-hot rows,True,one-hot cols=178
+scaled,0,A: clean eval rows have exactly 9 or fewer active one-hot cells,True,
+scaled,0,"B: binary NaN -> fit-row mode, output finite, same column count",True,
+scaled,0,fitted statistics unchanged after all transforms,True,
+scaled,1,fit transform finite and column count stable,True,
+scaled,1,transformer sees exactly the 24 main inputs,True,24
+scaled,1,numeric medians == fit-row medians,True,cols differing from all-train median=2/10
+scaled,1,"scaler mean/var == fit-row mean/var, n_samples_seen == n_fit",True,max|mean_fit-mean_alltrain|=0.2
+scaled,1,control: scaler mean differs from all-train mean,True,
+scaled,1,nominal most-frequent == fit-row modes,True,
+scaled,1,one-hot categories == codes seen in fit rows,True,train codes absent from fit rows (unknown at eval)=8
+scaled,1,binary most-frequent == fit-row modes,True,
+scaled,1,negative control: fit on fit+eval rows is detected by the stats check,True,
+scaled,1,"clean eval transform finite, n_cols == n_feature_names",True,"(531, 203)"
+scaled,1,"scaled numeric inverts to raw values (zeros kept, not imputed)",True,raw zeros=1217
+scaled,1,binary output == raw 0/1,True,
+scaled,1,A: output finite,True,n_nonfinite=0
+scaled,1,A: same column count as fit/clean transform,True,203 vs 203
+scaled,1,A: NaN first-semester cells -> fit-row median (scaled if profile scales),True,
+scaled,1,A: untouched numeric columns unchanged,True,
+scaled,1,A: unseen nominal code -> all-zero one-hot rows,True,one-hot cols=188
+scaled,1,A: clean eval rows have exactly 9 or fewer active one-hot cells,True,
+scaled,1,"B: binary NaN -> fit-row mode, output finite, same column count",True,
+scaled,1,fitted statistics unchanged after all transforms,True,
+scaled,2,fit transform finite and column count stable,True,
+scaled,2,transformer sees exactly the 24 main inputs,True,24
+scaled,2,numeric medians == fit-row medians,True,cols differing from all-train median=1/10
+scaled,2,"scaler mean/var == fit-row mean/var, n_samples_seen == n_fit",True,max|mean_fit-mean_alltrain|=0.1018
+scaled,2,control: scaler mean differs from all-train mean,True,
+scaled,2,nominal most-frequent == fit-row modes,True,
+scaled,2,one-hot categories == codes seen in fit rows,True,train codes absent from fit rows (unknown at eval)=12
+scaled,2,binary most-frequent == fit-row modes,True,
+scaled,2,negative control: fit on fit+eval rows is detected by the stats check,True,
+scaled,2,"clean eval transform finite, n_cols == n_feature_names",True,"(531, 199)"
+scaled,2,"scaled numeric inverts to raw values (zeros kept, not imputed)",True,raw zeros=1163
+scaled,2,binary output == raw 0/1,True,
+scaled,2,A: output finite,True,n_nonfinite=0
+scaled,2,A: same column count as fit/clean transform,True,199 vs 199
+scaled,2,A: NaN first-semester cells -> fit-row median (scaled if profile scales),True,
+scaled,2,A: untouched numeric columns unchanged,True,
+scaled,2,A: unseen nominal code -> all-zero one-hot rows,True,one-hot cols=184
+scaled,2,A: clean eval rows have exactly 9 or fewer active one-hot cells,True,
+scaled,2,"B: binary NaN -> fit-row mode, output finite, same column count",True,
+scaled,2,fitted statistics unchanged after all transforms,True,
+scaled,3,fit transform finite and column count stable,True,
+scaled,3,transformer sees exactly the 24 main inputs,True,24
+scaled,3,numeric medians == fit-row medians,True,cols differing from all-train median=1/10
+scaled,3,"scaler mean/var == fit-row mean/var, n_samples_seen == n_fit",True,max|mean_fit-mean_alltrain|=0.1967
+scaled,3,control: scaler mean differs from all-train mean,True,
+scaled,3,nominal most-frequent == fit-row modes,True,
+scaled,3,one-hot categories == codes seen in fit rows,True,train codes absent from fit rows (unknown at eval)=11
+scaled,3,binary most-frequent == fit-row modes,True,
+scaled,3,negative control: fit on fit+eval rows is detected by the stats check,True,
+scaled,3,"clean eval transform finite, n_cols == n_feature_names",True,"(531, 200)"
+scaled,3,"scaled numeric inverts to raw values (zeros kept, not imputed)",True,raw zeros=1199
+scaled,3,binary output == raw 0/1,True,
+scaled,3,A: output finite,True,n_nonfinite=0
+scaled,3,A: same column count as fit/clean transform,True,200 vs 200
+scaled,3,A: NaN first-semester cells -> fit-row median (scaled if profile scales),True,
+scaled,3,A: untouched numeric columns unchanged,True,
+scaled,3,A: unseen nominal code -> all-zero one-hot rows,True,one-hot cols=185
+scaled,3,A: clean eval rows have exactly 9 or fewer active one-hot cells,True,
+scaled,3,"B: binary NaN -> fit-row mode, output finite, same column count",True,
+scaled,3,fitted statistics unchanged after all transforms,True,
+scaled,4,fit transform finite and column count stable,True,
+scaled,4,transformer sees exactly the 24 main inputs,True,24
+scaled,4,numeric medians == fit-row medians,True,cols differing from all-train median=2/10
+scaled,4,"scaler mean/var == fit-row mean/var, n_samples_seen == n_fit",True,max|mean_fit-mean_alltrain|=0.1518
+scaled,4,control: scaler mean differs from all-train mean,True,
+scaled,4,nominal most-frequent == fit-row modes,True,
+scaled,4,one-hot categories == codes seen in fit rows,True,train codes absent from fit rows (unknown at eval)=6
+scaled,4,binary most-frequent == fit-row modes,True,
+scaled,4,negative control: fit on fit+eval rows is detected by the stats check,True,
+scaled,4,"clean eval transform finite, n_cols == n_feature_names",True,"(530, 205)"
+scaled,4,"scaled numeric inverts to raw values (zeros kept, not imputed)",True,raw zeros=1222
+scaled,4,binary output == raw 0/1,True,
+scaled,4,A: output finite,True,n_nonfinite=0
+scaled,4,A: same column count as fit/clean transform,True,205 vs 205
+scaled,4,A: NaN first-semester cells -> fit-row median (scaled if profile scales),True,
+scaled,4,A: untouched numeric columns unchanged,True,
+scaled,4,A: unseen nominal code -> all-zero one-hot rows,True,one-hot cols=190
+scaled,4,A: clean eval rows have exactly 9 or fewer active one-hot cells,True,
+scaled,4,"B: binary NaN -> fit-row mode, output finite, same column count",True,
+scaled,4,fitted statistics unchanged after all transforms,True,
+tree,0,fit transform finite and column count stable,True,
+tree,0,transformer sees exactly the 24 main inputs,True,24
+tree,0,numeric medians == fit-row medians,True,cols differing from all-train median=1/10
+tree,0,nominal most-frequent == fit-row modes,True,
+tree,0,one-hot categories == codes seen in fit rows,True,train codes absent from fit rows (unknown at eval)=18
+tree,0,binary most-frequent == fit-row modes,True,
+tree,0,negative control: fit on fit+eval rows is detected by the stats check,True,
+tree,0,"clean eval transform finite, n_cols == n_feature_names",True,"(531, 193)"
+tree,0,unscaled numeric output == raw values (zeros kept),True,raw zeros=1164
+tree,0,binary output == raw 0/1,True,
+tree,0,A: output finite,True,n_nonfinite=0
+tree,0,A: same column count as fit/clean transform,True,193 vs 193
+tree,0,A: NaN first-semester cells -> fit-row median (scaled if profile scales),True,
+tree,0,A: untouched numeric columns unchanged,True,
+tree,0,A: unseen nominal code -> all-zero one-hot rows,True,one-hot cols=178
+tree,0,A: clean eval rows have exactly 9 or fewer active one-hot cells,True,
+tree,0,"B: binary NaN -> fit-row mode, output finite, same column count",True,
+tree,0,fitted statistics unchanged after all transforms,True,
+tree,1,fit transform finite and column count stable,True,
+tree,1,transformer sees exactly the 24 main inputs,True,24
+tree,1,numeric medians == fit-row medians,True,cols differing from all-train median=2/10
+tree,1,nominal most-frequent == fit-row modes,True,
+tree,1,one-hot categories == codes seen in fit rows,True,train codes absent from fit rows (unknown at eval)=8
+tree,1,binary most-frequent == fit-row modes,True,
+tree,1,negative control: fit on fit+eval rows is detected by the stats check,True,
+tree,1,"clean eval transform finite, n_cols == n_feature_names",True,"(531, 203)"
+tree,1,unscaled numeric output == raw values (zeros kept),True,raw zeros=1217
+tree,1,binary output == raw 0/1,True,
+tree,1,A: output finite,True,n_nonfinite=0
+tree,1,A: same column count as fit/clean transform,True,203 vs 203
+tree,1,A: NaN first-semester cells -> fit-row median (scaled if profile scales),True,
+tree,1,A: untouched numeric columns unchanged,True,
+tree,1,A: unseen nominal code -> all-zero one-hot rows,True,one-hot cols=188
+tree,1,A: clean eval rows have exactly 9 or fewer active one-hot cells,True,
+tree,1,"B: binary NaN -> fit-row mode, output finite, same column count",True,
+tree,1,fitted statistics unchanged after all transforms,True,
+tree,2,fit transform finite and column count stable,True,
+tree,2,transformer sees exactly the 24 main inputs,True,24
+tree,2,numeric medians == fit-row medians,True,cols differing from all-train median=1/10
+tree,2,nominal most-frequent == fit-row modes,True,
+tree,2,one-hot categories == codes seen in fit rows,True,train codes absent from fit rows (unknown at eval)=12
+tree,2,binary most-frequent == fit-row modes,True,
+tree,2,negative control: fit on fit+eval rows is detected by the stats check,True,
+tree,2,"clean eval transform finite, n_cols == n_feature_names",True,"(531, 199)"
+tree,2,unscaled numeric output == raw values (zeros kept),True,raw zeros=1163
+tree,2,binary output == raw 0/1,True,
+tree,2,A: output finite,True,n_nonfinite=0
+tree,2,A: same column count as fit/clean transform,True,199 vs 199
+tree,2,A: NaN first-semester cells -> fit-row median (scaled if profile scales),True,
+tree,2,A: untouched numeric columns unchanged,True,
+tree,2,A: unseen nominal code -> all-zero one-hot rows,True,one-hot cols=184
+tree,2,A: clean eval rows have exactly 9 or fewer active one-hot cells,True,
+tree,2,"B: binary NaN -> fit-row mode, output finite, same column count",True,
+tree,2,fitted statistics unchanged after all transforms,True,
+tree,3,fit transform finite and column count stable,True,
+tree,3,transformer sees exactly the 24 main inputs,True,24
+tree,3,numeric medians == fit-row medians,True,cols differing from all-train median=1/10
+tree,3,nominal most-frequent == fit-row modes,True,
+tree,3,one-hot categories == codes seen in fit rows,True,train codes absent from fit rows (unknown at eval)=11
+tree,3,binary most-frequent == fit-row modes,True,
+tree,3,negative control: fit on fit+eval rows is detected by the stats check,True,
+tree,3,"clean eval transform finite, n_cols == n_feature_names",True,"(531, 200)"
+tree,3,unscaled numeric output == raw values (zeros kept),True,raw zeros=1199
+tree,3,binary output == raw 0/1,True,
+tree,3,A: output finite,True,n_nonfinite=0
+tree,3,A: same column count as fit/clean transform,True,200 vs 200
+tree,3,A: NaN first-semester cells -> fit-row median (scaled if profile scales),True,
+tree,3,A: untouched numeric columns unchanged,True,
+tree,3,A: unseen nominal code -> all-zero one-hot rows,True,one-hot cols=185
+tree,3,A: clean eval rows have exactly 9 or fewer active one-hot cells,True,
+tree,3,"B: binary NaN -> fit-row mode, output finite, same column count",True,
+tree,3,fitted statistics unchanged after all transforms,True,
+tree,4,fit transform finite and column count stable,True,
+tree,4,transformer sees exactly the 24 main inputs,True,24
+tree,4,numeric medians == fit-row medians,True,cols differing from all-train median=2/10
+tree,4,nominal most-frequent == fit-row modes,True,
+tree,4,one-hot categories == codes seen in fit rows,True,train codes absent from fit rows (unknown at eval)=6
+tree,4,binary most-frequent == fit-row modes,True,
+tree,4,negative control: fit on fit+eval rows is detected by the stats check,True,
+tree,4,"clean eval transform finite, n_cols == n_feature_names",True,"(530, 205)"
+tree,4,unscaled numeric output == raw values (zeros kept),True,raw zeros=1222
+tree,4,binary output == raw 0/1,True,
+tree,4,A: output finite,True,n_nonfinite=0
+tree,4,A: same column count as fit/clean transform,True,205 vs 205
+tree,4,A: NaN first-semester cells -> fit-row median (scaled if profile scales),True,
+tree,4,A: untouched numeric columns unchanged,True,
+tree,4,A: unseen nominal code -> all-zero one-hot rows,True,one-hot cols=190
+tree,4,A: clean eval rows have exactly 9 or fewer active one-hot cells,True,
+tree,4,"B: binary NaN -> fit-row mode, output finite, same column count",True,
+tree,4,fitted statistics unchanged after all transforms,True,
+gnb,0,fit transform finite and column count stable,True,
+gnb,0,transformer sees exactly the 24 main inputs,True,24
+gnb,0,numeric medians == fit-row medians,True,cols differing from all-train median=1/10
+gnb,0,negative control: fit on fit+eval rows is detected by the stats check,True,
+gnb,0,"clean eval transform finite, n_cols == n_feature_names",True,"(531, 10)"
+gnb,0,unscaled numeric output == raw values (zeros kept),True,raw zeros=1164
+gnb,0,A: output finite,True,n_nonfinite=0
+gnb,0,A: same column count as fit/clean transform,True,10 vs 10
+gnb,0,A: NaN first-semester cells -> fit-row median (scaled if profile scales),True,
+gnb,0,A: untouched numeric columns unchanged,True,
+gnb,0,fitted statistics unchanged after all transforms,True,
+gnb,1,fit transform finite and column count stable,True,
+gnb,1,transformer sees exactly the 24 main inputs,True,24
+gnb,1,numeric medians == fit-row medians,True,cols differing from all-train median=2/10
+gnb,1,negative control: fit on fit+eval rows is detected by the stats check,True,
+gnb,1,"clean eval transform finite, n_cols == n_feature_names",True,"(531, 10)"
+gnb,1,unscaled numeric output == raw values (zeros kept),True,raw zeros=1217
+gnb,1,A: output finite,True,n_nonfinite=0
+gnb,1,A: same column count as fit/clean transform,True,10 vs 10
+gnb,1,A: NaN first-semester cells -> fit-row median (scaled if profile scales),True,
+gnb,1,A: untouched numeric columns unchanged,True,
+gnb,1,fitted statistics unchanged after all transforms,True,
+gnb,2,fit transform finite and column count stable,True,
+gnb,2,transformer sees exactly the 24 main inputs,True,24
+gnb,2,numeric medians == fit-row medians,True,cols differing from all-train median=1/10
+gnb,2,negative control: fit on fit+eval rows is detected by the stats check,True,
+gnb,2,"clean eval transform finite, n_cols == n_feature_names",True,"(531, 10)"
+gnb,2,unscaled numeric output == raw values (zeros kept),True,raw zeros=1163
+gnb,2,A: output finite,True,n_nonfinite=0
+gnb,2,A: same column count as fit/clean transform,True,10 vs 10
+gnb,2,A: NaN first-semester cells -> fit-row median (scaled if profile scales),True,
+gnb,2,A: untouched numeric columns unchanged,True,
+gnb,2,fitted statistics unchanged after all transforms,True,
+gnb,3,fit transform finite and column count stable,True,
+gnb,3,transformer sees exactly the 24 main inputs,True,24
+gnb,3,numeric medians == fit-row medians,True,cols differing from all-train median=1/10
+gnb,3,negative control: fit on fit+eval rows is detected by the stats check,True,
+gnb,3,"clean eval transform finite, n_cols == n_feature_names",True,"(531, 10)"
+gnb,3,unscaled numeric output == raw values (zeros kept),True,raw zeros=1199
+gnb,3,A: output finite,True,n_nonfinite=0
+gnb,3,A: same column count as fit/clean transform,True,10 vs 10
+gnb,3,A: NaN first-semester cells -> fit-row median (scaled if profile scales),True,
+gnb,3,A: untouched numeric columns unchanged,True,
+gnb,3,fitted statistics unchanged after all transforms,True,
+gnb,4,fit transform finite and column count stable,True,
+gnb,4,transformer sees exactly the 24 main inputs,True,24
+gnb,4,numeric medians == fit-row medians,True,cols differing from all-train median=2/10
+gnb,4,negative control: fit on fit+eval rows is detected by the stats check,True,
+gnb,4,"clean eval transform finite, n_cols == n_feature_names",True,"(530, 10)"
+gnb,4,unscaled numeric output == raw values (zeros kept),True,raw zeros=1222
+gnb,4,A: output finite,True,n_nonfinite=0
+gnb,4,A: same column count as fit/clean transform,True,10 vs 10
+gnb,4,A: NaN first-semester cells -> fit-row median (scaled if profile scales),True,
+gnb,4,A: untouched numeric columns unchanged,True,
+gnb,4,fitted statistics unchanged after all transforms,True,

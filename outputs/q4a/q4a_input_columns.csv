@@ -1,0 +1,41 @@
+column,used,availability,block,reason
+Marital status,True,enrollment,nominal,
+Nacionality,True,enrollment,nominal,
+Displaced,True,enrollment,binary,
+Gender,True,enrollment,binary,
+Age at enrollment,True,enrollment,numeric,
+International,True,enrollment,binary,
+Mother's qualification,True,enrollment,nominal,
+Father's qualification,True,enrollment,nominal,
+Mother's occupation,True,enrollment,nominal,
+Father's occupation,True,enrollment,nominal,
+Educational special needs,True,enrollment,binary,
+Application mode,True,enrollment,nominal,
+Application order,True,enrollment,numeric,
+Course,True,enrollment,nominal,
+Daytime/evening attendance,True,enrollment,binary,
+Previous qualification,True,enrollment,nominal,
+Previous qualification (grade),True,enrollment,numeric,
+Admission grade,True,enrollment,numeric,
+Curricular units 1st sem (credited),True,1st_semester,numeric,
+Curricular units 1st sem (enrolled),True,1st_semester,numeric,
+Curricular units 1st sem (evaluations),True,1st_semester,numeric,
+Curricular units 1st sem (approved),True,1st_semester,numeric,
+Curricular units 1st sem (grade),True,1st_semester,numeric,
+Curricular units 1st sem (without evaluations),True,1st_semester,numeric,
+Curricular units 2nd sem (credited),False,,,2nd semester (after prediction time)
+Curricular units 2nd sem (enrolled),False,,,2nd semester (after prediction time)
+Curricular units 2nd sem (evaluations),False,,,2nd semester (after prediction time)
+Curricular units 2nd sem (approved),False,,,2nd semester (after prediction time)
+Curricular units 2nd sem (grade),False,,,2nd semester (after prediction time)
+Curricular units 2nd sem (without evaluations),False,,,2nd semester (after prediction time)
+Debtor,False,,,"ambiguous reference time (sensitivity only, not used)"
+Tuition fees up to date,False,,,"ambiguous reference time (sensitivity only, not used)"
+Scholarship holder,False,,,"ambiguous reference time (sensitivity only, not used)"
+Unemployment rate,False,,,"ambiguous reference time (sensitivity only, not used)"
+Inflation rate,False,,,"ambiguous reference time (sensitivity only, not used)"
+GDP,False,,,"ambiguous reference time (sensitivity only, not used)"
+Target,False,,,target label
+row_id,False,,,row identifier
+split,False,,,split membership
+cv_fold,False,,,fold membership

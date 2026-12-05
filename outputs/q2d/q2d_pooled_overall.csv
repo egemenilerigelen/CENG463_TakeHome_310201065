@@ -1,0 +1,3 @@
+scope,condition,candidate_id,accuracy,macro_f1,n_correct,n_rows
+pooled_oof_2654,cw_None,lr_C1_cwNone,0.7106254709871892,0.611709553657853,1886,2654
+pooled_oof_2654,cw_balanced,lr_C1_cwbalanced,0.6793519216277317,0.6324384313171209,1803,2654

@@ -1,0 +1,8 @@
+{
+  "mode": "final",
+  "synthetic": false,
+  "reserved_at_utc": "2026-12-04T21:26:21+00:00",
+  "freeze_manifest_sha256": "a3ad5dc2325e183f4e3a49abdf484edadb0bb888de1dc786e943d86c84eb6089",
+  "script_sha256": "b3d7299c7b8f7400f616ee6cf45513d5f1179281b72bc47189794db460e18b51",
+  "real_workbook_opened_before_reservation": false
+}

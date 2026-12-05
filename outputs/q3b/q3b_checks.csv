@@ -1,0 +1,14 @@
+check,pass,detail
+"analysis frame = 618 train rows, no missing/non-finite input or target",True,
+5 folds x 5 models fitted; fit + CV-validation = 618 rows per fold,True,"[129, 124, 115, 115, 135]"
+every fit: split_group and row intersection fit vs CV-validation = 0; all rows from train,True,
+"every model sees exactly the 8 inputs (linear pipelines drop row_id, groups and fold)",True,
+"linear pipelines: scaler learned from the fold's fit rows (n_samples_seen_, mean_)",True,
+"Lasso converged in every fold (no ConvergenceWarning, n_iter_ < max_iter)",True,"n_iter=[50.0, 101.0, 43.0, 53.0, 119.0]"
+no ConvergenceWarning for any model,True,
+all predictions finite; linear predictions == BLAS-free einsum recomputation (despite any matmul RuntimeWarning),True,"runtime warnings by model: {'dummy_mean': 0, 'ols': 6, 'ridge_a1': 6, 'lasso_a0.1': 6, 'tree_d4': 0}; max |diff|=1.4e-14"
+"saved OOF: 618/618 unique train rows per model; cv_fold, split_group and true MPa match membership/raw",True,
+saved OOF predictions round-trip exactly (CSV == in-memory),True,
+Dummy predicts the fold's fit-row target mean for every CV-validation row,True,max |diff|=0.0e+00
+fold MAE / RMSE / R^2 recomputed from the saved OOF file (numpy formulas) == reported,True,max |diff|=0.0e+00
+summary mean / sample SD recomputed from OOF-derived fold scores (5 folds per model),True,

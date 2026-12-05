@@ -1,0 +1,10 @@
+field,role,unit,dtype,n_rows,n_missing,n_nonfinite,n_zero,pct_zero,n_distinct,min,max
+cement,input,kg/m^3,float64,618,0,0,0,0.0,187,102.0,540.0
+slag,input,kg/m^3,float64,618,0,0,268,43.37,123,0.0,359.4
+fly_ash,input,kg/m^3,float64,618,0,0,348,56.31,102,0.0,195.0
+water,input,kg/m^3,float64,618,0,0,0,0.0,145,126.6,237.0
+superplasticizer,input,kg/m^3,float64,618,0,0,235,38.03,108,0.0,32.2
+coarse_agg,input,kg/m^3,float64,618,0,0,0,0.0,186,811.0,1134.3
+fine_agg,input,kg/m^3,float64,618,0,0,0,0.0,208,594.0,992.6
+age_days,input,day,int64,618,0,0,0,0.0,14,1.0,365.0
+strength_mpa,target,MPa,float64,618,0,0,0,0.0,574,3.31982694,82.5992248

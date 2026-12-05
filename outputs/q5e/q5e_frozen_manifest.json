@@ -1,0 +1,331 @@
+{
+  "schema_version": 1,
+  "question": "Q5(e) student classification final evaluation freeze",
+  "frozen_on": "2026-12-04",
+  "decision_stage": "before rehearsal and final test",
+  "selected_candidate_id": "lr_C0.1_cwbalanced",
+  "candidates": [
+    {
+      "model": "logreg",
+      "label": "Logistic Regression",
+      "candidate_id": "lr_C0.1_cwbalanced",
+      "params": {
+        "C": 0.1,
+        "class_weight": "balanced"
+      },
+      "preprocessing": {
+        "profile": "scaled",
+        "description": "scaled profile: numeric+ordinal median impute -> StandardScaler; nominal most-frequent impute -> one-hot (unknown -> all zeros); binary most-frequent impute kept 0/1; fitted on fit rows only",
+        "fixed_estimator": "LogisticRegression(solver='lbfgs', max_iter=2000, random_state=463)"
+      },
+      "frozen_in": "Q2(b)"
+    },
+    {
+      "model": "gnb",
+      "label": "Gaussian Naive Bayes",
+      "candidate_id": "gnb_vs1e-03_raw",
+      "params": {
+        "var_smoothing": 0.001,
+        "representation": "raw"
+      },
+      "preprocessing": {
+        "profile": "gnb",
+        "description": "gnb profile: only the 10 numeric+ordinal inputs, median impute, nothing else (representation 'raw' = no log1p step); fitted on fit rows only",
+        "input_columns": [
+          "Age at enrollment",
+          "Application order",
+          "Previous qualification (grade)",
+          "Admission grade",
+          "Curricular units 1st sem (credited)",
+          "Curricular units 1st sem (enrolled)",
+          "Curricular units 1st sem (evaluations)",
+          "Curricular units 1st sem (approved)",
+          "Curricular units 1st sem (grade)",
+          "Curricular units 1st sem (without evaluations)"
+        ],
+        "fixed_estimator": "GaussianNB"
+      },
+      "frozen_in": "Q2(b)"
+    },
+    {
+      "model": "knn",
+      "label": "k-NN",
+      "candidate_id": "knn_k9_uniform_b0.5",
+      "params": {
+        "n_neighbors": 9,
+        "weights": "uniform",
+        "block_weight": 0.5
+      },
+      "preprocessing": {
+        "profile": "scaled",
+        "description": "scaled profile: numeric+ordinal median impute -> StandardScaler; nominal most-frequent impute -> one-hot (unknown -> all zeros); binary most-frequent impute kept 0/1; fitted on fit rows only; then the transformed nominal+binary columns are multiplied by sqrt(block_weight) so block_weight scales their share of the squared Euclidean distance (numeric block unchanged)",
+        "block_weight_nominal_binary": 0.5,
+        "block_scale_factor_sqrt": 0.7071067811865476,
+        "fixed_estimator": "KNeighborsClassifier(metric='euclidean')"
+      },
+      "frozen_in": "Q2(b)"
+    },
+    {
+      "model": "decision_tree",
+      "label": "Decision Tree",
+      "candidate_id": "dt_gini_d12_leaf15_ccp0.0005",
+      "params": {
+        "criterion": "gini",
+        "max_depth": 12,
+        "min_samples_leaf": 15,
+        "ccp_alpha": 0.0005
+      },
+      "preprocessing": {
+        "profile": "tree",
+        "description": "tree profile: numeric+ordinal median impute (no scaling); nominal most-frequent impute -> one-hot (unknown -> all zeros); binary most-frequent impute kept 0/1; fitted on fit rows only",
+        "fixed_estimator": "DecisionTreeClassifier(class_weight=None, random_state=463), other defaults"
+      },
+      "frozen_in": "Q4(b)"
+    },
+    {
+      "model": "random_forest",
+      "label": "Random Forest",
+      "candidate_id": "rf_n100_d12_mf1.0",
+      "params": {
+        "n_estimators": 100,
+        "max_depth": 12,
+        "max_features": 1.0
+      },
+      "preprocessing": {
+        "profile": "tree",
+        "description": "tree profile: numeric+ordinal median impute (no scaling); nominal most-frequent impute -> one-hot (unknown -> all zeros); binary most-frequent impute kept 0/1; fitted on fit rows only",
+        "fixed_estimator": "RandomForestClassifier(bootstrap=True, max_samples=None, class_weight=None, n_jobs=1, random_state=463), other defaults"
+      },
+      "frozen_in": "Q4(c)"
+    },
+    {
+      "model": "adaboost",
+      "label": "AdaBoost",
+      "candidate_id": "ada_n200_lr1",
+      "params": {
+        "n_estimators": 200,
+        "learning_rate": 1.0
+      },
+      "preprocessing": {
+        "profile": "tree",
+        "description": "tree profile: numeric+ordinal median impute (no scaling); nominal most-frequent impute -> one-hot (unknown -> all zeros); binary most-frequent impute kept 0/1; fitted on fit rows only",
+        "fixed_estimator": "AdaBoostClassifier(random_state=463) defaults: depth-1 stump, algorithm='deprecated' (= SAMME in sklearn 1.6)"
+      },
+      "frozen_in": "Q4(d)"
+    },
+    {
+      "model": "gradient_boosting",
+      "label": "Gradient Boosting",
+      "candidate_id": "gb_n200_lr0.1",
+      "params": {
+        "n_estimators": 200,
+        "learning_rate": 0.1
+      },
+      "preprocessing": {
+        "profile": "tree",
+        "description": "tree profile: numeric+ordinal median impute (no scaling); nominal most-frequent impute -> one-hot (unknown -> all zeros); binary most-frequent impute kept 0/1; fitted on fit rows only",
+        "fixed_estimator": "GradientBoostingClassifier(random_state=463) defaults: loss='log_loss', max_depth=3, subsample=1.0"
+      },
+      "frozen_in": "Q4(d)"
+    }
+  ],
+  "data": {
+    "raw_archive": {
+      "path": "data/raw/uci697_student_dropout.zip",
+      "sha256": "e90e55fd65ec462ae283ebeb2cca409319e3460ed898d8754f62fb35cc83a65d"
+    },
+    "membership": {
+      "path": "outputs/splits/student_splits.csv",
+      "sha256": "b6333eae2973a0357b610db97cc4ba7a1f6fb415e714694150e005ece4e38032"
+    },
+    "split_counts": {
+      "val": 885,
+      "train": 2654,
+      "test": 885
+    },
+    "feature_columns": [
+      "Marital status",
+      "Nacionality",
+      "Displaced",
+      "Gender",
+      "Age at enrollment",
+      "International",
+      "Mother's qualification",
+      "Father's qualification",
+      "Mother's occupation",
+      "Father's occupation",
+      "Educational special needs",
+      "Application mode",
+      "Application order",
+      "Course",
+      "Daytime/evening attendance",
+      "Previous qualification",
+      "Previous qualification (grade)",
+      "Admission grade",
+      "Curricular units 1st sem (credited)",
+      "Curricular units 1st sem (enrolled)",
+      "Curricular units 1st sem (evaluations)",
+      "Curricular units 1st sem (approved)",
+      "Curricular units 1st sem (grade)",
+      "Curricular units 1st sem (without evaluations)"
+    ],
+    "target_column": "Target",
+    "row_identity": "row_id",
+    "class_order": [
+      "Dropout",
+      "Enrolled",
+      "Graduate"
+    ],
+    "seed": 463
+  },
+  "selection_rule": {
+    "decision_source": "outputs/q5d/q5d_manifest.json",
+    "candidate_scope": "all seven Q5(a) candidates",
+    "scenario": "baseline",
+    "weights": {
+      "clean": 0.4,
+      "robustness": 0.25,
+      "interpretability": 0.15,
+      "cost": 0.1,
+      "complexity": 0.1
+    },
+    "criteria": {
+      "clean": {
+        "raw": "Q5(b) level-0 validation Macro-F1",
+        "direction": "higher is better",
+        "normalisation": "min-max over the 7 candidates",
+        "note": "Q5(c) LR - GB +0.0271, 95% CI [-0.0060, +0.0600]; pair-specific, not weighted"
+      },
+      "robustness": {
+        "raw": "mean of Q5(b) 10/25/50 % validation Macro-F1 (equal weights)",
+        "direction": "higher is better",
+        "normalisation": "min-max over the 7 candidates"
+      },
+      "interpretability": {
+        "raw": "ordinal rubric",
+        "values": {
+          "logreg": 1.0,
+          "decision_tree": 1.0,
+          "gnb": 0.75,
+          "knn": 0.5,
+          "random_forest": 0.25,
+          "adaboost": 0.25,
+          "gradient_boosting": 0.25
+        },
+        "normalisation": "used directly"
+      },
+      "cost": {
+        "raw": "median fit seconds (5 fits) and median predict seconds (30 calls, 885 rows)",
+        "direction": "lower time is better",
+        "normalisation": "log(median), inverse min-max per component; cost = mean of the two"
+      },
+      "complexity": {
+        "raw": "1 - 0.5*custom_transform - 0.5*stores_training_samples",
+        "direction": "higher = easier",
+        "normalisation": "used directly",
+        "indicators": "read from the fitted pipelines (FunctionTransformer step; KNeighborsClassifier._fit_X)"
+      },
+      "constant_column_rule": "all seven values equal -> 0.5 for every candidate"
+    },
+    "constant_column_rule": "all seven values equal -> 0.5 for every candidate",
+    "tie_rule": "totals within 1e-12 -> higher clean Macro-F1, then lower median predict time, then alphabetical candidate_id",
+    "selected_weighted_score": 0.9732932660466855,
+    "runner_up_candidate_id": "dt_gini_d12_leaf15_ccp0.0005",
+    "runner_up_weighted_score": 0.6647599975200783,
+    "evaluation_in_base_rule": "saved Q5(b) validation scores, Q5(d) timing and the two ordinal rubrics",
+    "reporting_note_only": "Q5(c) paired LR-GB confidence interval"
+  },
+  "evaluation": {
+    "estimator_factory": "scripts.q5b_robustness.build",
+    "decision_method": "Pipeline.predict",
+    "probability_method": "Pipeline.predict_proba, aligned to class_order",
+    "fits_per_candidate_per_mode": 1,
+    "rehearsal": {
+      "fit_splits": [
+        "train"
+      ],
+      "fit_rows": 2654,
+      "eval_split": "val",
+      "eval_rows": 885,
+      "output_dir": "outputs/q5e_rehearsal",
+      "reference_level_pct": 0
+    },
+    "final": {
+      "fit_splits": [
+        "train",
+        "val"
+      ],
+      "fit_rows": 3539,
+      "eval_split": "test",
+      "eval_rows": 885,
+      "output_dir": "outputs/q5e_final",
+      "evaluation_passes": 1
+    }
+  },
+  "reporting": {
+    "primary_metric": "macro_f1",
+    "overall_metrics": [
+      "macro_f1",
+      "accuracy",
+      "macro_ovr_roc_auc"
+    ],
+    "per_class_metrics": [
+      "precision",
+      "recall",
+      "f1",
+      "support"
+    ],
+    "confusion_matrix": {
+      "rows": "true",
+      "columns": "predicted",
+      "order": [
+        "Dropout",
+        "Enrolled",
+        "Graduate"
+      ]
+    },
+    "zero_division": 0,
+    "auc": {
+      "multi_class": "ovr",
+      "average": "macro",
+      "score_source": "class-order-aligned probabilities"
+    },
+    "candidate_table_order": "Q5(d) baseline rank",
+    "selected_model_flag": "based on this pretest freeze"
+  },
+  "inputs_sha256": {
+    "decision_sources": {
+      "outputs/q5a/q5a_candidate_manifest.json": "4a1ebb1730309d259d5b8efb8aec4b66105fee008daea3a79524676e55bd6b6b",
+      "outputs/q5b/q5b_manifest.json": "9ad9ed158cc82895c701b2ae625e8bf6b0c7b207737cebb00f6d39f5089554c5",
+      "outputs/q5c/q5c_manifest.json": "66ad0604d37670744d51c1aca9b7ccc1e83a4710e19b92b079f9b19b6f84ea68",
+      "outputs/q5d/q5d_manifest.json": "4e0fe05e674278d40a1d9fd319d7cdae23655723a2e0081f142524ae88e57a7a",
+      "outputs/q5d_rescore/q5d_manifest.json": "bc524d5b50b98a5d9f87fd52cc7175bba1670744a2c8c6ed7e21edc7e8527c20",
+      "outputs/q5d/q5d_criteria.csv": "ff006d11a6fc9717a113abec71013f3cdc98628cdc4da3fbdefd70b1958c8cf5",
+      "outputs/q5d/q5d_scenarios.csv": "7b328c92ea3a1c2dd5cc66f54039c291e7cfece09ad910c6beb3c38ce0193dbb",
+      "outputs/q5d/q5d_timing_raw.csv": "242602ae23004c828804e26c617017a3a53d5696bec1675231e3ae8ae5cc3a3f",
+      "outputs/q5d/q5d_timing_summary.csv": "1bcf018c09c40c3151475899391bc6c1553e71caadb95eb6b4e84560a2fd217c",
+      "outputs/q5d/q5d_scenario_rankings.csv": "c11566578a31abf87225492788d77f18f64dc4edaeb6f597ffa3d792fc0b78fd",
+      "outputs/q5b/q5b_scores.csv": "5d4a67b6aeea9021af47f613c6d23f207b3a409da7d20f054c03a90f588ccae6",
+      "outputs/q5c/q5c_summary.json": "88b6c34f2f80672cdc2431bdcecf4317898f7f6ec93b7a49d30c1ed52d9f2cc0"
+    },
+    "candidate_selection_files": {
+      "outputs/q2b/q2b_selected.json": "58f3a2a5b2c81e559fba96cbf913b97bcb67b8a3ee50b221e592700b3c64d4e0",
+      "outputs/q4b/q4b_selection.json": "d0c57bc4e15188eeb2ab02e64aad56531bcee0179d904cabce9a96bdf37eb37a",
+      "outputs/q4c/q4c_selection_frozen.json": "efd50df49942f9fbf2074f8eea94670e141c292125b2a965bb68233e33366979",
+      "outputs/q4d/q4d_selection_frozen.json": "7a8a13db9b93f4eba8c488cb7747bc5aa7bc3470aa008832eecb610251356331"
+    },
+    "rehearsal_reference": {
+      "path": "outputs/q5b/q5b_predictions.csv",
+      "sha256": "9ba4a7f5d6197444b5418ca899f7f981d4645d23b3888a1bfb0300727142defc"
+    },
+    "code": {
+      "ceng463/config.py": "3b316a2a88480b8bf1ab53145334bb6b3b7b8ee054acb24ffa3f29dd92e76256",
+      "ceng463/data.py": "d1dbbde83118157ae37fc546a96f44adbbd32d6ddd135f24c0098f87f474aae3",
+      "ceng463/preprocess.py": "a2ef086a4f6aafaced8bd3b1a04a5ec6579bdcf5e7a53f411d9ab887ed30dfc2",
+      "scripts/q2b_tuning.py": "e0f39bbd9d48f5415b93a78c0aad9cb5d3b89902f35a41ffda949aac45731f83",
+      "scripts/q4e_validation_importance.py": "d46feda9f31f42317da7dba7f36881eaebe907379ee97a6055f4e34c14cadcd4",
+      "scripts/q5b_robustness.py": "abaa1b69e6110a496a51d2b58a058fb07ac197eb7567fbaf1b2fcf14d1b2e23f",
+      "scripts/q5d_selection.py": "883ef77eb4cbe9e4fb3e01045d661711758c4f8459c645a0a7f65fa3a2ac2a49"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+column,count,mean,std,min,1%,25%,50%,75%,99%,max
+Previous qualification (grade),4424.0,132.6133,13.1883,95.0,100.0,125.0,133.1,140.0,170.0,190.0
+Admission grade,4424.0,126.9781,14.482,95.0,99.0,117.9,126.1,134.8,166.831,190.0
+Age at enrollment,4424.0,23.2651,7.5878,17.0,18.0,19.0,20.0,25.0,50.0,70.0
+Curricular units 1st sem (credited),4424.0,0.71,2.3605,0.0,0.0,0.0,0.0,0.0,13.0,20.0
+Curricular units 1st sem (enrolled),4424.0,6.2706,2.4802,0.0,0.0,5.0,6.0,7.0,17.0,26.0
+Curricular units 1st sem (evaluations),4424.0,8.2991,4.1791,0.0,0.0,6.0,8.0,10.0,21.0,45.0
+Curricular units 1st sem (approved),4424.0,4.7066,3.0942,0.0,0.0,3.0,5.0,6.0,15.0,26.0
+Curricular units 1st sem (grade),4424.0,10.6408,4.8437,0.0,0.0,11.0,12.2857,13.4,16.0,18.875
+Curricular units 1st sem (without evaluations),4424.0,0.1377,0.6909,0.0,0.0,0.0,0.0,0.0,3.0,12.0
+Curricular units 2nd sem (credited),4424.0,0.5418,1.9185,0.0,0.0,0.0,0.0,0.0,11.0,19.0
+Curricular units 2nd sem (enrolled),4424.0,6.2321,2.196,0.0,0.0,5.0,6.0,7.0,13.77,23.0
+Curricular units 2nd sem (evaluations),4424.0,8.0633,3.948,0.0,0.0,6.0,8.0,10.0,19.0,33.0
+Curricular units 2nd sem (approved),4424.0,4.4358,3.0148,0.0,0.0,2.0,5.0,6.0,12.0,20.0
+Curricular units 2nd sem (grade),4424.0,10.2302,5.2108,0.0,0.0,10.75,12.2,13.3333,16.0,18.5714
+Curricular units 2nd sem (without evaluations),4424.0,0.1503,0.7538,0.0,0.0,0.0,0.0,0.0,4.0,12.0
+Unemployment rate,4424.0,11.5661,2.6639,7.6,7.6,9.4,11.1,13.9,16.2,16.2
+Inflation rate,4424.0,1.228,1.3827,-0.8,-0.8,0.3,1.4,2.6,3.7,3.7
+GDP,4424.0,0.002,2.2699,-4.06,-4.06,-1.7,0.32,1.79,3.51,3.51
+Application order,4424.0,1.7278,1.3138,0.0,1.0,1.0,1.0,2.0,6.0,9.0

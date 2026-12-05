@@ -1,0 +1,6 @@
+mode,synthetic,model,fit_calls,predict_calls,n_fit,n_evaluate,preprocessing,scaler_n_samples_seen,n_fit_warnings,n_predict_warnings
+final,False,dummy_mean,1,1,824,206,passthrough,,0,0
+final,False,ols,1,1,824,206,standard_scaler_fit_rows_only,824,0,3
+final,False,ridge,1,1,824,206,standard_scaler_fit_rows_only,824,3,3
+final,False,lasso,1,1,824,206,standard_scaler_fit_rows_only,824,0,3
+final,False,tree,1,1,824,206,passthrough,,0,0

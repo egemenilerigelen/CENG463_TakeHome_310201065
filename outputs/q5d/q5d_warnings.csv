@@ -1,0 +1,8 @@
+model,n_warnings_untimed_fit_predict,kinds
+logreg,315,RuntimeWarning: divide by zero encountered in matmul; RuntimeWarning: invalid value encountered in matmul; RuntimeWarning: overflow encountered in matmul
+gnb,0,
+knn,0,
+decision_tree,0,
+random_forest,0,
+adaboost,0,
+gradient_boosting,0,

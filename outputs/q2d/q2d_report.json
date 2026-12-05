@@ -1,0 +1,139 @@
+{
+  "question": "Q2(d) class imbalance: controlled class_weight intervention (LR, C=1)",
+  "conditions": {
+    "cw_None": "lr_C1_cwNone",
+    "cw_balanced": "lr_C1_cwbalanced"
+  },
+  "fixed": "C=1, scaled preprocessing, lbfgs L2, same 5 saved train folds",
+  "source": "outputs/q2b/q2b_oof_predictions.csv (no refit)",
+  "rows_used": "2,654 train OOF predictions; validation and final test not used",
+  "fold_summary": [
+    {
+      "metric": "macro_f1",
+      "quantity": "cw_None",
+      "fold_mean": 0.6116072181042462,
+      "fold_sd_sample": 0.017390715604146775,
+      "min": 0.5826130259166328,
+      "max": 0.6243386243386243,
+      "n_folds_positive": NaN,
+      "n_folds_negative": NaN
+    },
+    {
+      "metric": "macro_f1",
+      "quantity": "cw_balanced",
+      "fold_mean": 0.6320698320767647,
+      "fold_sd_sample": 0.017820752946177878,
+      "min": 0.6055368794397838,
+      "max": 0.6494676655828131,
+      "n_folds_positive": NaN,
+      "n_folds_negative": NaN
+    },
+    {
+      "metric": "macro_f1",
+      "quantity": "diff_balanced_minus_None",
+      "fold_mean": 0.020462613972518494,
+      "fold_sd_sample": 0.0071940018652748424,
+      "min": 0.013832478460546693,
+      "max": 0.03163166085696478,
+      "n_folds_positive": 5.0,
+      "n_folds_negative": 0.0
+    },
+    {
+      "metric": "accuracy",
+      "quantity": "cw_None",
+      "fold_mean": 0.7106207582702626,
+      "fold_sd_sample": 0.014862595231182569,
+      "min": 0.6911487758945386,
+      "max": 0.7231638418079096,
+      "n_folds_positive": NaN,
+      "n_folds_negative": NaN
+    },
+    {
+      "metric": "accuracy",
+      "quantity": "cw_balanced",
+      "fold_mean": 0.6793490388373663,
+      "fold_sd_sample": 0.013428608550544096,
+      "min": 0.6629001883239172,
+      "max": 0.6986817325800376,
+      "n_folds_positive": NaN,
+      "n_folds_negative": NaN
+    },
+    {
+      "metric": "accuracy",
+      "quantity": "diff_balanced_minus_None",
+      "fold_mean": -0.031271719432896264,
+      "fold_sd_sample": 0.007825260986849525,
+      "min": -0.039548022598870025,
+      "max": -0.02259887005649719,
+      "n_folds_positive": 0.0,
+      "n_folds_negative": 5.0
+    }
+  ],
+  "pooled": [
+    {
+      "scope": "pooled_oof_2654",
+      "condition": "cw_None",
+      "candidate_id": "lr_C1_cwNone",
+      "accuracy": 0.7106254709871892,
+      "macro_f1": 0.611709553657853,
+      "n_correct": 1886,
+      "n_rows": 2654
+    },
+    {
+      "scope": "pooled_oof_2654",
+      "condition": "cw_balanced",
+      "candidate_id": "lr_C1_cwbalanced",
+      "accuracy": 0.6793519216277317,
+      "macro_f1": 0.6324384313171209,
+      "n_correct": 1803,
+      "n_rows": 2654
+    }
+  ],
+  "pooled_risk_summary": [
+    {
+      "scope": "pooled_oof_2654",
+      "condition": "cw_None",
+      "candidate_id": "lr_C1_cwNone",
+      "risk_classes": "Dropout+Enrolled",
+      "n_true_risk": 1329,
+      "n_true_graduate": 1325,
+      "captured_risk": 936,
+      "missed_risk": 393,
+      "risk_recall": 0.7042889390519187,
+      "false_alerts": 151,
+      "false_alert_rate_graduate": 0.11396226415094339,
+      "total_alerts": 1087,
+      "alert_precision": 0.8610855565777369
+    },
+    {
+      "scope": "pooled_oof_2654",
+      "condition": "cw_balanced",
+      "candidate_id": "lr_C1_cwbalanced",
+      "risk_classes": "Dropout+Enrolled",
+      "n_true_risk": 1329,
+      "n_true_graduate": 1325,
+      "captured_risk": 1076,
+      "missed_risk": 253,
+      "risk_recall": 0.8096313017306245,
+      "false_alerts": 304,
+      "false_alert_rate_graduate": 0.22943396226415094,
+      "total_alerts": 1380,
+      "alert_precision": 0.7797101449275362
+    }
+  ],
+  "n_checks": 13,
+  "n_failed": 0,
+  "inputs_sha256": {
+    "student_splits.csv": "b6333eae2973a0357b610db97cc4ba7a1f6fb415e714694150e005ece4e38032",
+    "q2b_oof_predictions.csv": "238bf6f390670d97f94dafc95f2d25d970f79e7fa292ad725904038d96f34d04",
+    "q2b_fit_log.csv": "1d43440e25fca3d6cf25c15a6e996707297912d3b49c20b2931a50fdf5246297",
+    "q2b_lr_C1_class_weight_paired.csv": "5dd3fb2cd76f9df67ebc2016bae44b4562ce7fd435fedaada6ee87526ca86aa8",
+    "q2b_grid_summary.csv": "3aabf6db9ebbcf512b5eecc1dcfc4ebfa038b010b114b0acc26a2aac4f169316"
+  },
+  "environment": {
+    "python": "3.9.6",
+    "sklearn": "1.6.1",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3"
+  }
+}

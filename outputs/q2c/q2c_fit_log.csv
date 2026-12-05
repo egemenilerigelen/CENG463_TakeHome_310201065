@@ -1,0 +1,5 @@
+model,setting,n_fit,n_eval,model_classes,proba_column_order_index,convergence_warnings,blas_runtime_warnings,proba_rows_sum_to_1,pred_equals_argmax_proba,train_majority,dummy_pred_equals_train_majority,dummy_prior_equals_train_freq,dummy_proba_constant,fit_medians_match_train,scaler_rows_seen,n_raw_inputs,blas_free_match,balanced_weights_from_train,class_weights,lr_n_iter,model_rows_seen,n_model_inputs,epsilon,block_weight_applied,blas_free_mismatch,blas_free_mismatch_unexplained,vote_ties
+majority_dummy,most_frequent,2654,885,Dropout;Enrolled;Graduate,0;1;2,0,0,True,True,Graduate,True,True,True,,,,,,,,,,,,,,
+logreg,lr_C0.1_cwbalanced,2654,885,Dropout;Enrolled;Graduate,0;1;2,0,318,True,True,,,,,True,2654.0,24.0,True,True,1.037124;1.858543;0.667673,48.0,,,,,,,
+gnb,gnb_vs1e-03_raw,2654,885,Dropout;Enrolled;Graduate,0;1;2,0,0,True,True,,,,,True,,24.0,,,,,2654.0,10.0,0.20999061728922636,,,,
+knn,knn_k9_uniform_b0.5,2654,885,Dropout;Enrolled;Graduate,0;1;2,0,0,True,True,,,,,True,2654.0,24.0,,,,,2654.0,,,True,0.0,0.0,56.0

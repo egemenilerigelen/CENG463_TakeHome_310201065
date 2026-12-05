@@ -1,0 +1,120 @@
+{
+  "seed": 463,
+  "fractions_train_val_test": [
+    0.6,
+    0.2,
+    0.2
+  ],
+  "n_folds": 5,
+  "student": {
+    "method": "two-stage sklearn train_test_split, stratify=Target (test 20%, then val 25% of rest); StratifiedKFold(5, shuffle=True, random_state=seed) on train",
+    "class_order": [
+      "Dropout",
+      "Enrolled",
+      "Graduate"
+    ],
+    "sizes": {
+      "train": 2654,
+      "val": 885,
+      "test": 885
+    },
+    "fold_sizes": {
+      "0": 531,
+      "1": 531,
+      "2": 531,
+      "3": 531,
+      "4": 530
+    },
+    "feature_sets": {
+      "main": [
+        "Marital status",
+        "Nacionality",
+        "Displaced",
+        "Gender",
+        "Age at enrollment",
+        "International",
+        "Mother's qualification",
+        "Father's qualification",
+        "Mother's occupation",
+        "Father's occupation",
+        "Educational special needs",
+        "Application mode",
+        "Application order",
+        "Course",
+        "Daytime/evening attendance",
+        "Previous qualification",
+        "Previous qualification (grade)",
+        "Admission grade",
+        "Curricular units 1st sem (credited)",
+        "Curricular units 1st sem (enrolled)",
+        "Curricular units 1st sem (evaluations)",
+        "Curricular units 1st sem (approved)",
+        "Curricular units 1st sem (grade)",
+        "Curricular units 1st sem (without evaluations)"
+      ],
+      "ambiguous_sensitivity": [
+        "Debtor",
+        "Tuition fees up to date",
+        "Scholarship holder",
+        "Unemployment rate",
+        "Inflation rate",
+        "GDP"
+      ],
+      "leakage_only": [
+        "Curricular units 2nd sem (credited)",
+        "Curricular units 2nd sem (enrolled)",
+        "Curricular units 2nd sem (evaluations)",
+        "Curricular units 2nd sem (approved)",
+        "Curricular units 2nd sem (grade)",
+        "Curricular units 2nd sem (without evaluations)"
+      ]
+    },
+    "group_unit": "student row (no duplicate feature vectors found)"
+  },
+  "concrete": {
+    "method": "split groups shuffled with RandomState(seed); test then val filled up to round(0.2*n) rows, overshooting groups skipped; rest train; GroupKFold(5, shuffle=True, random_state=seed) on train by split_group",
+    "group_unit": "split_group = exact 7-component mix groups merged when all components differ <= 1.0 kg/m3",
+    "sizes": {
+      "train": 618,
+      "val": 206,
+      "test": 206
+    },
+    "n_split_groups": {
+      "train": 188,
+      "val": 64,
+      "test": 63
+    },
+    "n_mix_groups": {
+      "train": 258,
+      "val": 89,
+      "test": 81
+    },
+    "fold_sizes": {
+      "0": 129,
+      "1": 124,
+      "2": 115,
+      "3": 115,
+      "4": 135
+    },
+    "exact_only_counterfactual": {
+      "near_identical_non_exact_row_pairs": 259,
+      "pairs_crossing_splits_if_exact_groups_only": 135,
+      "pairs_crossing_splits_with_split_group": 0
+    }
+  },
+  "raw_sha256": {
+    "student": "e90e55fd65ec462ae283ebeb2cca409319e3460ed898d8754f62fb35cc83a65d",
+    "concrete": "dad85d14de8aee4e07479daa774e6b569a313715b71a3b92c95a07cf91c2c9a7"
+  },
+  "output_sha256": {
+    "student_splits.csv": "b6333eae2973a0357b610db97cc4ba7a1f6fb415e714694150e005ece4e38032",
+    "concrete_splits.csv": "7a5fbe0595d7d87d6bfcef2174eae139d8712d52e4dc86b1e996a4c92915f0cc"
+  },
+  "environment": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "platform": "macOS-27.0-arm64-arm-64bit"
+  }
+}

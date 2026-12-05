@@ -1,0 +1,99 @@
+candidate_id,check,pass,source,detail
+preflight,"preflight: mode final, freeze approved canonical",True,,freeze sha256=58301195c3aea56c...
+,freeze: seven candidates with unique ids; selected id among them,True,outputs/q5e/q5e_frozen_manifest.json,"['lr_C0.1_cwbalanced', 'gnb_vs1e-03_raw', 'knn_k9_uniform_b0.5', 'dt_gini_d12_leaf15_ccp0.0005', 'rf_n100_d12_mf1.0', 'ada_n200_lr1', 'gb_n200_lr0.1']"
+,"freeze: 24 input columns == project allowed inputs, in order",True,outputs/q5e/q5e_frozen_manifest.json,24
+,"freeze: class order, seed, target and row identity",True,outputs/q5e/q5e_frozen_manifest.json,"['Dropout', 'Enrolled', 'Graduate'] seed=463"
+freeze,freeze: SHA-256 of decision_sources file,True,outputs/q5a/q5a_candidate_manifest.json,4a1ebb1730309d25... expected 4a1ebb1730309d25...
+freeze,freeze: SHA-256 of decision_sources file,True,outputs/q5b/q5b_manifest.json,9ad9ed158cc82895... expected 9ad9ed158cc82895...
+freeze,freeze: SHA-256 of decision_sources file,True,outputs/q5c/q5c_manifest.json,66ad0604d3767074... expected 66ad0604d3767074...
+freeze,freeze: SHA-256 of decision_sources file,True,outputs/q5d/q5d_manifest.json,4e0fe05e674278d4... expected 4e0fe05e674278d4...
+freeze,freeze: SHA-256 of decision_sources file,True,outputs/q5d_rescore/q5d_manifest.json,bc524d5b50b98a5d... expected bc524d5b50b98a5d...
+freeze,freeze: SHA-256 of decision_sources file,True,outputs/q5d/q5d_criteria.csv,ff006d11a6fc9717... expected ff006d11a6fc9717...
+freeze,freeze: SHA-256 of decision_sources file,True,outputs/q5d/q5d_scenarios.csv,7b328c92ea3a1c2d... expected 7b328c92ea3a1c2d...
+freeze,freeze: SHA-256 of decision_sources file,True,outputs/q5d/q5d_timing_raw.csv,242602ae23004c82... expected 242602ae23004c82...
+freeze,freeze: SHA-256 of decision_sources file,True,outputs/q5d/q5d_timing_summary.csv,1bcf018c09c40c31... expected 1bcf018c09c40c31...
+freeze,freeze: SHA-256 of decision_sources file,True,outputs/q5d/q5d_scenario_rankings.csv,c11566578a31abf8... expected c11566578a31abf8...
+freeze,freeze: SHA-256 of decision_sources file,True,outputs/q5b/q5b_scores.csv,5d4a67b6aeea9021... expected 5d4a67b6aeea9021...
+freeze,freeze: SHA-256 of decision_sources file,True,outputs/q5c/q5c_summary.json,88b6c34f2f80672c... expected 88b6c34f2f80672c...
+freeze,freeze: SHA-256 of candidate_selection_files file,True,outputs/q2b/q2b_selected.json,58f3a2a5b2c81e55... expected 58f3a2a5b2c81e55...
+freeze,freeze: SHA-256 of candidate_selection_files file,True,outputs/q4b/q4b_selection.json,d0c57bc4e15188ee... expected d0c57bc4e15188ee...
+freeze,freeze: SHA-256 of candidate_selection_files file,True,outputs/q4c/q4c_selection_frozen.json,efd50df49942f9fb... expected efd50df49942f9fb...
+freeze,freeze: SHA-256 of candidate_selection_files file,True,outputs/q4d/q4d_selection_frozen.json,7a8a13db9b93f4eb... expected 7a8a13db9b93f4eb...
+freeze,freeze: SHA-256 of code file,True,ceng463/config.py,3b316a2a88480b8b... expected 3b316a2a88480b8b...
+freeze,freeze: SHA-256 of code file,True,ceng463/data.py,d1dbbde83118157a... expected d1dbbde83118157a...
+freeze,freeze: SHA-256 of code file,True,ceng463/preprocess.py,a2ef086a4f6aafac... expected a2ef086a4f6aafac...
+freeze,freeze: SHA-256 of code file,True,scripts/q2b_tuning.py,e0f39bbd9d48f541... expected e0f39bbd9d48f541...
+freeze,freeze: SHA-256 of code file,True,scripts/q4e_validation_importance.py,d46feda9f31f4231... expected d46feda9f31f4231...
+freeze,freeze: SHA-256 of code file,True,scripts/q5b_robustness.py,abaa1b69e6110a49... expected abaa1b69e6110a49...
+freeze,freeze: SHA-256 of code file,True,scripts/q5d_selection.py,883ef77eb4cbe9e4... expected 883ef77eb4cbe9e4...
+freeze,freeze: SHA-256 of rehearsal_reference file,True,outputs/q5b/q5b_predictions.csv,9ba4a7f5d6197444... expected 9ba4a7f5d6197444...
+freeze,freeze: SHA-256 of raw_archive file,True,data/raw/uci697_student_dropout.zip,e90e55fd65ec462a... expected e90e55fd65ec462a...
+freeze,freeze: SHA-256 of membership file,True,outputs/splits/student_splits.csv,b6333eae2973a035... expected b6333eae2973a035...
+freeze,freeze: raw archive hash == project pin,True,data/raw/uci697_student_dropout.zip,
+contract,contract: evaluation.estimator_factory == supported value,True,outputs/q5e/q5e_frozen_manifest.json,'scripts.q5b_robustness.build'
+contract,contract: evaluation.decision_method == supported value,True,outputs/q5e/q5e_frozen_manifest.json,'Pipeline.predict'
+contract,contract: evaluation.probability_method == supported value,True,outputs/q5e/q5e_frozen_manifest.json,"'Pipeline.predict_proba, aligned to class_order'"
+contract,contract: evaluation.fits_per_candidate_per_mode == supported value,True,outputs/q5e/q5e_frozen_manifest.json,1
+contract,contract: evaluation.rehearsal.fit_splits == supported value,True,outputs/q5e/q5e_frozen_manifest.json,['train']
+contract,contract: evaluation.rehearsal.eval_split == supported value,True,outputs/q5e/q5e_frozen_manifest.json,'val'
+contract,contract: evaluation.rehearsal.reference_level_pct == supported value,True,outputs/q5e/q5e_frozen_manifest.json,0
+contract,contract: evaluation.final.fit_splits == supported value,True,outputs/q5e/q5e_frozen_manifest.json,"['train', 'val']"
+contract,contract: evaluation.final.eval_split == supported value,True,outputs/q5e/q5e_frozen_manifest.json,'test'
+contract,contract: evaluation.final.evaluation_passes == supported value,True,outputs/q5e/q5e_frozen_manifest.json,1
+contract,contract: evaluation.final.output_dir == supported value,True,outputs/q5e/q5e_frozen_manifest.json,'outputs/q5e_final'
+contract,contract: selection_rule.scenario == supported value,True,outputs/q5e/q5e_frozen_manifest.json,'baseline'
+contract,contract: reporting.primary_metric == supported value,True,outputs/q5e/q5e_frozen_manifest.json,'macro_f1'
+contract,contract: reporting.overall_metrics == supported value,True,outputs/q5e/q5e_frozen_manifest.json,"['macro_f1', 'accuracy', 'macro_ovr_roc_auc']"
+contract,contract: reporting.per_class_metrics == supported value,True,outputs/q5e/q5e_frozen_manifest.json,"['precision', 'recall', 'f1', 'support']"
+contract,contract: reporting.confusion_matrix.rows == supported value,True,outputs/q5e/q5e_frozen_manifest.json,'true'
+contract,contract: reporting.confusion_matrix.columns == supported value,True,outputs/q5e/q5e_frozen_manifest.json,'predicted'
+contract,contract: reporting.zero_division == supported value,True,outputs/q5e/q5e_frozen_manifest.json,0
+contract,contract: reporting.auc.multi_class == supported value,True,outputs/q5e/q5e_frozen_manifest.json,'ovr'
+contract,contract: reporting.auc.average == supported value,True,outputs/q5e/q5e_frozen_manifest.json,'macro'
+contract,contract: reporting.auc.score_source == supported value,True,outputs/q5e/q5e_frozen_manifest.json,'class-order-aligned probabilities'
+contract,contract: reporting.candidate_table_order == supported value,True,outputs/q5e/q5e_frozen_manifest.json,'Q5(d) baseline rank'
+contract,contract: confusion-matrix order == class order,True,outputs/q5e/q5e_frozen_manifest.json,"['Dropout', 'Enrolled', 'Graduate']"
+contract,contract: Q5(a) manifest and Q5(d) criteria are hash-pinned decision sources,True,outputs/q5e/q5e_frozen_manifest.json,
+contract,contract: candidate ids == Q5(a) manifest,True,outputs/q5a/q5a_candidate_manifest.json,"['ada_n200_lr1', 'dt_gini_d12_leaf15_ccp0.0005', 'gb_n200_lr0.1', 'gnb_vs1e-03_raw', 'knn_k9_uniform_b0.5', 'lr_C0.1_cwbalanced', 'rf_n100_d12_mf1.0']"
+lr_C0.1_cwbalanced,"contract: candidate model, parameters and preprocessing == Q5(a) manifest",True,outputs/q5a/q5a_candidate_manifest.json,
+gnb_vs1e-03_raw,"contract: candidate model, parameters and preprocessing == Q5(a) manifest",True,outputs/q5a/q5a_candidate_manifest.json,
+knn_k9_uniform_b0.5,"contract: candidate model, parameters and preprocessing == Q5(a) manifest",True,outputs/q5a/q5a_candidate_manifest.json,
+dt_gini_d12_leaf15_ccp0.0005,"contract: candidate model, parameters and preprocessing == Q5(a) manifest",True,outputs/q5a/q5a_candidate_manifest.json,
+rf_n100_d12_mf1.0,"contract: candidate model, parameters and preprocessing == Q5(a) manifest",True,outputs/q5a/q5a_candidate_manifest.json,
+ada_n200_lr1,"contract: candidate model, parameters and preprocessing == Q5(a) manifest",True,outputs/q5a/q5a_candidate_manifest.json,
+gb_n200_lr0.1,"contract: candidate model, parameters and preprocessing == Q5(a) manifest",True,outputs/q5a/q5a_candidate_manifest.json,
+contract,contract: Q5(d) candidate set == freeze candidates,True,outputs/q5d/q5d_criteria.csv,"['ada_n200_lr1', 'dt_gini_d12_leaf15_ccp0.0005', 'gb_n200_lr0.1', 'gnb_vs1e-03_raw', 'knn_k9_uniform_b0.5', 'lr_C0.1_cwbalanced', 'rf_n100_d12_mf1.0']"
+contract,"contract: selected id == Q5(d) baseline rank 1, runner-up and scores == Q5(d) table",True,outputs/q5d/q5d_criteria.csv,selected=lr_C0.1_cwbalanced rank1=lr_C0.1_cwbalanced
+membership,membership: header,True,outputs/splits/student_splits.csv,"row_id,split,cv_fold,Target"
+membership,membership: row_id unique,True,outputs/splits/student_splits.csv,duplicated=[]
+membership,"membership: split counts == freeze (train 2,654 / val 885 / test 885)",True,outputs/splits/student_splits.csv,"{'train': 2654, 'val': 885, 'test': 885}"
+membership,membership: train / val / test row_ids disjoint,True,outputs/splits/student_splits.csv,
+canonical,canonical freeze: SHA-256 == approved,True,outputs/q5e/q5e_frozen_manifest.json,
+canonical,canonical membership: SHA-256 == approved freeze,True,outputs/splits/student_splits.csv,
+membership,membership: header,True,outputs/splits/student_splits.csv,"row_id,split,cv_fold,Target"
+membership,"membership: row_id -> split, cv_fold == approved canonical membership (before any parsing)",True,outputs/splits/student_splits.csv vs outputs/splits/student_splits.csv,4424 rows identical
+membership,"mode final: split plan from metadata: fit train+val = 3539, eval test = 885, disjoint",True,outputs/splits/student_splits.csv,fit=3539 eval=885
+raw,raw archive: SHA-256 before parsing,True,data/raw/uci697_student_dropout.zip,e90e55fd65ec462a
+raw,final: only the mode's splits parsed,True,,"['train', 'val', 'test']"
+membership,"parse train: row_ids == membership, 24 inputs + Target, raw label == membership label",True,outputs/splits/student_splits.csv,2654
+membership,"parse val: row_ids == membership, 24 inputs + Target, raw label == membership label",True,outputs/splits/student_splits.csv,885
+membership,"parse test: row_ids == membership, 24 inputs + Target, raw label == membership label",True,outputs/splits/student_splits.csv,885
+,fit and evaluation rows disjoint; sizes match the freeze; ids == metadata split plan,True,,fit=3539 eval=885
+lr_C0.1_cwbalanced,"fit: freeze fit rows only, 24 inputs, preprocessing learned from the fit rows",True,,n_fit=3539
+lr_C0.1_cwbalanced,"probabilities: finite, in [0, 1], rows sum to 1, predict == argmax",True,,
+gnb_vs1e-03_raw,"fit: freeze fit rows only, 24 inputs, preprocessing learned from the fit rows",True,,n_fit=3539
+gnb_vs1e-03_raw,"probabilities: finite, in [0, 1], rows sum to 1, predict == argmax",True,,
+knn_k9_uniform_b0.5,"fit: freeze fit rows only, 24 inputs, preprocessing learned from the fit rows",True,,n_fit=3539
+knn_k9_uniform_b0.5,"probabilities: finite, in [0, 1], rows sum to 1, predict == argmax",True,,
+dt_gini_d12_leaf15_ccp0.0005,"fit: freeze fit rows only, 24 inputs, preprocessing learned from the fit rows",True,,n_fit=3539
+dt_gini_d12_leaf15_ccp0.0005,"probabilities: finite, in [0, 1], rows sum to 1, predict == argmax",True,,
+rf_n100_d12_mf1.0,"fit: freeze fit rows only, 24 inputs, preprocessing learned from the fit rows",True,,n_fit=3539
+rf_n100_d12_mf1.0,"probabilities: finite, in [0, 1], rows sum to 1, predict == argmax",True,,
+ada_n200_lr1,"fit: freeze fit rows only, 24 inputs, preprocessing learned from the fit rows",True,,n_fit=3539
+ada_n200_lr1,"probabilities: finite, in [0, 1], rows sum to 1, predict == argmax",True,,
+gb_n200_lr0.1,"fit: freeze fit rows only, 24 inputs, preprocessing learned from the fit rows",True,,n_fit=3539
+gb_n200_lr0.1,"probabilities: finite, in [0, 1], rows sum to 1, predict == argmax",True,,
+,"predictions: 7 candidates x eval rows, each candidate covers every eval row_id once",True,,6195
+,metrics recomputed from the written prediction file == in-memory metrics (1e-12),True,q5e_predictions.csv (this run),max|d|=0.0e+00
+,confusion matrices: counts sum to eval rows; per-class support == true counts,True,,
+,candidate table: ordered by Q5(d) baseline rank; exactly one selected (frozen LR),True,outputs/q5d/q5d_criteria.csv,lr_C0.1_cwbalanced

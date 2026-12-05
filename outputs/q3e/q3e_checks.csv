@@ -1,0 +1,19 @@
+check,pass,detail
+"frozen settings: Ridge/Lasso alpha taken at full precision from q3d_selection.json; tree max_depth=12 from q3c_selection.json, seed 463",True,
+CV RMSE of Ridge/Lasso/tree in the summary tables == the selection JSONs,True,
+train-CV leader among the five frozen candidates is the depth-12 tree (validation not used for this),True,CV RMSE 8.9201 MPa
+"partitions: 618 train rows (fit), 206 validation rows (evaluation); no test row selected",True,
+"train-validation disjointness: split_group, mix_group, identical 7-component mix all empty",True,"|sg|=0, |mg|=0, |mix|=0"
+"fitted settings == frozen settings (Ridge/Lasso alpha, tree max_depth/random_state, dummy strategy)",True,
+"linear models: scaler fit on the 618 train rows (n and mean), identical across OLS/Ridge/Lasso; 8 inputs only",True,
+dummy predicts the 618-row train target mean for every validation row,True,mean=35.8214 MPa
+all predictions finite; linear == einsum (<= 1e-9); tree == leaf values; Lasso converged; Ridge == normal-equation solve (<= 1e-9),True,max einsum diff=7.1e-15
+"full-train OLS/Ridge/Lasso coefficients reproduce Q3(d) (same 618 rows, same settings; <= 1e-9)",True,max |diff|=0.0e+00
+saved predictions round-trip exactly,True,
+coverage 206/206 unique validation rows for each of the 5 models; split_group and true MPa match membership/raw,True,
+residual = true - prediction exactly in the saved table,True,
+validation MAE/RMSE/R2 recomputed from the saved table == sklearn on in-memory predictions (<= 1e-12),True,max |diff|=0.0e+00
+"top-5 tree residuals from the saved table: |residual| descending, ties -> smaller row_id, none larger left out",True,"row_ids=[394, 383, 296, 859, 1016]"
+"top-5 group table: every validation row of those split_groups, residuals match the saved table",True,
+"plots written from the saved prediction table (2 figures x png/pdf, 5 panels each, shared axes)",True,
+test partition untouched: no test row_id in any output table,True,

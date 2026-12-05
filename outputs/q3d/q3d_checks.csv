@@ -1,0 +1,19 @@
+check,pass,detail
+"analysis frame = 618 train rows, finite inputs and target",True,
+grids: Ridge 17 values 1e-4..1e4 incl. exactly 1.0; Lasso 13 values 1e-4..1e2 incl. exactly 0.1,True,
+30 candidates x 5 folds fitted; fit + CV-validation = 618; fold sizes 129/124/115/115/135,True,
+"every fit: split_group and row intersection fit vs CV-validation = 0, rows from train only",True,
+every fit: scaler learned from that fold's fit rows; model sees exactly the 8 inputs,True,
+"Lasso converged in every fit (no ConvergenceWarning, n_iter_ < max_iter)",True,max n_iter=256.0
+all CV predictions finite and == einsum recomputation (|diff| <= 1e-9),True,max |diff|=2.8e-14
+Ridge coefficients and intercept == independent normal-equation solve (<= 1e-9),True,"max coef diff=3.9e-13, max intercept diff=0.0e+00"
+"OOF coverage 618/618 for every candidate; cv_fold, split_group, true MPa match membership/raw",True,
+saved OOF predictions round-trip exactly,True,
+fold MAE / RMSE / R^2 recomputed from the saved OOF file == fold table,True,max |diff|=0.0e+00
+Ridge alpha=1 and Lasso alpha=0.1 reproduce Q3(b) OOF predictions and fold MAE/RMSE/R^2,True,max |diff|=0.0e+00
+summary mean and sample SD of RMSE recomputed from the saved OOF file,True,
+exactly one selected alpha per family,True,"{'ridge': np.float64(3.1622776601683795), 'lasso': np.float64(0.03162277660168379)}"
+"full-train fits: identical scaler (618 rows) for OLS, Ridge and Lasso",True,
+full-train fits: predictions finite and == einsum; Lasso converged,True,
+full-train Ridge == independent normal-equation solve,True,"coef diff=1.1e-13, intercept diff=0.0e+00"
+Q3(a) strongest pair water-superplasticizer: Pearson r on the 618 train rows matches Q3(a) (-0.668),True,r=-0.6675

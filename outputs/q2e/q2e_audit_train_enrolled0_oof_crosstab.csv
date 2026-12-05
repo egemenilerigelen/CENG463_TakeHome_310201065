@@ -1,0 +1,4 @@
+scope,subgroup,candidate_id,true_class,pred_Dropout,pred_Enrolled,pred_Graduate,row_total
+train_oof_q2b,Curricular units 1st sem (enrolled) == 0,lr_C0.1_cwbalanced,Dropout,31,14,0,45
+train_oof_q2b,Curricular units 1st sem (enrolled) == 0,lr_C0.1_cwbalanced,Enrolled,12,4,2,18
+train_oof_q2b,Curricular units 1st sem (enrolled) == 0,lr_C0.1_cwbalanced,Graduate,29,11,5,45

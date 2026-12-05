@@ -1,0 +1,168 @@
+{
+  "question": "Q2(a) baseline classifiers (fixed settings, 5 saved train folds)",
+  "inputs": [
+    "Marital status",
+    "Nacionality",
+    "Displaced",
+    "Gender",
+    "Age at enrollment",
+    "International",
+    "Mother's qualification",
+    "Father's qualification",
+    "Mother's occupation",
+    "Father's occupation",
+    "Educational special needs",
+    "Application mode",
+    "Application order",
+    "Course",
+    "Daytime/evening attendance",
+    "Previous qualification",
+    "Previous qualification (grade)",
+    "Admission grade",
+    "Curricular units 1st sem (credited)",
+    "Curricular units 1st sem (enrolled)",
+    "Curricular units 1st sem (evaluations)",
+    "Curricular units 1st sem (approved)",
+    "Curricular units 1st sem (grade)",
+    "Curricular units 1st sem (without evaluations)"
+  ],
+  "gnb_inputs": [
+    "Age at enrollment",
+    "Application order",
+    "Previous qualification (grade)",
+    "Admission grade",
+    "Curricular units 1st sem (credited)",
+    "Curricular units 1st sem (enrolled)",
+    "Curricular units 1st sem (evaluations)",
+    "Curricular units 1st sem (approved)",
+    "Curricular units 1st sem (grade)",
+    "Curricular units 1st sem (without evaluations)"
+  ],
+  "models": {
+    "majority_dummy": {
+      "preprocessing_profile": null,
+      "estimator": "DummyClassifier",
+      "strategy": "most_frequent"
+    },
+    "logreg": {
+      "preprocessing_profile": "scaled",
+      "estimator": "LogisticRegression",
+      "solver": "lbfgs",
+      "C": 1.0,
+      "class_weight": null,
+      "max_iter": 2000,
+      "random_state": 463
+    },
+    "gnb": {
+      "preprocessing_profile": "gnb",
+      "estimator": "GaussianNB",
+      "var_smoothing": 1e-09
+    },
+    "knn": {
+      "preprocessing_profile": "scaled",
+      "estimator": "KNeighborsClassifier",
+      "n_neighbors": 5,
+      "weights": "uniform",
+      "metric": "euclidean"
+    }
+  },
+  "class_order": [
+    "Dropout",
+    "Enrolled",
+    "Graduate"
+  ],
+  "rows_used": "train split only (2,654 rows), 5 saved folds; validation and final test not used",
+  "summary": [
+    {
+      "model": "majority_dummy",
+      "metric": "macro_f1",
+      "mean": 0.22199888330541598,
+      "sd_sample": 0.00012485024999997913,
+      "min": 0.2219430485762144,
+      "max": 0.2222222222222222,
+      "n_folds": 5
+    },
+    {
+      "model": "majority_dummy",
+      "metric": "accuracy",
+      "mean": 0.4992467043314501,
+      "sd_sample": 0.0004211050805084394,
+      "min": 0.4990583804143126,
+      "max": 0.5,
+      "n_folds": 5
+    },
+    {
+      "model": "logreg",
+      "metric": "macro_f1",
+      "mean": 0.6116072181042462,
+      "sd_sample": 0.017390715604146775,
+      "min": 0.5826130259166328,
+      "max": 0.6243386243386243,
+      "n_folds": 5
+    },
+    {
+      "model": "logreg",
+      "metric": "accuracy",
+      "mean": 0.7106207582702626,
+      "sd_sample": 0.014862595231182569,
+      "min": 0.6911487758945386,
+      "max": 0.7231638418079096,
+      "n_folds": 5
+    },
+    {
+      "model": "gnb",
+      "metric": "macro_f1",
+      "mean": 0.5632650395202639,
+      "sd_sample": 0.03287955991621579,
+      "min": 0.5052141418698329,
+      "max": 0.5860703220713614,
+      "n_folds": 5
+    },
+    {
+      "model": "gnb",
+      "metric": "accuracy",
+      "mean": 0.6307486764026579,
+      "sd_sample": 0.010867729077476344,
+      "min": 0.6120527306967984,
+      "max": 0.6384180790960452,
+      "n_folds": 5
+    },
+    {
+      "model": "knn",
+      "metric": "macro_f1",
+      "mean": 0.5522709354819999,
+      "sd_sample": 0.02103870290824183,
+      "min": 0.5194239888436362,
+      "max": 0.5780833291171918,
+      "n_folds": 5
+    },
+    {
+      "model": "knn",
+      "metric": "accuracy",
+      "mean": 0.6465700174110791,
+      "sd_sample": 0.020114110146632967,
+      "min": 0.6139359698681732,
+      "max": 0.6666666666666666,
+      "n_folds": 5
+    }
+  ],
+  "logreg_vs_q1d_valid_mismatches": 0,
+  "knn_blas_free_check": {
+    "n_rows": 2654,
+    "n_mismatch": 0,
+    "n_mismatch_without_tie": 0,
+    "n_tie_rows": 0
+  },
+  "n_checks": 27,
+  "n_failed": 0,
+  "inputs_sha256": {
+    "student_splits.csv": "b6333eae2973a0357b610db97cc4ba7a1f6fb415e714694150e005ece4e38032",
+    "q1d_oof_predictions.csv": "555c34b33df8b14105bc84045bde2994e757c0fd3a2c77fc359b6b4830ab33c4"
+  },
+  "environment": {
+    "python": "3.9.6",
+    "sklearn": "1.6.1",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3"
+  }
+}

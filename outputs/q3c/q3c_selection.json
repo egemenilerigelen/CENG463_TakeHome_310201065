@@ -1,0 +1,12 @@
+{
+  "rule": "lowest unweighted mean CV-validation RMSE over the 5 saved folds; exact tie -> shallower depth",
+  "selected_max_depth": "12",
+  "cv_val_rmse_mean": 8.92006360459271,
+  "cv_val_rmse_sd_sample": 1.6875675612096148,
+  "fit_rmse_mean": 1.3839072076191024,
+  "n_candidates_at_minimum": 1,
+  "runner_up_max_depth": "unlimited",
+  "runner_up_cv_val_rmse_mean": 9.203842759168225,
+  "margin_to_runner_up": 0.28377915457551417,
+  "uses": "train CV only; separate validation and test partitions not used"
+}

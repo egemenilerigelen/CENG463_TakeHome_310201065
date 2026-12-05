@@ -1,0 +1,27 @@
+check,pass,detail
+grid size: 10 LR + 12 GNB + 42 k-NN = 64 candidates,True,
+"inputs == FEATURES_MAIN (24), no 2nd-semester/ambiguous/id/label field",True,
+log1p targets exactly the five 1st-semester count fields (grade excluded),True,"['Curricular units 1st sem (credited)', 'Curricular units 1st sem (enrolled)', 'Curricular units 1st sem (evaluations)', 'Curricular units 1st sem (approved)', 'Curricular units 1st sem (without evaluations)']"
+"fold 0: fit/eval disjoint, train split only, sizes",True,fit=2123 eval=531
+"fold 1: fit/eval disjoint, train split only, sizes",True,fit=2123 eval=531
+"fold 2: fit/eval disjoint, train split only, sizes",True,fit=2123 eval=531
+"fold 3: fit/eval disjoint, train split only, sizes",True,fit=2123 eval=531
+"fold 4: fit/eval disjoint, train split only, sizes",True,fit=2124 eval=530
+all 64 candidates predict the same out-of-fold row_ids per fold (one shared fold loop),True,
+"every candidate predicted each of the 2,654 train rows exactly once",True,
+320 candidate x fold fits,True,
+class order == CLASS_ORDER for every fit,True,
+numeric block columns/order as expected in every fit,True,
+imputation medians == fit-row medians in every fit,True,
+LR/k-NN scaler fitted on exactly the fit rows (260 fits),True,
+GNB/k-NN estimator saw exactly the fit rows (270 fits),True,
+LR/k-NN use the 24 raw inputs; GNB the 10 numeric/ordinal inputs,True,
+LR balanced class weights == n_fit / (3 * fit-fold class counts) (25 fits),True,"1.036115;1.862281;0.667610, 1.036603;1.858268;0.667925, 1.037634;1.857393;0.667610"
+"GNB log1p: only the five counts transformed, after imputation; counts >= 0; zeros stay 0",True,
+"k-NN block weight: numeric block unchanged, nominal+binary x sqrt(w), squared distance = num + w * (nominal+binary)",True,
+k-NN predictions match a BLAS-free reference (mismatches only on distance/vote ties),True,"{""n_pred"": 111468, ""n_mismatch"": 0, ""n_mismatch_unexplained"": 0}"
+LR predictions match BLAS-free einsum decision values,True,
+LR: no convergence warning,True,max n_iter=302.0 / 2000
+fold metrics reproduce from the saved OOF predictions,True,
+Q2(a) settings reproduce saved Q2(a) fold scores and OOF predictions exactly,True,"max |dF1|=0.00e+00, prediction differences=0"
+exactly one selected candidate per family,True,

@@ -1,0 +1,845 @@
+model,column_index,transformed_name,raw_field,category_code,importance,name_consistent
+decision_tree,0,num__Age at enrollment,Age at enrollment,,0.04805642738842541,True
+decision_tree,1,num__Application order,Application order,,0.0027087580070261547,True
+decision_tree,2,num__Previous qualification (grade),Previous qualification (grade),,0.015086107516790815,True
+decision_tree,3,num__Admission grade,Admission grade,,0.03793367236637831,True
+decision_tree,4,num__Curricular units 1st sem (credited),Curricular units 1st sem (credited),,0.008544183085150722,True
+decision_tree,5,num__Curricular units 1st sem (enrolled),Curricular units 1st sem (enrolled),,0.09975593838813147,True
+decision_tree,6,num__Curricular units 1st sem (evaluations),Curricular units 1st sem (evaluations),,0.01691277315275519,True
+decision_tree,7,num__Curricular units 1st sem (approved),Curricular units 1st sem (approved),,0.6159782258067833,True
+decision_tree,8,num__Curricular units 1st sem (grade),Curricular units 1st sem (grade),,0.0751514732357517,True
+decision_tree,9,num__Curricular units 1st sem (without evaluations),Curricular units 1st sem (without evaluations),,0.004425046540071748,True
+decision_tree,10,nom__Marital status_1,Marital status,1.0,0.0,True
+decision_tree,11,nom__Marital status_2,Marital status,2.0,0.0,True
+decision_tree,12,nom__Marital status_3,Marital status,3.0,0.0,True
+decision_tree,13,nom__Marital status_4,Marital status,4.0,0.0,True
+decision_tree,14,nom__Marital status_5,Marital status,5.0,0.0,True
+decision_tree,15,nom__Marital status_6,Marital status,6.0,0.0,True
+decision_tree,16,nom__Nacionality_1,Nacionality,1.0,0.0,True
+decision_tree,17,nom__Nacionality_2,Nacionality,2.0,0.0,True
+decision_tree,18,nom__Nacionality_6,Nacionality,6.0,0.0,True
+decision_tree,19,nom__Nacionality_11,Nacionality,11.0,0.0,True
+decision_tree,20,nom__Nacionality_14,Nacionality,14.0,0.0,True
+decision_tree,21,nom__Nacionality_17,Nacionality,17.0,0.0,True
+decision_tree,22,nom__Nacionality_21,Nacionality,21.0,0.0,True
+decision_tree,23,nom__Nacionality_22,Nacionality,22.0,0.0,True
+decision_tree,24,nom__Nacionality_24,Nacionality,24.0,0.0,True
+decision_tree,25,nom__Nacionality_25,Nacionality,25.0,0.0,True
+decision_tree,26,nom__Nacionality_26,Nacionality,26.0,0.0,True
+decision_tree,27,nom__Nacionality_32,Nacionality,32.0,0.0,True
+decision_tree,28,nom__Nacionality_41,Nacionality,41.0,0.0,True
+decision_tree,29,nom__Nacionality_62,Nacionality,62.0,0.0,True
+decision_tree,30,nom__Nacionality_100,Nacionality,100.0,0.0,True
+decision_tree,31,nom__Nacionality_101,Nacionality,101.0,0.0,True
+decision_tree,32,nom__Nacionality_103,Nacionality,103.0,0.0,True
+decision_tree,33,nom__Nacionality_105,Nacionality,105.0,0.0,True
+decision_tree,34,nom__Nacionality_109,Nacionality,109.0,0.0,True
+decision_tree,35,nom__Mother's qualification_1,Mother's qualification,1.0,0.0028210817996190745,True
+decision_tree,36,nom__Mother's qualification_2,Mother's qualification,2.0,0.0,True
+decision_tree,37,nom__Mother's qualification_3,Mother's qualification,3.0,0.0,True
+decision_tree,38,nom__Mother's qualification_4,Mother's qualification,4.0,0.0,True
+decision_tree,39,nom__Mother's qualification_5,Mother's qualification,5.0,0.0,True
+decision_tree,40,nom__Mother's qualification_6,Mother's qualification,6.0,0.0,True
+decision_tree,41,nom__Mother's qualification_9,Mother's qualification,9.0,0.0,True
+decision_tree,42,nom__Mother's qualification_10,Mother's qualification,10.0,0.0,True
+decision_tree,43,nom__Mother's qualification_11,Mother's qualification,11.0,0.0,True
+decision_tree,44,nom__Mother's qualification_12,Mother's qualification,12.0,0.0,True
+decision_tree,45,nom__Mother's qualification_14,Mother's qualification,14.0,0.0,True
+decision_tree,46,nom__Mother's qualification_18,Mother's qualification,18.0,0.0,True
+decision_tree,47,nom__Mother's qualification_19,Mother's qualification,19.0,0.0,True
+decision_tree,48,nom__Mother's qualification_26,Mother's qualification,26.0,0.0,True
+decision_tree,49,nom__Mother's qualification_27,Mother's qualification,27.0,0.0,True
+decision_tree,50,nom__Mother's qualification_29,Mother's qualification,29.0,0.0,True
+decision_tree,51,nom__Mother's qualification_30,Mother's qualification,30.0,0.0,True
+decision_tree,52,nom__Mother's qualification_34,Mother's qualification,34.0,0.0,True
+decision_tree,53,nom__Mother's qualification_35,Mother's qualification,35.0,0.0,True
+decision_tree,54,nom__Mother's qualification_36,Mother's qualification,36.0,0.0,True
+decision_tree,55,nom__Mother's qualification_37,Mother's qualification,37.0,0.0,True
+decision_tree,56,nom__Mother's qualification_38,Mother's qualification,38.0,0.0,True
+decision_tree,57,nom__Mother's qualification_39,Mother's qualification,39.0,0.0,True
+decision_tree,58,nom__Mother's qualification_40,Mother's qualification,40.0,0.0,True
+decision_tree,59,nom__Mother's qualification_41,Mother's qualification,41.0,0.0,True
+decision_tree,60,nom__Mother's qualification_42,Mother's qualification,42.0,0.0,True
+decision_tree,61,nom__Mother's qualification_43,Mother's qualification,43.0,0.0,True
+decision_tree,62,nom__Father's qualification_1,Father's qualification,1.0,0.005714760104480971,True
+decision_tree,63,nom__Father's qualification_2,Father's qualification,2.0,0.0,True
+decision_tree,64,nom__Father's qualification_3,Father's qualification,3.0,0.0,True
+decision_tree,65,nom__Father's qualification_4,Father's qualification,4.0,0.0,True
+decision_tree,66,nom__Father's qualification_5,Father's qualification,5.0,0.0,True
+decision_tree,67,nom__Father's qualification_6,Father's qualification,6.0,0.0,True
+decision_tree,68,nom__Father's qualification_9,Father's qualification,9.0,0.0,True
+decision_tree,69,nom__Father's qualification_10,Father's qualification,10.0,0.0,True
+decision_tree,70,nom__Father's qualification_11,Father's qualification,11.0,0.0,True
+decision_tree,71,nom__Father's qualification_12,Father's qualification,12.0,0.0,True
+decision_tree,72,nom__Father's qualification_13,Father's qualification,13.0,0.0,True
+decision_tree,73,nom__Father's qualification_14,Father's qualification,14.0,0.0,True
+decision_tree,74,nom__Father's qualification_18,Father's qualification,18.0,0.0,True
+decision_tree,75,nom__Father's qualification_19,Father's qualification,19.0,0.0,True
+decision_tree,76,nom__Father's qualification_20,Father's qualification,20.0,0.0,True
+decision_tree,77,nom__Father's qualification_22,Father's qualification,22.0,0.0,True
+decision_tree,78,nom__Father's qualification_26,Father's qualification,26.0,0.0,True
+decision_tree,79,nom__Father's qualification_29,Father's qualification,29.0,0.0,True
+decision_tree,80,nom__Father's qualification_30,Father's qualification,30.0,0.0,True
+decision_tree,81,nom__Father's qualification_34,Father's qualification,34.0,0.0,True
+decision_tree,82,nom__Father's qualification_35,Father's qualification,35.0,0.0,True
+decision_tree,83,nom__Father's qualification_36,Father's qualification,36.0,0.0,True
+decision_tree,84,nom__Father's qualification_37,Father's qualification,37.0,0.0,True
+decision_tree,85,nom__Father's qualification_38,Father's qualification,38.0,0.0,True
+decision_tree,86,nom__Father's qualification_39,Father's qualification,39.0,0.0,True
+decision_tree,87,nom__Father's qualification_40,Father's qualification,40.0,0.0,True
+decision_tree,88,nom__Father's qualification_41,Father's qualification,41.0,0.0,True
+decision_tree,89,nom__Father's qualification_43,Father's qualification,43.0,0.0,True
+decision_tree,90,nom__Father's qualification_44,Father's qualification,44.0,0.0,True
+decision_tree,91,nom__Mother's occupation_0,Mother's occupation,0.0,0.0,True
+decision_tree,92,nom__Mother's occupation_1,Mother's occupation,1.0,0.0,True
+decision_tree,93,nom__Mother's occupation_2,Mother's occupation,2.0,0.0,True
+decision_tree,94,nom__Mother's occupation_3,Mother's occupation,3.0,0.0,True
+decision_tree,95,nom__Mother's occupation_4,Mother's occupation,4.0,0.0,True
+decision_tree,96,nom__Mother's occupation_5,Mother's occupation,5.0,0.0,True
+decision_tree,97,nom__Mother's occupation_6,Mother's occupation,6.0,0.0,True
+decision_tree,98,nom__Mother's occupation_7,Mother's occupation,7.0,0.0,True
+decision_tree,99,nom__Mother's occupation_8,Mother's occupation,8.0,0.0,True
+decision_tree,100,nom__Mother's occupation_9,Mother's occupation,9.0,0.0,True
+decision_tree,101,nom__Mother's occupation_10,Mother's occupation,10.0,0.0,True
+decision_tree,102,nom__Mother's occupation_90,Mother's occupation,90.0,0.0,True
+decision_tree,103,nom__Mother's occupation_99,Mother's occupation,99.0,0.0,True
+decision_tree,104,nom__Mother's occupation_123,Mother's occupation,123.0,0.0,True
+decision_tree,105,nom__Mother's occupation_131,Mother's occupation,131.0,0.0,True
+decision_tree,106,nom__Mother's occupation_132,Mother's occupation,132.0,0.0,True
+decision_tree,107,nom__Mother's occupation_134,Mother's occupation,134.0,0.0,True
+decision_tree,108,nom__Mother's occupation_141,Mother's occupation,141.0,0.0,True
+decision_tree,109,nom__Mother's occupation_143,Mother's occupation,143.0,0.0,True
+decision_tree,110,nom__Mother's occupation_144,Mother's occupation,144.0,0.0,True
+decision_tree,111,nom__Mother's occupation_151,Mother's occupation,151.0,0.0,True
+decision_tree,112,nom__Mother's occupation_152,Mother's occupation,152.0,0.0,True
+decision_tree,113,nom__Mother's occupation_175,Mother's occupation,175.0,0.0,True
+decision_tree,114,nom__Mother's occupation_191,Mother's occupation,191.0,0.0,True
+decision_tree,115,nom__Mother's occupation_192,Mother's occupation,192.0,0.0,True
+decision_tree,116,nom__Mother's occupation_193,Mother's occupation,193.0,0.0,True
+decision_tree,117,nom__Mother's occupation_194,Mother's occupation,194.0,0.0,True
+decision_tree,118,nom__Father's occupation_0,Father's occupation,0.0,0.0,True
+decision_tree,119,nom__Father's occupation_1,Father's occupation,1.0,0.0,True
+decision_tree,120,nom__Father's occupation_2,Father's occupation,2.0,0.0,True
+decision_tree,121,nom__Father's occupation_3,Father's occupation,3.0,0.0,True
+decision_tree,122,nom__Father's occupation_4,Father's occupation,4.0,0.0,True
+decision_tree,123,nom__Father's occupation_5,Father's occupation,5.0,0.0,True
+decision_tree,124,nom__Father's occupation_6,Father's occupation,6.0,0.0,True
+decision_tree,125,nom__Father's occupation_7,Father's occupation,7.0,0.0,True
+decision_tree,126,nom__Father's occupation_8,Father's occupation,8.0,0.0,True
+decision_tree,127,nom__Father's occupation_9,Father's occupation,9.0,0.0,True
+decision_tree,128,nom__Father's occupation_10,Father's occupation,10.0,0.0,True
+decision_tree,129,nom__Father's occupation_90,Father's occupation,90.0,0.0,True
+decision_tree,130,nom__Father's occupation_99,Father's occupation,99.0,0.0,True
+decision_tree,131,nom__Father's occupation_101,Father's occupation,101.0,0.0,True
+decision_tree,132,nom__Father's occupation_102,Father's occupation,102.0,0.0,True
+decision_tree,133,nom__Father's occupation_103,Father's occupation,103.0,0.0,True
+decision_tree,134,nom__Father's occupation_121,Father's occupation,121.0,0.0,True
+decision_tree,135,nom__Father's occupation_123,Father's occupation,123.0,0.0,True
+decision_tree,136,nom__Father's occupation_131,Father's occupation,131.0,0.0,True
+decision_tree,137,nom__Father's occupation_132,Father's occupation,132.0,0.0,True
+decision_tree,138,nom__Father's occupation_134,Father's occupation,134.0,0.0,True
+decision_tree,139,nom__Father's occupation_135,Father's occupation,135.0,0.0,True
+decision_tree,140,nom__Father's occupation_141,Father's occupation,141.0,0.0,True
+decision_tree,141,nom__Father's occupation_144,Father's occupation,144.0,0.0,True
+decision_tree,142,nom__Father's occupation_152,Father's occupation,152.0,0.0,True
+decision_tree,143,nom__Father's occupation_161,Father's occupation,161.0,0.0,True
+decision_tree,144,nom__Father's occupation_163,Father's occupation,163.0,0.0,True
+decision_tree,145,nom__Father's occupation_171,Father's occupation,171.0,0.0,True
+decision_tree,146,nom__Father's occupation_174,Father's occupation,174.0,0.0,True
+decision_tree,147,nom__Father's occupation_175,Father's occupation,175.0,0.0,True
+decision_tree,148,nom__Father's occupation_181,Father's occupation,181.0,0.0,True
+decision_tree,149,nom__Father's occupation_182,Father's occupation,182.0,0.0,True
+decision_tree,150,nom__Father's occupation_183,Father's occupation,183.0,0.0,True
+decision_tree,151,nom__Father's occupation_192,Father's occupation,192.0,0.0,True
+decision_tree,152,nom__Father's occupation_193,Father's occupation,193.0,0.0,True
+decision_tree,153,nom__Father's occupation_194,Father's occupation,194.0,0.0,True
+decision_tree,154,nom__Father's occupation_195,Father's occupation,195.0,0.0,True
+decision_tree,155,nom__Application mode_1,Application mode,1.0,0.007837874886244118,True
+decision_tree,156,nom__Application mode_2,Application mode,2.0,0.0,True
+decision_tree,157,nom__Application mode_5,Application mode,5.0,0.0,True
+decision_tree,158,nom__Application mode_7,Application mode,7.0,0.0,True
+decision_tree,159,nom__Application mode_10,Application mode,10.0,0.0,True
+decision_tree,160,nom__Application mode_15,Application mode,15.0,0.0,True
+decision_tree,161,nom__Application mode_16,Application mode,16.0,0.0,True
+decision_tree,162,nom__Application mode_17,Application mode,17.0,0.003252267558040663,True
+decision_tree,163,nom__Application mode_18,Application mode,18.0,0.0,True
+decision_tree,164,nom__Application mode_26,Application mode,26.0,0.0,True
+decision_tree,165,nom__Application mode_27,Application mode,27.0,0.0,True
+decision_tree,166,nom__Application mode_39,Application mode,39.0,0.0,True
+decision_tree,167,nom__Application mode_42,Application mode,42.0,0.0,True
+decision_tree,168,nom__Application mode_43,Application mode,43.0,0.0,True
+decision_tree,169,nom__Application mode_44,Application mode,44.0,0.0,True
+decision_tree,170,nom__Application mode_51,Application mode,51.0,0.0,True
+decision_tree,171,nom__Application mode_53,Application mode,53.0,0.0,True
+decision_tree,172,nom__Course_33,Course,33.0,0.0,True
+decision_tree,173,nom__Course_171,Course,171.0,0.0,True
+decision_tree,174,nom__Course_8014,Course,8014.0,0.003979087579821525,True
+decision_tree,175,nom__Course_9003,Course,9003.0,0.0,True
+decision_tree,176,nom__Course_9070,Course,9070.0,0.0,True
+decision_tree,177,nom__Course_9085,Course,9085.0,0.0,True
+decision_tree,178,nom__Course_9119,Course,9119.0,0.009672272820559403,True
+decision_tree,179,nom__Course_9130,Course,9130.0,0.008471555272388461,True
+decision_tree,180,nom__Course_9147,Course,9147.0,0.0,True
+decision_tree,181,nom__Course_9238,Course,9238.0,0.011809481580127908,True
+decision_tree,182,nom__Course_9254,Course,9254.0,0.0,True
+decision_tree,183,nom__Course_9500,Course,9500.0,0.0029894839429717786,True
+decision_tree,184,nom__Course_9556,Course,9556.0,0.0,True
+decision_tree,185,nom__Course_9670,Course,9670.0,0.0,True
+decision_tree,186,nom__Course_9773,Course,9773.0,0.002507917541712285,True
+decision_tree,187,nom__Course_9853,Course,9853.0,0.0,True
+decision_tree,188,nom__Course_9991,Course,9991.0,0.0,True
+decision_tree,189,nom__Previous qualification_1,Previous qualification,1.0,0.0019331844515407105,True
+decision_tree,190,nom__Previous qualification_2,Previous qualification,2.0,0.0,True
+decision_tree,191,nom__Previous qualification_3,Previous qualification,3.0,0.0,True
+decision_tree,192,nom__Previous qualification_4,Previous qualification,4.0,0.0,True
+decision_tree,193,nom__Previous qualification_5,Previous qualification,5.0,0.0,True
+decision_tree,194,nom__Previous qualification_6,Previous qualification,6.0,0.0,True
+decision_tree,195,nom__Previous qualification_9,Previous qualification,9.0,0.0,True
+decision_tree,196,nom__Previous qualification_10,Previous qualification,10.0,0.0,True
+decision_tree,197,nom__Previous qualification_12,Previous qualification,12.0,0.0,True
+decision_tree,198,nom__Previous qualification_14,Previous qualification,14.0,0.0,True
+decision_tree,199,nom__Previous qualification_15,Previous qualification,15.0,0.0,True
+decision_tree,200,nom__Previous qualification_19,Previous qualification,19.0,0.0,True
+decision_tree,201,nom__Previous qualification_38,Previous qualification,38.0,0.0,True
+decision_tree,202,nom__Previous qualification_39,Previous qualification,39.0,0.0,True
+decision_tree,203,nom__Previous qualification_40,Previous qualification,40.0,0.0,True
+decision_tree,204,nom__Previous qualification_42,Previous qualification,42.0,0.0,True
+decision_tree,205,nom__Previous qualification_43,Previous qualification,43.0,0.0,True
+decision_tree,206,bin__Displaced,Displaced,,0.0,True
+decision_tree,207,bin__Gender,Gender,,0.012195582522314459,True
+decision_tree,208,bin__International,International,,0.0,True
+decision_tree,209,bin__Educational special needs,Educational special needs,,0.0,True
+decision_tree,210,bin__Daytime/evening attendance,Daytime/evening attendance,,0.0022628444529137525,True
+random_forest,0,num__Age at enrollment,Age at enrollment,,0.0510459904008852,True
+random_forest,1,num__Application order,Application order,,0.014191600697518193,True
+random_forest,2,num__Previous qualification (grade),Previous qualification (grade),,0.043248630107275345,True
+random_forest,3,num__Admission grade,Admission grade,,0.0611594331558598,True
+random_forest,4,num__Curricular units 1st sem (credited),Curricular units 1st sem (credited),,0.007446969292833066,True
+random_forest,5,num__Curricular units 1st sem (enrolled),Curricular units 1st sem (enrolled),,0.03853016279177762,True
+random_forest,6,num__Curricular units 1st sem (evaluations),Curricular units 1st sem (evaluations),,0.04748844332627217,True
+random_forest,7,num__Curricular units 1st sem (approved),Curricular units 1st sem (approved),,0.33546612351095223,True
+random_forest,8,num__Curricular units 1st sem (grade),Curricular units 1st sem (grade),,0.07223858533659244,True
+random_forest,9,num__Curricular units 1st sem (without evaluations),Curricular units 1st sem (without evaluations),,0.006789984383670558,True
+random_forest,10,nom__Marital status_1,Marital status,1.0,0.0021474645978030176,True
+random_forest,11,nom__Marital status_2,Marital status,2.0,0.0022487118936665557,True
+random_forest,12,nom__Marital status_3,Marital status,3.0,0.0006543349134697709,True
+random_forest,13,nom__Marital status_4,Marital status,4.0,0.0015643870790712443,True
+random_forest,14,nom__Marital status_5,Marital status,5.0,0.0011933121357685045,True
+random_forest,15,nom__Marital status_6,Marital status,6.0,0.00024347939786674615,True
+random_forest,16,nom__Nacionality_1,Nacionality,1.0,0.0006937775529681212,True
+random_forest,17,nom__Nacionality_2,Nacionality,2.0,0.0,True
+random_forest,18,nom__Nacionality_6,Nacionality,6.0,0.0006684921746870051,True
+random_forest,19,nom__Nacionality_11,Nacionality,11.0,1.281088782378065e-05,True
+random_forest,20,nom__Nacionality_14,Nacionality,14.0,0.0,True
+random_forest,21,nom__Nacionality_17,Nacionality,17.0,5.177201570179296e-05,True
+random_forest,22,nom__Nacionality_21,Nacionality,21.0,0.00023562804444399377,True
+random_forest,23,nom__Nacionality_22,Nacionality,22.0,0.00015757510248897444,True
+random_forest,24,nom__Nacionality_24,Nacionality,24.0,0.0,True
+random_forest,25,nom__Nacionality_25,Nacionality,25.0,0.0,True
+random_forest,26,nom__Nacionality_26,Nacionality,26.0,0.0009319257107490946,True
+random_forest,27,nom__Nacionality_32,Nacionality,32.0,0.0,True
+random_forest,28,nom__Nacionality_41,Nacionality,41.0,0.0003006744488257058,True
+random_forest,29,nom__Nacionality_62,Nacionality,62.0,0.0,True
+random_forest,30,nom__Nacionality_100,Nacionality,100.0,0.00037960851528611204,True
+random_forest,31,nom__Nacionality_101,Nacionality,101.0,0.0,True
+random_forest,32,nom__Nacionality_103,Nacionality,103.0,1.1276020195757112e-05,True
+random_forest,33,nom__Nacionality_105,Nacionality,105.0,0.0006698850970181436,True
+random_forest,34,nom__Nacionality_109,Nacionality,109.0,0.0006067145518954276,True
+random_forest,35,nom__Mother's qualification_1,Mother's qualification,1.0,0.005865174284786799,True
+random_forest,36,nom__Mother's qualification_2,Mother's qualification,2.0,0.0018817062006410792,True
+random_forest,37,nom__Mother's qualification_3,Mother's qualification,3.0,0.004619704673946492,True
+random_forest,38,nom__Mother's qualification_4,Mother's qualification,4.0,0.0013943600110428156,True
+random_forest,39,nom__Mother's qualification_5,Mother's qualification,5.0,0.0009666581738252137,True
+random_forest,40,nom__Mother's qualification_6,Mother's qualification,6.0,5.925144033635255e-05,True
+random_forest,41,nom__Mother's qualification_9,Mother's qualification,9.0,0.00011287986931627847,True
+random_forest,42,nom__Mother's qualification_10,Mother's qualification,10.0,0.0,True
+random_forest,43,nom__Mother's qualification_11,Mother's qualification,11.0,2.7133210956712096e-05,True
+random_forest,44,nom__Mother's qualification_12,Mother's qualification,12.0,0.0010355660295532799,True
+random_forest,45,nom__Mother's qualification_14,Mother's qualification,14.0,0.0,True
+random_forest,46,nom__Mother's qualification_18,Mother's qualification,18.0,0.00021977943472323248,True
+random_forest,47,nom__Mother's qualification_19,Mother's qualification,19.0,0.00577193370853856,True
+random_forest,48,nom__Mother's qualification_26,Mother's qualification,26.0,3.5458753609333085e-05,True
+random_forest,49,nom__Mother's qualification_27,Mother's qualification,27.0,0.00020873934191876982,True
+random_forest,50,nom__Mother's qualification_29,Mother's qualification,29.0,0.00020248225045527537,True
+random_forest,51,nom__Mother's qualification_30,Mother's qualification,30.0,0.00020998756400993443,True
+random_forest,52,nom__Mother's qualification_34,Mother's qualification,34.0,0.0010476316795370519,True
+random_forest,53,nom__Mother's qualification_35,Mother's qualification,35.0,0.00013108065231584812,True
+random_forest,54,nom__Mother's qualification_36,Mother's qualification,36.0,0.0,True
+random_forest,55,nom__Mother's qualification_37,Mother's qualification,37.0,0.0065289309319292305,True
+random_forest,56,nom__Mother's qualification_38,Mother's qualification,38.0,0.004551402320698684,True
+random_forest,57,nom__Mother's qualification_39,Mother's qualification,39.0,0.0012229360842051262,True
+random_forest,58,nom__Mother's qualification_40,Mother's qualification,40.0,0.0003671301962959229,True
+random_forest,59,nom__Mother's qualification_41,Mother's qualification,41.0,1.9869789913777426e-05,True
+random_forest,60,nom__Mother's qualification_42,Mother's qualification,42.0,0.0,True
+random_forest,61,nom__Mother's qualification_43,Mother's qualification,43.0,0.0,True
+random_forest,62,nom__Father's qualification_1,Father's qualification,1.0,0.004897656583688067,True
+random_forest,63,nom__Father's qualification_2,Father's qualification,2.0,0.004590515764558843,True
+random_forest,64,nom__Father's qualification_3,Father's qualification,3.0,0.003724890787252574,True
+random_forest,65,nom__Father's qualification_4,Father's qualification,4.0,0.00112514771980589,True
+random_forest,66,nom__Father's qualification_5,Father's qualification,5.0,0.00018829457532639133,True
+random_forest,67,nom__Father's qualification_6,Father's qualification,6.0,0.0,True
+random_forest,68,nom__Father's qualification_9,Father's qualification,9.0,0.0001673749944876932,True
+random_forest,69,nom__Father's qualification_10,Father's qualification,10.0,0.0,True
+random_forest,70,nom__Father's qualification_11,Father's qualification,11.0,4.885443018672091e-05,True
+random_forest,71,nom__Father's qualification_12,Father's qualification,12.0,0.001214065746472564,True
+random_forest,72,nom__Father's qualification_13,Father's qualification,13.0,1.1340929009125963e-05,True
+random_forest,73,nom__Father's qualification_14,Father's qualification,14.0,2.4372682062017698e-05,True
+random_forest,74,nom__Father's qualification_18,Father's qualification,18.0,0.0003033138142203736,True
+random_forest,75,nom__Father's qualification_19,Father's qualification,19.0,0.005711103267895149,True
+random_forest,76,nom__Father's qualification_20,Father's qualification,20.0,0.0,True
+random_forest,77,nom__Father's qualification_22,Father's qualification,22.0,1.711692122177992e-05,True
+random_forest,78,nom__Father's qualification_26,Father's qualification,26.0,0.0,True
+random_forest,79,nom__Father's qualification_29,Father's qualification,29.0,0.0,True
+random_forest,80,nom__Father's qualification_30,Father's qualification,30.0,1.2503142634895621e-05,True
+random_forest,81,nom__Father's qualification_34,Father's qualification,34.0,0.00071896364245367,True
+random_forest,82,nom__Father's qualification_35,Father's qualification,35.0,6.687580142954863e-05,True
+random_forest,83,nom__Father's qualification_36,Father's qualification,36.0,1.0379385279417143e-05,True
+random_forest,84,nom__Father's qualification_37,Father's qualification,37.0,0.004978907635094582,True
+random_forest,85,nom__Father's qualification_38,Father's qualification,38.0,0.006885758070223352,True
+random_forest,86,nom__Father's qualification_39,Father's qualification,39.0,0.0010489105337293633,True
+random_forest,87,nom__Father's qualification_40,Father's qualification,40.0,0.0006115301288280634,True
+random_forest,88,nom__Father's qualification_41,Father's qualification,41.0,0.0,True
+random_forest,89,nom__Father's qualification_43,Father's qualification,43.0,3.1021204084013564e-05,True
+random_forest,90,nom__Father's qualification_44,Father's qualification,44.0,5.6374057153167486e-05,True
+random_forest,91,nom__Mother's occupation_0,Mother's occupation,0.0,0.0021916121690787713,True
+random_forest,92,nom__Mother's occupation_1,Mother's occupation,1.0,0.0015853356913767276,True
+random_forest,93,nom__Mother's occupation_2,Mother's occupation,2.0,0.0043042761459013874,True
+random_forest,94,nom__Mother's occupation_3,Mother's occupation,3.0,0.003573991151013566,True
+random_forest,95,nom__Mother's occupation_4,Mother's occupation,4.0,0.00502772247276271,True
+random_forest,96,nom__Mother's occupation_5,Mother's occupation,5.0,0.005359911409844812,True
+random_forest,97,nom__Mother's occupation_6,Mother's occupation,6.0,0.0020256650739080453,True
+random_forest,98,nom__Mother's occupation_7,Mother's occupation,7.0,0.0033173428163197406,True
+random_forest,99,nom__Mother's occupation_8,Mother's occupation,8.0,0.0013840086565839202,True
+random_forest,100,nom__Mother's occupation_9,Mother's occupation,9.0,0.0078668975146387,True
+random_forest,101,nom__Mother's occupation_10,Mother's occupation,10.0,7.71962778042773e-05,True
+random_forest,102,nom__Mother's occupation_90,Mother's occupation,90.0,0.001304894514742056,True
+random_forest,103,nom__Mother's occupation_99,Mother's occupation,99.0,5.4284014248410805e-05,True
+random_forest,104,nom__Mother's occupation_123,Mother's occupation,123.0,0.0,True
+random_forest,105,nom__Mother's occupation_131,Mother's occupation,131.0,4.6221074571256854e-05,True
+random_forest,106,nom__Mother's occupation_132,Mother's occupation,132.0,0.00010057737602955952,True
+random_forest,107,nom__Mother's occupation_134,Mother's occupation,134.0,0.0006930774260576035,True
+random_forest,108,nom__Mother's occupation_141,Mother's occupation,141.0,0.0002492253976553837,True
+random_forest,109,nom__Mother's occupation_143,Mother's occupation,143.0,0.0,True
+random_forest,110,nom__Mother's occupation_144,Mother's occupation,144.0,4.8369257844252565e-05,True
+random_forest,111,nom__Mother's occupation_151,Mother's occupation,151.0,8.131006441313644e-05,True
+random_forest,112,nom__Mother's occupation_152,Mother's occupation,152.0,0.0,True
+random_forest,113,nom__Mother's occupation_175,Mother's occupation,175.0,0.00016707081307936283,True
+random_forest,114,nom__Mother's occupation_191,Mother's occupation,191.0,0.0008911407777051525,True
+random_forest,115,nom__Mother's occupation_192,Mother's occupation,192.0,0.0011433483155250228,True
+random_forest,116,nom__Mother's occupation_193,Mother's occupation,193.0,0.0,True
+random_forest,117,nom__Mother's occupation_194,Mother's occupation,194.0,0.0013528818791946023,True
+random_forest,118,nom__Father's occupation_0,Father's occupation,0.0,0.0010496693819850651,True
+random_forest,119,nom__Father's occupation_1,Father's occupation,1.0,0.0018850098961503783,True
+random_forest,120,nom__Father's occupation_2,Father's occupation,2.0,0.003164748741308154,True
+random_forest,121,nom__Father's occupation_3,Father's occupation,3.0,0.0038845848232606154,True
+random_forest,122,nom__Father's occupation_4,Father's occupation,4.0,0.004574329247506563,True
+random_forest,123,nom__Father's occupation_5,Father's occupation,5.0,0.006195104349816022,True
+random_forest,124,nom__Father's occupation_6,Father's occupation,6.0,0.00400822026095373,True
+random_forest,125,nom__Father's occupation_7,Father's occupation,7.0,0.004554337018744862,True
+random_forest,126,nom__Father's occupation_8,Father's occupation,8.0,0.0037399509882236996,True
+random_forest,127,nom__Father's occupation_9,Father's occupation,9.0,0.006834321045253682,True
+random_forest,128,nom__Father's occupation_10,Father's occupation,10.0,0.0033028820155662567,True
+random_forest,129,nom__Father's occupation_90,Father's occupation,90.0,0.0013034594875212305,True
+random_forest,130,nom__Father's occupation_99,Father's occupation,99.0,0.00010543139929243585,True
+random_forest,131,nom__Father's occupation_101,Father's occupation,101.0,0.0,True
+random_forest,132,nom__Father's occupation_102,Father's occupation,102.0,7.868386176755355e-05,True
+random_forest,133,nom__Father's occupation_103,Father's occupation,103.0,0.00010328293216302654,True
+random_forest,134,nom__Father's occupation_121,Father's occupation,121.0,0.00011673865525381696,True
+random_forest,135,nom__Father's occupation_123,Father's occupation,123.0,5.4021801064124305e-05,True
+random_forest,136,nom__Father's occupation_131,Father's occupation,131.0,2.2638606750758664e-05,True
+random_forest,137,nom__Father's occupation_132,Father's occupation,132.0,8.825418487035134e-05,True
+random_forest,138,nom__Father's occupation_134,Father's occupation,134.0,0.0005748443517780365,True
+random_forest,139,nom__Father's occupation_135,Father's occupation,135.0,1.0007489733377809e-05,True
+random_forest,140,nom__Father's occupation_141,Father's occupation,141.0,0.0,True
+random_forest,141,nom__Father's occupation_144,Father's occupation,144.0,9.807995020995446e-05,True
+random_forest,142,nom__Father's occupation_152,Father's occupation,152.0,0.0001500714773219576,True
+random_forest,143,nom__Father's occupation_161,Father's occupation,161.0,1.3960786909032617e-05,True
+random_forest,144,nom__Father's occupation_163,Father's occupation,163.0,0.0,True
+random_forest,145,nom__Father's occupation_171,Father's occupation,171.0,0.0001343607049730669,True
+random_forest,146,nom__Father's occupation_174,Father's occupation,174.0,0.0,True
+random_forest,147,nom__Father's occupation_175,Father's occupation,175.0,0.0,True
+random_forest,148,nom__Father's occupation_181,Father's occupation,181.0,2.4075780696234126e-05,True
+random_forest,149,nom__Father's occupation_182,Father's occupation,182.0,0.00048472955775466693,True
+random_forest,150,nom__Father's occupation_183,Father's occupation,183.0,0.0,True
+random_forest,151,nom__Father's occupation_192,Father's occupation,192.0,0.00010803942658268252,True
+random_forest,152,nom__Father's occupation_193,Father's occupation,193.0,0.0005241429882545266,True
+random_forest,153,nom__Father's occupation_194,Father's occupation,194.0,0.0,True
+random_forest,154,nom__Father's occupation_195,Father's occupation,195.0,0.0,True
+random_forest,155,nom__Application mode_1,Application mode,1.0,0.00796155211102907,True
+random_forest,156,nom__Application mode_2,Application mode,2.0,1.3365920576248643e-05,True
+random_forest,157,nom__Application mode_5,Application mode,5.0,0.0009327842881141354,True
+random_forest,158,nom__Application mode_7,Application mode,7.0,0.000910408439948318,True
+random_forest,159,nom__Application mode_10,Application mode,10.0,1.3229699339984799e-05,True
+random_forest,160,nom__Application mode_15,Application mode,15.0,0.0013768863599204857,True
+random_forest,161,nom__Application mode_16,Application mode,16.0,0.00148630501916418,True
+random_forest,162,nom__Application mode_17,Application mode,17.0,0.006160651325877369,True
+random_forest,163,nom__Application mode_18,Application mode,18.0,0.0018768367058559045,True
+random_forest,164,nom__Application mode_26,Application mode,26.0,0.0,True
+random_forest,165,nom__Application mode_27,Application mode,27.0,0.0003448590442261562,True
+random_forest,166,nom__Application mode_39,Application mode,39.0,0.003389004609265921,True
+random_forest,167,nom__Application mode_42,Application mode,42.0,0.0008562539302859983,True
+random_forest,168,nom__Application mode_43,Application mode,43.0,0.005973123016996678,True
+random_forest,169,nom__Application mode_44,Application mode,44.0,0.0015093972538290305,True
+random_forest,170,nom__Application mode_51,Application mode,51.0,0.002042746953891701,True
+random_forest,171,nom__Application mode_53,Application mode,53.0,0.00026089502687108693,True
+random_forest,172,nom__Course_33,Course,33.0,0.0006756470503586128,True
+random_forest,173,nom__Course_171,Course,171.0,0.010557385936640082,True
+random_forest,174,nom__Course_8014,Course,8014.0,0.002024201104151632,True
+random_forest,175,nom__Course_9003,Course,9003.0,0.0012875232010559185,True
+random_forest,176,nom__Course_9070,Course,9070.0,0.0028414086127878323,True
+random_forest,177,nom__Course_9085,Course,9085.0,0.0031163689916362865,True
+random_forest,178,nom__Course_9119,Course,9119.0,0.009759226886482987,True
+random_forest,179,nom__Course_9130,Course,9130.0,0.0056493371994986285,True
+random_forest,180,nom__Course_9147,Course,9147.0,0.0038924705105760644,True
+random_forest,181,nom__Course_9238,Course,9238.0,0.008704504469482136,True
+random_forest,182,nom__Course_9254,Course,9254.0,0.002743021916285579,True
+random_forest,183,nom__Course_9500,Course,9500.0,0.0024574118978771165,True
+random_forest,184,nom__Course_9556,Course,9556.0,0.0008984042791309151,True
+random_forest,185,nom__Course_9670,Course,9670.0,0.0037465334046679045,True
+random_forest,186,nom__Course_9773,Course,9773.0,0.004204171192455926,True
+random_forest,187,nom__Course_9853,Course,9853.0,0.008712172837246195,True
+random_forest,188,nom__Course_9991,Course,9991.0,0.0025075895012899386,True
+random_forest,189,nom__Previous qualification_1,Previous qualification,1.0,0.003331842765593072,True
+random_forest,190,nom__Previous qualification_2,Previous qualification,2.0,0.0008915001051068535,True
+random_forest,191,nom__Previous qualification_3,Previous qualification,3.0,0.0006111239056501302,True
+random_forest,192,nom__Previous qualification_4,Previous qualification,4.0,0.0,True
+random_forest,193,nom__Previous qualification_5,Previous qualification,5.0,0.0,True
+random_forest,194,nom__Previous qualification_6,Previous qualification,6.0,0.00014563315929376326,True
+random_forest,195,nom__Previous qualification_9,Previous qualification,9.0,0.0,True
+random_forest,196,nom__Previous qualification_10,Previous qualification,10.0,0.0,True
+random_forest,197,nom__Previous qualification_12,Previous qualification,12.0,0.0009682651354288518,True
+random_forest,198,nom__Previous qualification_14,Previous qualification,14.0,0.0,True
+random_forest,199,nom__Previous qualification_15,Previous qualification,15.0,8.891097669501921e-05,True
+random_forest,200,nom__Previous qualification_19,Previous qualification,19.0,0.002775854388827311,True
+random_forest,201,nom__Previous qualification_38,Previous qualification,38.0,6.0534032467836064e-05,True
+random_forest,202,nom__Previous qualification_39,Previous qualification,39.0,0.0014890541887972398,True
+random_forest,203,nom__Previous qualification_40,Previous qualification,40.0,0.0016235701945156889,True
+random_forest,204,nom__Previous qualification_42,Previous qualification,42.0,0.00027833172917301807,True
+random_forest,205,nom__Previous qualification_43,Previous qualification,43.0,1.0854804303978826e-05,True
+random_forest,206,bin__Displaced,Displaced,,0.00671160167736243,True
+random_forest,207,bin__Gender,Gender,,0.012448867133672378,True
+random_forest,208,bin__International,International,,0.0010235778651363264,True
+random_forest,209,bin__Educational special needs,Educational special needs,,0.0025540809187824705,True
+random_forest,210,bin__Daytime/evening attendance,Daytime/evening attendance,,0.0027635552573938116,True
+adaboost,0,num__Age at enrollment,Age at enrollment,,0.06967511170757865,True
+adaboost,1,num__Application order,Application order,,0.0,True
+adaboost,2,num__Previous qualification (grade),Previous qualification (grade),,0.0,True
+adaboost,3,num__Admission grade,Admission grade,,0.025482312187956456,True
+adaboost,4,num__Curricular units 1st sem (credited),Curricular units 1st sem (credited),,0.0,True
+adaboost,5,num__Curricular units 1st sem (enrolled),Curricular units 1st sem (enrolled),,0.12854468124118415,True
+adaboost,6,num__Curricular units 1st sem (evaluations),Curricular units 1st sem (evaluations),,0.030589694097931913,True
+adaboost,7,num__Curricular units 1st sem (approved),Curricular units 1st sem (approved),,0.23763954192039355,True
+adaboost,8,num__Curricular units 1st sem (grade),Curricular units 1st sem (grade),,0.06651677019382987,True
+adaboost,9,num__Curricular units 1st sem (without evaluations),Curricular units 1st sem (without evaluations),,0.0033978845105779396,True
+adaboost,10,nom__Marital status_1,Marital status,1.0,0.0,True
+adaboost,11,nom__Marital status_2,Marital status,2.0,0.0,True
+adaboost,12,nom__Marital status_3,Marital status,3.0,0.0,True
+adaboost,13,nom__Marital status_4,Marital status,4.0,0.0,True
+adaboost,14,nom__Marital status_5,Marital status,5.0,0.0,True
+adaboost,15,nom__Marital status_6,Marital status,6.0,0.0,True
+adaboost,16,nom__Nacionality_1,Nacionality,1.0,0.0,True
+adaboost,17,nom__Nacionality_2,Nacionality,2.0,0.0,True
+adaboost,18,nom__Nacionality_6,Nacionality,6.0,0.0,True
+adaboost,19,nom__Nacionality_11,Nacionality,11.0,0.0,True
+adaboost,20,nom__Nacionality_14,Nacionality,14.0,0.0,True
+adaboost,21,nom__Nacionality_17,Nacionality,17.0,0.0,True
+adaboost,22,nom__Nacionality_21,Nacionality,21.0,0.0,True
+adaboost,23,nom__Nacionality_22,Nacionality,22.0,0.0,True
+adaboost,24,nom__Nacionality_24,Nacionality,24.0,0.0,True
+adaboost,25,nom__Nacionality_25,Nacionality,25.0,0.0,True
+adaboost,26,nom__Nacionality_26,Nacionality,26.0,0.0,True
+adaboost,27,nom__Nacionality_32,Nacionality,32.0,0.0,True
+adaboost,28,nom__Nacionality_41,Nacionality,41.0,0.0,True
+adaboost,29,nom__Nacionality_62,Nacionality,62.0,0.0,True
+adaboost,30,nom__Nacionality_100,Nacionality,100.0,0.0,True
+adaboost,31,nom__Nacionality_101,Nacionality,101.0,0.0,True
+adaboost,32,nom__Nacionality_103,Nacionality,103.0,0.0,True
+adaboost,33,nom__Nacionality_105,Nacionality,105.0,0.0,True
+adaboost,34,nom__Nacionality_109,Nacionality,109.0,0.0,True
+adaboost,35,nom__Mother's qualification_1,Mother's qualification,1.0,0.0,True
+adaboost,36,nom__Mother's qualification_2,Mother's qualification,2.0,0.0,True
+adaboost,37,nom__Mother's qualification_3,Mother's qualification,3.0,0.0,True
+adaboost,38,nom__Mother's qualification_4,Mother's qualification,4.0,0.0,True
+adaboost,39,nom__Mother's qualification_5,Mother's qualification,5.0,0.0,True
+adaboost,40,nom__Mother's qualification_6,Mother's qualification,6.0,0.0,True
+adaboost,41,nom__Mother's qualification_9,Mother's qualification,9.0,0.0,True
+adaboost,42,nom__Mother's qualification_10,Mother's qualification,10.0,0.0,True
+adaboost,43,nom__Mother's qualification_11,Mother's qualification,11.0,0.0,True
+adaboost,44,nom__Mother's qualification_12,Mother's qualification,12.0,0.0,True
+adaboost,45,nom__Mother's qualification_14,Mother's qualification,14.0,0.0,True
+adaboost,46,nom__Mother's qualification_18,Mother's qualification,18.0,0.0,True
+adaboost,47,nom__Mother's qualification_19,Mother's qualification,19.0,0.0,True
+adaboost,48,nom__Mother's qualification_26,Mother's qualification,26.0,0.0,True
+adaboost,49,nom__Mother's qualification_27,Mother's qualification,27.0,0.0,True
+adaboost,50,nom__Mother's qualification_29,Mother's qualification,29.0,0.0,True
+adaboost,51,nom__Mother's qualification_30,Mother's qualification,30.0,0.0,True
+adaboost,52,nom__Mother's qualification_34,Mother's qualification,34.0,0.0,True
+adaboost,53,nom__Mother's qualification_35,Mother's qualification,35.0,0.0,True
+adaboost,54,nom__Mother's qualification_36,Mother's qualification,36.0,0.0,True
+adaboost,55,nom__Mother's qualification_37,Mother's qualification,37.0,0.0,True
+adaboost,56,nom__Mother's qualification_38,Mother's qualification,38.0,0.005177775449501737,True
+adaboost,57,nom__Mother's qualification_39,Mother's qualification,39.0,0.0,True
+adaboost,58,nom__Mother's qualification_40,Mother's qualification,40.0,0.0,True
+adaboost,59,nom__Mother's qualification_41,Mother's qualification,41.0,0.0,True
+adaboost,60,nom__Mother's qualification_42,Mother's qualification,42.0,0.0,True
+adaboost,61,nom__Mother's qualification_43,Mother's qualification,43.0,0.0,True
+adaboost,62,nom__Father's qualification_1,Father's qualification,1.0,0.0,True
+adaboost,63,nom__Father's qualification_2,Father's qualification,2.0,0.004187145430282795,True
+adaboost,64,nom__Father's qualification_3,Father's qualification,3.0,0.0,True
+adaboost,65,nom__Father's qualification_4,Father's qualification,4.0,0.0,True
+adaboost,66,nom__Father's qualification_5,Father's qualification,5.0,0.0,True
+adaboost,67,nom__Father's qualification_6,Father's qualification,6.0,0.0,True
+adaboost,68,nom__Father's qualification_9,Father's qualification,9.0,0.0,True
+adaboost,69,nom__Father's qualification_10,Father's qualification,10.0,0.0,True
+adaboost,70,nom__Father's qualification_11,Father's qualification,11.0,0.0,True
+adaboost,71,nom__Father's qualification_12,Father's qualification,12.0,0.0,True
+adaboost,72,nom__Father's qualification_13,Father's qualification,13.0,0.0,True
+adaboost,73,nom__Father's qualification_14,Father's qualification,14.0,0.0,True
+adaboost,74,nom__Father's qualification_18,Father's qualification,18.0,0.0,True
+adaboost,75,nom__Father's qualification_19,Father's qualification,19.0,0.0,True
+adaboost,76,nom__Father's qualification_20,Father's qualification,20.0,0.0,True
+adaboost,77,nom__Father's qualification_22,Father's qualification,22.0,0.0,True
+adaboost,78,nom__Father's qualification_26,Father's qualification,26.0,0.0,True
+adaboost,79,nom__Father's qualification_29,Father's qualification,29.0,0.0,True
+adaboost,80,nom__Father's qualification_30,Father's qualification,30.0,0.0,True
+adaboost,81,nom__Father's qualification_34,Father's qualification,34.0,0.0,True
+adaboost,82,nom__Father's qualification_35,Father's qualification,35.0,0.0,True
+adaboost,83,nom__Father's qualification_36,Father's qualification,36.0,0.0,True
+adaboost,84,nom__Father's qualification_37,Father's qualification,37.0,0.0,True
+adaboost,85,nom__Father's qualification_38,Father's qualification,38.0,0.0,True
+adaboost,86,nom__Father's qualification_39,Father's qualification,39.0,0.0,True
+adaboost,87,nom__Father's qualification_40,Father's qualification,40.0,0.0,True
+adaboost,88,nom__Father's qualification_41,Father's qualification,41.0,0.0,True
+adaboost,89,nom__Father's qualification_43,Father's qualification,43.0,0.0,True
+adaboost,90,nom__Father's qualification_44,Father's qualification,44.0,0.0,True
+adaboost,91,nom__Mother's occupation_0,Mother's occupation,0.0,0.08165307123175132,True
+adaboost,92,nom__Mother's occupation_1,Mother's occupation,1.0,0.0,True
+adaboost,93,nom__Mother's occupation_2,Mother's occupation,2.0,0.0,True
+adaboost,94,nom__Mother's occupation_3,Mother's occupation,3.0,0.0,True
+adaboost,95,nom__Mother's occupation_4,Mother's occupation,4.0,0.0,True
+adaboost,96,nom__Mother's occupation_5,Mother's occupation,5.0,0.0,True
+adaboost,97,nom__Mother's occupation_6,Mother's occupation,6.0,0.0,True
+adaboost,98,nom__Mother's occupation_7,Mother's occupation,7.0,0.0,True
+adaboost,99,nom__Mother's occupation_8,Mother's occupation,8.0,0.0,True
+adaboost,100,nom__Mother's occupation_9,Mother's occupation,9.0,0.0,True
+adaboost,101,nom__Mother's occupation_10,Mother's occupation,10.0,0.0,True
+adaboost,102,nom__Mother's occupation_90,Mother's occupation,90.0,0.08764618695737955,True
+adaboost,103,nom__Mother's occupation_99,Mother's occupation,99.0,0.0,True
+adaboost,104,nom__Mother's occupation_123,Mother's occupation,123.0,0.0,True
+adaboost,105,nom__Mother's occupation_131,Mother's occupation,131.0,0.0,True
+adaboost,106,nom__Mother's occupation_132,Mother's occupation,132.0,0.0,True
+adaboost,107,nom__Mother's occupation_134,Mother's occupation,134.0,0.0,True
+adaboost,108,nom__Mother's occupation_141,Mother's occupation,141.0,0.0,True
+adaboost,109,nom__Mother's occupation_143,Mother's occupation,143.0,0.0,True
+adaboost,110,nom__Mother's occupation_144,Mother's occupation,144.0,0.0,True
+adaboost,111,nom__Mother's occupation_151,Mother's occupation,151.0,0.0,True
+adaboost,112,nom__Mother's occupation_152,Mother's occupation,152.0,0.0,True
+adaboost,113,nom__Mother's occupation_175,Mother's occupation,175.0,0.0,True
+adaboost,114,nom__Mother's occupation_191,Mother's occupation,191.0,0.0,True
+adaboost,115,nom__Mother's occupation_192,Mother's occupation,192.0,0.0,True
+adaboost,116,nom__Mother's occupation_193,Mother's occupation,193.0,0.0,True
+adaboost,117,nom__Mother's occupation_194,Mother's occupation,194.0,0.0,True
+adaboost,118,nom__Father's occupation_0,Father's occupation,0.0,0.0,True
+adaboost,119,nom__Father's occupation_1,Father's occupation,1.0,0.0,True
+adaboost,120,nom__Father's occupation_2,Father's occupation,2.0,0.0,True
+adaboost,121,nom__Father's occupation_3,Father's occupation,3.0,0.0,True
+adaboost,122,nom__Father's occupation_4,Father's occupation,4.0,0.0,True
+adaboost,123,nom__Father's occupation_5,Father's occupation,5.0,0.0,True
+adaboost,124,nom__Father's occupation_6,Father's occupation,6.0,0.0,True
+adaboost,125,nom__Father's occupation_7,Father's occupation,7.0,0.0,True
+adaboost,126,nom__Father's occupation_8,Father's occupation,8.0,0.0,True
+adaboost,127,nom__Father's occupation_9,Father's occupation,9.0,0.0,True
+adaboost,128,nom__Father's occupation_10,Father's occupation,10.0,0.0,True
+adaboost,129,nom__Father's occupation_90,Father's occupation,90.0,0.017412258148466992,True
+adaboost,130,nom__Father's occupation_99,Father's occupation,99.0,0.0,True
+adaboost,131,nom__Father's occupation_101,Father's occupation,101.0,0.0,True
+adaboost,132,nom__Father's occupation_102,Father's occupation,102.0,0.0,True
+adaboost,133,nom__Father's occupation_103,Father's occupation,103.0,0.0,True
+adaboost,134,nom__Father's occupation_121,Father's occupation,121.0,0.0,True
+adaboost,135,nom__Father's occupation_123,Father's occupation,123.0,0.0,True
+adaboost,136,nom__Father's occupation_131,Father's occupation,131.0,0.0,True
+adaboost,137,nom__Father's occupation_132,Father's occupation,132.0,0.0,True
+adaboost,138,nom__Father's occupation_134,Father's occupation,134.0,0.0,True
+adaboost,139,nom__Father's occupation_135,Father's occupation,135.0,0.0,True
+adaboost,140,nom__Father's occupation_141,Father's occupation,141.0,0.0,True
+adaboost,141,nom__Father's occupation_144,Father's occupation,144.0,0.0,True
+adaboost,142,nom__Father's occupation_152,Father's occupation,152.0,0.0,True
+adaboost,143,nom__Father's occupation_161,Father's occupation,161.0,0.0,True
+adaboost,144,nom__Father's occupation_163,Father's occupation,163.0,0.0,True
+adaboost,145,nom__Father's occupation_171,Father's occupation,171.0,0.0,True
+adaboost,146,nom__Father's occupation_174,Father's occupation,174.0,0.0,True
+adaboost,147,nom__Father's occupation_175,Father's occupation,175.0,0.0,True
+adaboost,148,nom__Father's occupation_181,Father's occupation,181.0,0.0,True
+adaboost,149,nom__Father's occupation_182,Father's occupation,182.0,0.0,True
+adaboost,150,nom__Father's occupation_183,Father's occupation,183.0,0.0,True
+adaboost,151,nom__Father's occupation_192,Father's occupation,192.0,0.0,True
+adaboost,152,nom__Father's occupation_193,Father's occupation,193.0,0.0,True
+adaboost,153,nom__Father's occupation_194,Father's occupation,194.0,0.0,True
+adaboost,154,nom__Father's occupation_195,Father's occupation,195.0,0.0,True
+adaboost,155,nom__Application mode_1,Application mode,1.0,0.010767129461620426,True
+adaboost,156,nom__Application mode_2,Application mode,2.0,0.0,True
+adaboost,157,nom__Application mode_5,Application mode,5.0,0.0,True
+adaboost,158,nom__Application mode_7,Application mode,7.0,0.010607901632981885,True
+adaboost,159,nom__Application mode_10,Application mode,10.0,0.0,True
+adaboost,160,nom__Application mode_15,Application mode,15.0,0.0,True
+adaboost,161,nom__Application mode_16,Application mode,16.0,0.0,True
+adaboost,162,nom__Application mode_17,Application mode,17.0,0.0,True
+adaboost,163,nom__Application mode_18,Application mode,18.0,0.0,True
+adaboost,164,nom__Application mode_26,Application mode,26.0,0.0,True
+adaboost,165,nom__Application mode_27,Application mode,27.0,0.0,True
+adaboost,166,nom__Application mode_39,Application mode,39.0,0.0,True
+adaboost,167,nom__Application mode_42,Application mode,42.0,0.0,True
+adaboost,168,nom__Application mode_43,Application mode,43.0,0.0,True
+adaboost,169,nom__Application mode_44,Application mode,44.0,0.0,True
+adaboost,170,nom__Application mode_51,Application mode,51.0,0.0,True
+adaboost,171,nom__Application mode_53,Application mode,53.0,0.0,True
+adaboost,172,nom__Course_33,Course,33.0,0.0,True
+adaboost,173,nom__Course_171,Course,171.0,0.0,True
+adaboost,174,nom__Course_8014,Course,8014.0,0.030038572013699586,True
+adaboost,175,nom__Course_9003,Course,9003.0,0.0,True
+adaboost,176,nom__Course_9070,Course,9070.0,0.0,True
+adaboost,177,nom__Course_9085,Course,9085.0,0.0,True
+adaboost,178,nom__Course_9119,Course,9119.0,0.08950088148840976,True
+adaboost,179,nom__Course_9130,Course,9130.0,0.007084365290226392,True
+adaboost,180,nom__Course_9147,Course,9147.0,0.0,True
+adaboost,181,nom__Course_9238,Course,9238.0,0.026553907888393617,True
+adaboost,182,nom__Course_9254,Course,9254.0,0.0,True
+adaboost,183,nom__Course_9500,Course,9500.0,0.0065982696539033225,True
+adaboost,184,nom__Course_9556,Course,9556.0,0.0,True
+adaboost,185,nom__Course_9670,Course,9670.0,0.0,True
+adaboost,186,nom__Course_9773,Course,9773.0,0.010325383697772672,True
+adaboost,187,nom__Course_9853,Course,9853.0,0.039361210215872175,True
+adaboost,188,nom__Course_9991,Course,9991.0,0.0,True
+adaboost,189,nom__Previous qualification_1,Previous qualification,1.0,0.0,True
+adaboost,190,nom__Previous qualification_2,Previous qualification,2.0,0.0,True
+adaboost,191,nom__Previous qualification_3,Previous qualification,3.0,0.0,True
+adaboost,192,nom__Previous qualification_4,Previous qualification,4.0,0.0,True
+adaboost,193,nom__Previous qualification_5,Previous qualification,5.0,0.0,True
+adaboost,194,nom__Previous qualification_6,Previous qualification,6.0,0.0,True
+adaboost,195,nom__Previous qualification_9,Previous qualification,9.0,0.0,True
+adaboost,196,nom__Previous qualification_10,Previous qualification,10.0,0.0,True
+adaboost,197,nom__Previous qualification_12,Previous qualification,12.0,0.0,True
+adaboost,198,nom__Previous qualification_14,Previous qualification,14.0,0.0,True
+adaboost,199,nom__Previous qualification_15,Previous qualification,15.0,0.0,True
+adaboost,200,nom__Previous qualification_19,Previous qualification,19.0,0.0,True
+adaboost,201,nom__Previous qualification_38,Previous qualification,38.0,0.0,True
+adaboost,202,nom__Previous qualification_39,Previous qualification,39.0,0.0,True
+adaboost,203,nom__Previous qualification_40,Previous qualification,40.0,0.0,True
+adaboost,204,nom__Previous qualification_42,Previous qualification,42.0,0.0,True
+adaboost,205,nom__Previous qualification_43,Previous qualification,43.0,0.0,True
+adaboost,206,bin__Displaced,Displaced,,0.0,True
+adaboost,207,bin__Gender,Gender,,0.011239945580285458,True
+adaboost,208,bin__International,International,,0.0,True
+adaboost,209,bin__Educational special needs,Educational special needs,,0.0,True
+adaboost,210,bin__Daytime/evening attendance,Daytime/evening attendance,,0.0,True
+gradient_boosting,0,num__Age at enrollment,Age at enrollment,,0.05566490555987846,True
+gradient_boosting,1,num__Application order,Application order,,0.007920416648078549,True
+gradient_boosting,2,num__Previous qualification (grade),Previous qualification (grade),,0.022270120001777312,True
+gradient_boosting,3,num__Admission grade,Admission grade,,0.03908177988134977,True
+gradient_boosting,4,num__Curricular units 1st sem (credited),Curricular units 1st sem (credited),,0.0071981350268129135,True
+gradient_boosting,5,num__Curricular units 1st sem (enrolled),Curricular units 1st sem (enrolled),,0.05641215841306648,True
+gradient_boosting,6,num__Curricular units 1st sem (evaluations),Curricular units 1st sem (evaluations),,0.047051001969643916,True
+gradient_boosting,7,num__Curricular units 1st sem (approved),Curricular units 1st sem (approved),,0.4765646319187544,True
+gradient_boosting,8,num__Curricular units 1st sem (grade),Curricular units 1st sem (grade),,0.07267985633400952,True
+gradient_boosting,9,num__Curricular units 1st sem (without evaluations),Curricular units 1st sem (without evaluations),,0.0042512875536830814,True
+gradient_boosting,10,nom__Marital status_1,Marital status,1.0,0.00041937988853897167,True
+gradient_boosting,11,nom__Marital status_2,Marital status,2.0,0.0005981636578759228,True
+gradient_boosting,12,nom__Marital status_3,Marital status,3.0,0.0007385903479821518,True
+gradient_boosting,13,nom__Marital status_4,Marital status,4.0,0.0008727554469014664,True
+gradient_boosting,14,nom__Marital status_5,Marital status,5.0,0.00015008819720601382,True
+gradient_boosting,15,nom__Marital status_6,Marital status,6.0,0.0002557873797789531,True
+gradient_boosting,16,nom__Nacionality_1,Nacionality,1.0,7.641630149868958e-05,True
+gradient_boosting,17,nom__Nacionality_2,Nacionality,2.0,0.0,True
+gradient_boosting,18,nom__Nacionality_6,Nacionality,6.0,0.0004508680728642344,True
+gradient_boosting,19,nom__Nacionality_11,Nacionality,11.0,0.0,True
+gradient_boosting,20,nom__Nacionality_14,Nacionality,14.0,0.0,True
+gradient_boosting,21,nom__Nacionality_17,Nacionality,17.0,0.0007970662845623108,True
+gradient_boosting,22,nom__Nacionality_21,Nacionality,21.0,2.8131548929482553e-05,True
+gradient_boosting,23,nom__Nacionality_22,Nacionality,22.0,0.0005292981375641395,True
+gradient_boosting,24,nom__Nacionality_24,Nacionality,24.0,0.0,True
+gradient_boosting,25,nom__Nacionality_25,Nacionality,25.0,0.0,True
+gradient_boosting,26,nom__Nacionality_26,Nacionality,26.0,0.0017130065531004378,True
+gradient_boosting,27,nom__Nacionality_32,Nacionality,32.0,0.0,True
+gradient_boosting,28,nom__Nacionality_41,Nacionality,41.0,0.00020699280398799635,True
+gradient_boosting,29,nom__Nacionality_62,Nacionality,62.0,0.0,True
+gradient_boosting,30,nom__Nacionality_100,Nacionality,100.0,0.0009073181848271105,True
+gradient_boosting,31,nom__Nacionality_101,Nacionality,101.0,0.0,True
+gradient_boosting,32,nom__Nacionality_103,Nacionality,103.0,0.0002573486835818231,True
+gradient_boosting,33,nom__Nacionality_105,Nacionality,105.0,0.0011767928814632013,True
+gradient_boosting,34,nom__Nacionality_109,Nacionality,109.0,0.0012543780077680223,True
+gradient_boosting,35,nom__Mother's qualification_1,Mother's qualification,1.0,0.004092737512676364,True
+gradient_boosting,36,nom__Mother's qualification_2,Mother's qualification,2.0,0.0003772464184455031,True
+gradient_boosting,37,nom__Mother's qualification_3,Mother's qualification,3.0,0.0023377008097887246,True
+gradient_boosting,38,nom__Mother's qualification_4,Mother's qualification,4.0,0.0014451944070143303,True
+gradient_boosting,39,nom__Mother's qualification_5,Mother's qualification,5.0,0.001588132761729527,True
+gradient_boosting,40,nom__Mother's qualification_6,Mother's qualification,6.0,6.933133070207886e-05,True
+gradient_boosting,41,nom__Mother's qualification_9,Mother's qualification,9.0,0.00024210945712611009,True
+gradient_boosting,42,nom__Mother's qualification_10,Mother's qualification,10.0,0.0,True
+gradient_boosting,43,nom__Mother's qualification_11,Mother's qualification,11.0,0.0001387224957247055,True
+gradient_boosting,44,nom__Mother's qualification_12,Mother's qualification,12.0,0.001252440802366254,True
+gradient_boosting,45,nom__Mother's qualification_14,Mother's qualification,14.0,0.0,True
+gradient_boosting,46,nom__Mother's qualification_18,Mother's qualification,18.0,0.0007714018685299579,True
+gradient_boosting,47,nom__Mother's qualification_19,Mother's qualification,19.0,0.001803020545997244,True
+gradient_boosting,48,nom__Mother's qualification_26,Mother's qualification,26.0,0.0,True
+gradient_boosting,49,nom__Mother's qualification_27,Mother's qualification,27.0,0.00020510231187235162,True
+gradient_boosting,50,nom__Mother's qualification_29,Mother's qualification,29.0,0.00018182112116479484,True
+gradient_boosting,51,nom__Mother's qualification_30,Mother's qualification,30.0,0.00026442226766163504,True
+gradient_boosting,52,nom__Mother's qualification_34,Mother's qualification,34.0,0.0023079624818939035,True
+gradient_boosting,53,nom__Mother's qualification_35,Mother's qualification,35.0,0.0,True
+gradient_boosting,54,nom__Mother's qualification_36,Mother's qualification,36.0,0.00028195671987160805,True
+gradient_boosting,55,nom__Mother's qualification_37,Mother's qualification,37.0,0.002094870150396657,True
+gradient_boosting,56,nom__Mother's qualification_38,Mother's qualification,38.0,0.001668631559249717,True
+gradient_boosting,57,nom__Mother's qualification_39,Mother's qualification,39.0,0.0015311712443412603,True
+gradient_boosting,58,nom__Mother's qualification_40,Mother's qualification,40.0,3.7187699288108716e-05,True
+gradient_boosting,59,nom__Mother's qualification_41,Mother's qualification,41.0,0.00013809236468043616,True
+gradient_boosting,60,nom__Mother's qualification_42,Mother's qualification,42.0,0.0,True
+gradient_boosting,61,nom__Mother's qualification_43,Mother's qualification,43.0,0.0,True
+gradient_boosting,62,nom__Father's qualification_1,Father's qualification,1.0,0.0007750253316036986,True
+gradient_boosting,63,nom__Father's qualification_2,Father's qualification,2.0,0.0068512133663354065,True
+gradient_boosting,64,nom__Father's qualification_3,Father's qualification,3.0,0.0017025116776832792,True
+gradient_boosting,65,nom__Father's qualification_4,Father's qualification,4.0,0.00039631567406453715,True
+gradient_boosting,66,nom__Father's qualification_5,Father's qualification,5.0,1.790200135266748e-05,True
+gradient_boosting,67,nom__Father's qualification_6,Father's qualification,6.0,0.0,True
+gradient_boosting,68,nom__Father's qualification_9,Father's qualification,9.0,0.0008002562350033741,True
+gradient_boosting,69,nom__Father's qualification_10,Father's qualification,10.0,0.0,True
+gradient_boosting,70,nom__Father's qualification_11,Father's qualification,11.0,0.0,True
+gradient_boosting,71,nom__Father's qualification_12,Father's qualification,12.0,0.0006452253295493528,True
+gradient_boosting,72,nom__Father's qualification_13,Father's qualification,13.0,0.0,True
+gradient_boosting,73,nom__Father's qualification_14,Father's qualification,14.0,3.0047983241698234e-05,True
+gradient_boosting,74,nom__Father's qualification_18,Father's qualification,18.0,0.00037999729908284223,True
+gradient_boosting,75,nom__Father's qualification_19,Father's qualification,19.0,0.0009629080663256316,True
+gradient_boosting,76,nom__Father's qualification_20,Father's qualification,20.0,0.0,True
+gradient_boosting,77,nom__Father's qualification_22,Father's qualification,22.0,0.00027888738371294343,True
+gradient_boosting,78,nom__Father's qualification_26,Father's qualification,26.0,0.0,True
+gradient_boosting,79,nom__Father's qualification_29,Father's qualification,29.0,0.00017857327530500756,True
+gradient_boosting,80,nom__Father's qualification_30,Father's qualification,30.0,0.0,True
+gradient_boosting,81,nom__Father's qualification_34,Father's qualification,34.0,0.0004098463335403668,True
+gradient_boosting,82,nom__Father's qualification_35,Father's qualification,35.0,0.00012211148170178872,True
+gradient_boosting,83,nom__Father's qualification_36,Father's qualification,36.0,0.0,True
+gradient_boosting,84,nom__Father's qualification_37,Father's qualification,37.0,0.0009518527544120118,True
+gradient_boosting,85,nom__Father's qualification_38,Father's qualification,38.0,0.004495289597707927,True
+gradient_boosting,86,nom__Father's qualification_39,Father's qualification,39.0,0.0015108527859314465,True
+gradient_boosting,87,nom__Father's qualification_40,Father's qualification,40.0,0.0013281987868732936,True
+gradient_boosting,88,nom__Father's qualification_41,Father's qualification,41.0,0.0,True
+gradient_boosting,89,nom__Father's qualification_43,Father's qualification,43.0,2.1384378578487556e-05,True
+gradient_boosting,90,nom__Father's qualification_44,Father's qualification,44.0,0.00024290305038055383,True
+gradient_boosting,91,nom__Mother's occupation_0,Mother's occupation,0.0,0.005101029931557627,True
+gradient_boosting,92,nom__Mother's occupation_1,Mother's occupation,1.0,0.0018236538203547682,True
+gradient_boosting,93,nom__Mother's occupation_2,Mother's occupation,2.0,0.0015404188282265086,True
+gradient_boosting,94,nom__Mother's occupation_3,Mother's occupation,3.0,0.0011825534211208776,True
+gradient_boosting,95,nom__Mother's occupation_4,Mother's occupation,4.0,0.0018964377424619222,True
+gradient_boosting,96,nom__Mother's occupation_5,Mother's occupation,5.0,0.000613168810047957,True
+gradient_boosting,97,nom__Mother's occupation_6,Mother's occupation,6.0,0.001654294513557136,True
+gradient_boosting,98,nom__Mother's occupation_7,Mother's occupation,7.0,0.0001913780655350935,True
+gradient_boosting,99,nom__Mother's occupation_8,Mother's occupation,8.0,0.0024097061990010155,True
+gradient_boosting,100,nom__Mother's occupation_9,Mother's occupation,9.0,0.001324362678896204,True
+gradient_boosting,101,nom__Mother's occupation_10,Mother's occupation,10.0,0.0008917521562055275,True
+gradient_boosting,102,nom__Mother's occupation_90,Mother's occupation,90.0,0.002040010682492113,True
+gradient_boosting,103,nom__Mother's occupation_99,Mother's occupation,99.0,0.0,True
+gradient_boosting,104,nom__Mother's occupation_123,Mother's occupation,123.0,0.00014536957519311795,True
+gradient_boosting,105,nom__Mother's occupation_131,Mother's occupation,131.0,0.00033122543579599064,True
+gradient_boosting,106,nom__Mother's occupation_132,Mother's occupation,132.0,0.00014702066208953395,True
+gradient_boosting,107,nom__Mother's occupation_134,Mother's occupation,134.0,0.00044755195086467863,True
+gradient_boosting,108,nom__Mother's occupation_141,Mother's occupation,141.0,0.0011783241983491946,True
+gradient_boosting,109,nom__Mother's occupation_143,Mother's occupation,143.0,0.0,True
+gradient_boosting,110,nom__Mother's occupation_144,Mother's occupation,144.0,0.0,True
+gradient_boosting,111,nom__Mother's occupation_151,Mother's occupation,151.0,0.0,True
+gradient_boosting,112,nom__Mother's occupation_152,Mother's occupation,152.0,0.0,True
+gradient_boosting,113,nom__Mother's occupation_175,Mother's occupation,175.0,0.0003396416168445921,True
+gradient_boosting,114,nom__Mother's occupation_191,Mother's occupation,191.0,0.001675034687727198,True
+gradient_boosting,115,nom__Mother's occupation_192,Mother's occupation,192.0,0.0020442728095872616,True
+gradient_boosting,116,nom__Mother's occupation_193,Mother's occupation,193.0,0.0,True
+gradient_boosting,117,nom__Mother's occupation_194,Mother's occupation,194.0,0.0012832222875316895,True
+gradient_boosting,118,nom__Father's occupation_0,Father's occupation,0.0,0.001350103171666852,True
+gradient_boosting,119,nom__Father's occupation_1,Father's occupation,1.0,9.279040365346723e-05,True
+gradient_boosting,120,nom__Father's occupation_2,Father's occupation,2.0,0.000344424623161304,True
+gradient_boosting,121,nom__Father's occupation_3,Father's occupation,3.0,0.0014809346905840387,True
+gradient_boosting,122,nom__Father's occupation_4,Father's occupation,4.0,0.00039297168886079126,True
+gradient_boosting,123,nom__Father's occupation_5,Father's occupation,5.0,0.002534482404537904,True
+gradient_boosting,124,nom__Father's occupation_6,Father's occupation,6.0,0.001473981935328772,True
+gradient_boosting,125,nom__Father's occupation_7,Father's occupation,7.0,0.0023187230538504384,True
+gradient_boosting,126,nom__Father's occupation_8,Father's occupation,8.0,0.0009147915888807119,True
+gradient_boosting,127,nom__Father's occupation_9,Father's occupation,9.0,0.0008137232859618338,True
+gradient_boosting,128,nom__Father's occupation_10,Father's occupation,10.0,0.00044976340704653525,True
+gradient_boosting,129,nom__Father's occupation_90,Father's occupation,90.0,0.0007950397145096601,True
+gradient_boosting,130,nom__Father's occupation_99,Father's occupation,99.0,6.112907351094797e-05,True
+gradient_boosting,131,nom__Father's occupation_101,Father's occupation,101.0,0.0,True
+gradient_boosting,132,nom__Father's occupation_102,Father's occupation,102.0,0.00039233549222576156,True
+gradient_boosting,133,nom__Father's occupation_103,Father's occupation,103.0,0.0,True
+gradient_boosting,134,nom__Father's occupation_121,Father's occupation,121.0,0.00046609586826565775,True
+gradient_boosting,135,nom__Father's occupation_123,Father's occupation,123.0,0.0006143873893119095,True
+gradient_boosting,136,nom__Father's occupation_131,Father's occupation,131.0,0.0003175408255618098,True
+gradient_boosting,137,nom__Father's occupation_132,Father's occupation,132.0,9.137354659061639e-05,True
+gradient_boosting,138,nom__Father's occupation_134,Father's occupation,134.0,0.0012452747348586095,True
+gradient_boosting,139,nom__Father's occupation_135,Father's occupation,135.0,0.0,True
+gradient_boosting,140,nom__Father's occupation_141,Father's occupation,141.0,0.0,True
+gradient_boosting,141,nom__Father's occupation_144,Father's occupation,144.0,0.00021975719772632642,True
+gradient_boosting,142,nom__Father's occupation_152,Father's occupation,152.0,0.00032811286041346154,True
+gradient_boosting,143,nom__Father's occupation_161,Father's occupation,161.0,0.0006735547140008165,True
+gradient_boosting,144,nom__Father's occupation_163,Father's occupation,163.0,0.0,True
+gradient_boosting,145,nom__Father's occupation_171,Father's occupation,171.0,0.0,True
+gradient_boosting,146,nom__Father's occupation_174,Father's occupation,174.0,0.0,True
+gradient_boosting,147,nom__Father's occupation_175,Father's occupation,175.0,0.0,True
+gradient_boosting,148,nom__Father's occupation_181,Father's occupation,181.0,0.0,True
+gradient_boosting,149,nom__Father's occupation_182,Father's occupation,182.0,0.00014973571742520455,True
+gradient_boosting,150,nom__Father's occupation_183,Father's occupation,183.0,0.0,True
+gradient_boosting,151,nom__Father's occupation_192,Father's occupation,192.0,1.8594504583284574e-05,True
+gradient_boosting,152,nom__Father's occupation_193,Father's occupation,193.0,0.00036906254574250064,True
+gradient_boosting,153,nom__Father's occupation_194,Father's occupation,194.0,0.0,True
+gradient_boosting,154,nom__Father's occupation_195,Father's occupation,195.0,0.0,True
+gradient_boosting,155,nom__Application mode_1,Application mode,1.0,0.0026340677697459423,True
+gradient_boosting,156,nom__Application mode_2,Application mode,2.0,3.529829541222467e-05,True
+gradient_boosting,157,nom__Application mode_5,Application mode,5.0,0.0017538725965428454,True
+gradient_boosting,158,nom__Application mode_7,Application mode,7.0,0.001678606386790982,True
+gradient_boosting,159,nom__Application mode_10,Application mode,10.0,0.0,True
+gradient_boosting,160,nom__Application mode_15,Application mode,15.0,0.00031676411265222005,True
+gradient_boosting,161,nom__Application mode_16,Application mode,16.0,0.0028792754265484838,True
+gradient_boosting,162,nom__Application mode_17,Application mode,17.0,0.0017738382020199726,True
+gradient_boosting,163,nom__Application mode_18,Application mode,18.0,0.0008331723761372778,True
+gradient_boosting,164,nom__Application mode_26,Application mode,26.0,0.0,True
+gradient_boosting,165,nom__Application mode_27,Application mode,27.0,0.00010005031021464222,True
+gradient_boosting,166,nom__Application mode_39,Application mode,39.0,8.337345687276533e-05,True
+gradient_boosting,167,nom__Application mode_42,Application mode,42.0,0.0008385038884935205,True
+gradient_boosting,168,nom__Application mode_43,Application mode,43.0,0.00446606653934677,True
+gradient_boosting,169,nom__Application mode_44,Application mode,44.0,0.0006928547100325683,True
+gradient_boosting,170,nom__Application mode_51,Application mode,51.0,0.0008020844221121879,True
+gradient_boosting,171,nom__Application mode_53,Application mode,53.0,0.0004233566976609937,True
+gradient_boosting,172,nom__Course_33,Course,33.0,0.0009633326413157726,True
+gradient_boosting,173,nom__Course_171,Course,171.0,0.008316945186641203,True
+gradient_boosting,174,nom__Course_8014,Course,8014.0,0.003372407811039038,True
+gradient_boosting,175,nom__Course_9003,Course,9003.0,0.00028448148925122905,True
+gradient_boosting,176,nom__Course_9070,Course,9070.0,0.002820350326334318,True
+gradient_boosting,177,nom__Course_9085,Course,9085.0,0.0014441394916537833,True
+gradient_boosting,178,nom__Course_9119,Course,9119.0,0.012727019996806225,True
+gradient_boosting,179,nom__Course_9130,Course,9130.0,0.0060524964429212475,True
+gradient_boosting,180,nom__Course_9147,Course,9147.0,0.0017370991620824843,True
+gradient_boosting,181,nom__Course_9238,Course,9238.0,0.009663091942158322,True
+gradient_boosting,182,nom__Course_9254,Course,9254.0,0.0006302088617621794,True
+gradient_boosting,183,nom__Course_9500,Course,9500.0,0.0009609874401135019,True
+gradient_boosting,184,nom__Course_9556,Course,9556.0,0.0009471771564359333,True
+gradient_boosting,185,nom__Course_9670,Course,9670.0,0.0022385982895877896,True
+gradient_boosting,186,nom__Course_9773,Course,9773.0,0.002650315781441788,True
+gradient_boosting,187,nom__Course_9853,Course,9853.0,0.012083339108791483,True
+gradient_boosting,188,nom__Course_9991,Course,9991.0,0.0003213914065560258,True
+gradient_boosting,189,nom__Previous qualification_1,Previous qualification,1.0,0.0012620266602512869,True
+gradient_boosting,190,nom__Previous qualification_2,Previous qualification,2.0,0.001857814681631174,True
+gradient_boosting,191,nom__Previous qualification_3,Previous qualification,3.0,0.0002124982905988645,True
+gradient_boosting,192,nom__Previous qualification_4,Previous qualification,4.0,4.850517168022663e-05,True
+gradient_boosting,193,nom__Previous qualification_5,Previous qualification,5.0,0.0,True
+gradient_boosting,194,nom__Previous qualification_6,Previous qualification,6.0,0.00012679155005332465,True
+gradient_boosting,195,nom__Previous qualification_9,Previous qualification,9.0,0.0,True
+gradient_boosting,196,nom__Previous qualification_10,Previous qualification,10.0,0.0,True
+gradient_boosting,197,nom__Previous qualification_12,Previous qualification,12.0,0.0010659512360031078,True
+gradient_boosting,198,nom__Previous qualification_14,Previous qualification,14.0,0.0,True
+gradient_boosting,199,nom__Previous qualification_15,Previous qualification,15.0,0.0,True
+gradient_boosting,200,nom__Previous qualification_19,Previous qualification,19.0,0.0010691891832333897,True
+gradient_boosting,201,nom__Previous qualification_38,Previous qualification,38.0,0.0,True
+gradient_boosting,202,nom__Previous qualification_39,Previous qualification,39.0,0.00064518229041997,True
+gradient_boosting,203,nom__Previous qualification_40,Previous qualification,40.0,0.0012205590256471218,True
+gradient_boosting,204,nom__Previous qualification_42,Previous qualification,42.0,0.0002696050146941421,True
+gradient_boosting,205,nom__Previous qualification_43,Previous qualification,43.0,0.0,True
+gradient_boosting,206,bin__Displaced,Displaced,,0.0014089450824334069,True
+gradient_boosting,207,bin__Gender,Gender,,0.009601403314331099,True
+gradient_boosting,208,bin__International,International,,0.00035357440087481804,True
+gradient_boosting,209,bin__Educational special needs,Educational special needs,,0.0014690362259465975,True
+gradient_boosting,210,bin__Daytime/evening attendance,Daytime/evening attendance,,0.002238000826633546,True

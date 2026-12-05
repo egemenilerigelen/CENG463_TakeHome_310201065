@@ -1,0 +1,289 @@
+row_id,pair,kind,rank,field,contribution_vs_train_mean,contribution_vs_zero,raw_value
+4263,Dropout->Enrolled,borderline,1,Curricular units 1st sem (enrolled),0.3468877422770402,0.34688774227704017,5.0
+4263,Dropout->Enrolled,borderline,2,Previous qualification,0.32682601284329654,0.6511996472714867,12.0
+4263,Dropout->Enrolled,borderline,3,Daytime/evening attendance,0.13036803189008486,0.0,0.0
+4263,Dropout->Enrolled,borderline,4,Curricular units 1st sem (credited),0.12838647883416066,0.12838647883416074,0.0
+4263,Dropout->Enrolled,borderline,5,Mother's qualification,0.10666740104532638,0.29534086090534034,37.0
+4263,Dropout->Enrolled,borderline,6,Father's qualification,0.08628045765760693,0.25407674588331475,1.0
+4263,Dropout->Enrolled,borderline,7,Admission grade,0.07926170699576543,0.07926170699576547,138.4
+4263,Dropout->Enrolled,borderline,8,Application order,0.07155809003738312,0.07155809003738307,1.0
+4263,Dropout->Enrolled,borderline,9,Mother's occupation,0.06967932177432382,-0.02797446577075322,9.0
+4263,Dropout->Enrolled,borderline,10,Curricular units 1st sem (grade),0.06105570622276367,0.06105570622276373,11.666666666666666
+4263,Dropout->Enrolled,borderline,11,Course,0.0352834721621427,0.10810156054594872,9991.0
+4263,Dropout->Enrolled,borderline,12,Displaced,0.013265991816551647,0.0,0.0
+4263,Dropout->Enrolled,borderline,13,Nacionality,0.003417925101767499,0.09782710375697146,1.0
+4263,Dropout->Enrolled,borderline,14,International,0.0016892452327709664,0.0,0.0
+4263,Dropout->Enrolled,borderline,15,Educational special needs,-0.0011620532813508087,0.0,0.0
+4263,Dropout->Enrolled,borderline,16,Previous qualification (grade),-0.0032823351909725424,-0.003282335190972629,133.1
+4263,Dropout->Enrolled,borderline,17,Curricular units 1st sem (without evaluations),-0.019817061646324362,-0.019817061646324362,0.0
+4263,Dropout->Enrolled,borderline,18,Curricular units 1st sem (evaluations),-0.0945331803000089,-0.09453318030000885,7.0
+4263,Dropout->Enrolled,borderline,19,Father's occupation,-0.10268821209624361,-0.21919084618227838,4.0
+4263,Dropout->Enrolled,borderline,20,Marital status,-0.1098974087951879,-0.20965573859763298,2.0
+4263,Dropout->Enrolled,borderline,21,Application mode,-0.1915645554936425,-0.3103098078066652,39.0
+4263,Dropout->Enrolled,borderline,22,Gender,-0.2209617343072744,-0.3372239464355987,1.0
+4263,Dropout->Enrolled,borderline,23,Age at enrollment,-0.33583092443720053,-0.3358309244372006,30.0
+4263,Dropout->Enrolled,borderline,24,Curricular units 1st sem (approved),-0.5972067225414198,-0.5972067225414198,3.0
+4091,Dropout->Enrolled,confident,1,Application mode,0.7886317299344954,0.6698864776214727,43.0
+4091,Dropout->Enrolled,confident,2,Curricular units 1st sem (evaluations),0.5080271571751601,0.5080271571751602,15.0
+4091,Dropout->Enrolled,confident,3,Curricular units 1st sem (enrolled),0.3468877422770402,0.34688774227704017,5.0
+4091,Dropout->Enrolled,confident,4,Curricular units 1st sem (grade),0.15593736381939927,0.15593736381939932,13.25
+4091,Dropout->Enrolled,confident,5,Daytime/evening attendance,0.13036803189008486,0.0,0.0
+4091,Dropout->Enrolled,confident,6,Curricular units 1st sem (credited),0.12838647883416066,0.12838647883416074,0.0
+4091,Dropout->Enrolled,confident,7,Gender,0.11626221212832434,0.0,0.0
+4091,Dropout->Enrolled,confident,8,Mother's qualification,0.10666740104532638,0.29534086090534034,37.0
+4091,Dropout->Enrolled,confident,9,Previous qualification,0.07850615557254878,0.402879790000739,1.0
+4091,Dropout->Enrolled,confident,10,Application order,0.07155809003738312,0.07155809003738307,1.0
+4091,Dropout->Enrolled,confident,11,Mother's occupation,0.06967932177432382,-0.02797446577075322,9.0
+4091,Dropout->Enrolled,confident,12,Admission grade,0.05902164282749984,0.05902164282749987,135.5
+4091,Dropout->Enrolled,confident,13,Course,0.0352834721621427,0.10810156054594872,9991.0
+4091,Dropout->Enrolled,confident,14,Displaced,0.013265991816551647,0.0,0.0
+4091,Dropout->Enrolled,confident,15,Nacionality,0.003417925101767499,0.09782710375697146,1.0
+4091,Dropout->Enrolled,confident,16,International,0.0016892452327709664,0.0,0.0
+4091,Dropout->Enrolled,confident,17,Marital status,0.001470589447983132,-0.09828774035446193,1.0
+4091,Dropout->Enrolled,confident,18,Educational special needs,-0.0011620532813508087,0.0,0.0
+4091,Dropout->Enrolled,confident,19,Father's qualification,-0.008396378023671665,0.15939991020203617,38.0
+4091,Dropout->Enrolled,confident,20,Curricular units 1st sem (without evaluations),-0.019817061646324362,-0.019817061646324362,0.0
+4091,Dropout->Enrolled,confident,21,Father's occupation,-0.050265419113236495,-0.1667680531992713,8.0
+4091,Dropout->Enrolled,confident,22,Previous qualification (grade),-0.05221833732254021,-0.0522183373225403,140.0
+4091,Dropout->Enrolled,confident,23,Age at enrollment,-0.28573845698054173,-0.28573845698054173,29.0
+4091,Dropout->Enrolled,confident,24,Curricular units 1st sem (approved),-0.9447153043491218,-0.9447153043491218,2.0
+2918,Dropout->Graduate,borderline,1,Curricular units 1st sem (approved),8.918193391730195,8.918193391730195,14.0
+2918,Dropout->Graduate,borderline,2,Daytime/evening attendance,0.3694579005049754,0.0,0.0
+2918,Dropout->Graduate,borderline,3,Application mode,0.3602588030227681,0.33770241886437186,43.0
+2918,Dropout->Graduate,borderline,4,Gender,0.19896814830415946,0.0,0.0
+2918,Dropout->Graduate,borderline,5,Mother's occupation,0.09672479140924717,0.10067009247387425,9.0
+2918,Dropout->Graduate,borderline,6,Curricular units 1st sem (grade),0.037893747437330344,0.03789374743733048,10.928571428571429
+2918,Dropout->Graduate,borderline,7,Application order,0.016520498609319385,0.016520498609319374,1.0
+2918,Dropout->Graduate,borderline,8,Nacionality,0.006315863283735876,0.21468851652054077,1.0
+2918,Dropout->Graduate,borderline,9,International,0.005547354175781165,0.0,0.0
+2918,Dropout->Graduate,borderline,10,Educational special needs,0.0031421456278863482,0.0,0.0
+2918,Dropout->Graduate,borderline,11,Displaced,-0.009436795926981864,0.0,0.0
+2918,Dropout->Graduate,borderline,12,Father's qualification,-0.017783221157023382,0.17489506823010537,37.0
+2918,Dropout->Graduate,borderline,13,Marital status,-0.03025774520890991,-0.145524977439637,1.0
+2918,Dropout->Graduate,borderline,14,Mother's qualification,-0.0391865302116183,-0.0012145846874642985,37.0
+2918,Dropout->Graduate,borderline,15,Curricular units 1st sem (without evaluations),-0.04743471029146708,-0.04743471029146708,0.0
+2918,Dropout->Graduate,borderline,16,Previous qualification (grade),-0.060822571731504245,-0.06082257173150421,110.0
+2918,Dropout->Graduate,borderline,17,Father's occupation,-0.1972752385334693,-0.298080669485734,9.0
+2918,Dropout->Graduate,borderline,18,Admission grade,-0.20294950577496704,-0.20294950577496695,112.9
+2918,Dropout->Graduate,borderline,19,Course,-0.33168486332007235,-0.2204204288654788,9991.0
+2918,Dropout->Graduate,borderline,20,Previous qualification,-0.520646648774736,-0.32126435558014443,2.0
+2918,Dropout->Graduate,borderline,21,Age at enrollment,-0.7105669074712445,-0.7105669074712445,38.0
+2918,Dropout->Graduate,borderline,22,Curricular units 1st sem (evaluations),-1.0576506405877197,-1.05765064058772,16.0
+2918,Dropout->Graduate,borderline,23,Curricular units 1st sem (credited),-2.27871202319832,-2.27871202319832,14.0
+2918,Dropout->Graduate,borderline,24,Curricular units 1st sem (enrolled),-4.353230662478946,-4.353230662478946,15.0
+856,Dropout->Graduate,confident,1,Curricular units 1st sem (approved),1.2313066100464578,1.2313066100464578,6.0
+856,Dropout->Graduate,confident,2,Course,0.5874776751151346,0.6987421095697282,9238.0
+856,Dropout->Graduate,confident,3,Curricular units 1st sem (evaluations),0.30795617046545876,0.30795617046545865,6.0
+856,Dropout->Graduate,confident,4,Curricular units 1st sem (grade),0.27247421921068105,0.27247421921068116,12.666666666666666
+856,Dropout->Graduate,confident,5,Father's occupation,0.22331666948007456,0.12251123852780986,3.0
+856,Dropout->Graduate,confident,6,Admission grade,0.21031454558333107,0.2103145455833311,141.7
+856,Dropout->Graduate,confident,7,Application mode,0.17978878418921504,0.15723240003081881,1.0
+856,Dropout->Graduate,confident,8,Curricular units 1st sem (enrolled),0.13510479761394925,0.13510479761394908,6.0
+856,Dropout->Graduate,confident,9,Curricular units 1st sem (credited),0.12150977507118461,0.12150977507118467,0.0
+856,Dropout->Graduate,confident,10,Mother's occupation,0.07066206479140022,0.07460736585602731,4.0
+856,Dropout->Graduate,confident,11,Mother's qualification,0.06726955024964128,0.1052414957737953,1.0
+856,Dropout->Graduate,confident,12,Age at enrollment,0.06261728622148899,0.06261728622148896,22.0
+856,Dropout->Graduate,confident,13,Previous qualification,0.046672183044623027,0.24605447623921456,1.0
+856,Dropout->Graduate,confident,14,Father's qualification,0.040979090759299314,0.23365738014642806,19.0
+856,Dropout->Graduate,confident,15,Application order,0.016520498609319385,0.016520498609319374,1.0
+856,Dropout->Graduate,confident,16,Displaced,0.007800132077291962,0.017236928004273826,1.0
+856,Dropout->Graduate,confident,17,Nacionality,0.006315863283735876,0.21468851652054077,1.0
+856,Dropout->Graduate,confident,18,International,0.005547354175781165,0.0,0.0
+856,Dropout->Graduate,confident,19,Educational special needs,0.0031421456278863482,0.0,0.0
+856,Dropout->Graduate,confident,20,Previous qualification (grade),-0.015146241836715401,-0.015146241836715367,127.0
+856,Dropout->Graduate,confident,21,Marital status,-0.03025774520890991,-0.145524977439637,1.0
+856,Dropout->Graduate,confident,22,Daytime/evening attendance,-0.043401580733005526,-0.41285948123798094,1.0
+856,Dropout->Graduate,confident,23,Curricular units 1st sem (without evaluations),-0.04743471029146708,-0.04743471029146708,0.0
+856,Dropout->Graduate,confident,24,Gender,-0.3781482075420036,-0.577116355846163,1.0
+1727,Enrolled->Dropout,borderline,1,Course,0.8695607297010514,0.7967426413172453,9130.0
+1727,Enrolled->Dropout,borderline,2,Curricular units 1st sem (approved),0.2496981407337179,0.24969814073371793,4.0
+1727,Enrolled->Dropout,borderline,3,Previous qualification,0.151990552669858,-0.17238308175833217,39.0
+1727,Enrolled->Dropout,borderline,4,Father's occupation,0.14178090837930418,0.25828354246533897,9.0
+1727,Enrolled->Dropout,borderline,5,Mother's occupation,0.06786957881377291,0.16552336635884995,4.0
+1727,Enrolled->Dropout,borderline,6,Mother's qualification,0.02214560686109758,-0.16652785299891637,38.0
+1727,Enrolled->Dropout,borderline,7,Father's qualification,0.021438547497572565,-0.14635774072813526,37.0
+1727,Enrolled->Dropout,borderline,8,Curricular units 1st sem (without evaluations),0.019817061646324362,0.019817061646324362,0.0
+1727,Enrolled->Dropout,borderline,9,Daytime/evening attendance,0.015314813009403653,0.14568284489948852,1.0
+1727,Enrolled->Dropout,borderline,10,Displaced,0.010965214158071942,0.02423120597462359,1.0
+1727,Enrolled->Dropout,borderline,11,Educational special needs,0.0011620532813508087,0.0,0.0
+1727,Enrolled->Dropout,borderline,12,Marital status,-0.001470589447983132,0.09828774035446193,1.0
+1727,Enrolled->Dropout,borderline,13,International,-0.0016892452327709664,0.0,0.0
+1727,Enrolled->Dropout,borderline,14,Nacionality,-0.003417925101767499,-0.09782710375697146,1.0
+1727,Enrolled->Dropout,borderline,15,Previous qualification (grade),-0.018703404897123018,-0.01870340489712293,130.0
+1727,Enrolled->Dropout,borderline,16,Admission grade,-0.02063531423251344,-0.020635314232513472,130.0
+1727,Enrolled->Dropout,borderline,17,Application order,-0.07155809003738312,-0.07155809003738307,1.0
+1727,Enrolled->Dropout,borderline,18,Curricular units 1st sem (enrolled),-0.07394375532083958,-0.0739437553208395,6.0
+1727,Enrolled->Dropout,borderline,19,Curricular units 1st sem (grade),-0.0810307920325817,-0.08103079203258177,12.0
+1727,Enrolled->Dropout,borderline,20,Gender,-0.11626221212832434,0.0,0.0
+1727,Enrolled->Dropout,borderline,21,Curricular units 1st sem (credited),-0.12838647883416066,-0.12838647883416074,0.0
+1727,Enrolled->Dropout,borderline,22,Age at enrollment,-0.1650937501293875,-0.16509375012938748,20.0
+1727,Enrolled->Dropout,borderline,23,Curricular units 1st sem (evaluations),-0.2067469884375756,-0.2067469884375757,11.0
+1727,Enrolled->Dropout,borderline,24,Application mode,-0.4153575159937475,-0.2966122636807248,44.0
+3335,Enrolled->Dropout,confident,1,Curricular units 1st sem (approved),1.6397324679645255,1.6397324679645255,0.0
+3335,Enrolled->Dropout,confident,2,Curricular units 1st sem (grade),0.6380722971208665,0.6380722971208665,0.0
+3335,Enrolled->Dropout,confident,3,Course,0.6369452503468966,0.5641271619630907,9773.0
+3335,Enrolled->Dropout,confident,4,Application mode,0.251548572391937,0.37029382470495975,17.0
+3335,Enrolled->Dropout,confident,5,Gender,0.2209617343072744,0.3372239464355987,1.0
+3335,Enrolled->Dropout,confident,6,Application order,0.2164831197086452,0.21648311970864526,4.0
+3335,Enrolled->Dropout,confident,7,Mother's qualification,0.19419657140842733,0.005523111548413381,3.0
+3335,Enrolled->Dropout,confident,8,Curricular units 1st sem (evaluations),0.0945331803000089,0.09453318030000885,7.0
+3335,Enrolled->Dropout,confident,9,Curricular units 1st sem (without evaluations),0.019817061646324362,0.019817061646324362,0.0
+3335,Enrolled->Dropout,confident,10,Daytime/evening attendance,0.015314813009403653,0.14568284489948852,1.0
+3335,Enrolled->Dropout,confident,11,Displaced,0.010965214158071942,0.02423120597462359,1.0
+3335,Enrolled->Dropout,confident,12,Educational special needs,0.0011620532813508087,0.0,0.0
+3335,Enrolled->Dropout,confident,13,Marital status,-0.001470589447983132,0.09828774035446193,1.0
+3335,Enrolled->Dropout,confident,14,International,-0.0016892452327709664,0.0,0.0
+3335,Enrolled->Dropout,confident,15,Nacionality,-0.003417925101767499,-0.09782710375697146,1.0
+3335,Enrolled->Dropout,confident,16,Father's occupation,-0.01519683845162216,0.10130579563441264,7.0
+3335,Enrolled->Dropout,confident,17,Previous qualification (grade),-0.025795579119089345,-0.025795579119089255,129.0
+3335,Enrolled->Dropout,confident,18,Admission grade,-0.03808364541205271,-0.038083645412052745,132.5
+3335,Enrolled->Dropout,confident,19,Curricular units 1st sem (enrolled),-0.07394375532083958,-0.0739437553208395,6.0
+3335,Enrolled->Dropout,confident,20,Previous qualification,-0.07850615557254878,-0.402879790000739,1.0
+3335,Enrolled->Dropout,confident,21,Father's qualification,-0.08628045765760693,-0.25407674588331475,1.0
+3335,Enrolled->Dropout,confident,22,Age at enrollment,-0.11500128267272872,-0.11500128267272867,21.0
+3335,Enrolled->Dropout,confident,23,Curricular units 1st sem (credited),-0.12838647883416066,-0.12838647883416074,0.0
+3335,Enrolled->Dropout,confident,24,Mother's occupation,-0.32097451315308917,-0.22332072560801217,2.0
+3098,Enrolled->Graduate,borderline,1,Course,0.659830400462699,0.6982767465334865,9238.0
+3098,Enrolled->Graduate,borderline,2,Curricular units 1st sem (approved),0.1726353212620068,0.17263532126200679,5.0
+3098,Enrolled->Graduate,borderline,3,Application mode,0.14656549610891487,0.24275436426354136,1.0
+3098,Enrolled->Graduate,borderline,4,Gender,0.0827059361758351,0.0,0.0
+3098,Enrolled->Graduate,borderline,5,Curricular units 1st sem (grade),0.0714518159656876,0.07145181596568768,11.6
+3098,Enrolled->Graduate,borderline,6,Admission grade,0.06527438164633671,0.06527438164633674,135.9
+3098,Enrolled->Graduate,borderline,7,Curricular units 1st sem (enrolled),0.06116104229310968,0.061161042293109605,6.0
+3098,Enrolled->Graduate,borderline,8,Previous qualification (grade),0.05244301932675553,0.05244301932675566,138.0
+3098,Enrolled->Graduate,borderline,9,Mother's occupation,0.02704546963492334,0.12864455824462745,9.0
+3098,Enrolled->Graduate,borderline,10,Displaced,0.0187653462353639,0.04146813397889741,1.0
+3098,Enrolled->Graduate,borderline,11,Educational special needs,0.0043041989092371565,0.0,0.0
+3098,Enrolled->Graduate,borderline,12,International,0.0038581089430101993,0.0,0.0
+3098,Enrolled->Graduate,borderline,13,Father's qualification,0.003655326340549185,0.02853732750197012,37.0
+3098,Enrolled->Graduate,borderline,14,Nacionality,0.0028979381819683766,0.11686141276356932,1.0
+3098,Enrolled->Graduate,borderline,15,Curricular units 1st sem (credited),-0.006876703762976066,-0.006876703762976069,0.0
+3098,Enrolled->Graduate,borderline,16,Age at enrollment,-0.007596895047169783,-0.007596895047169782,19.0
+3098,Enrolled->Graduate,borderline,17,Curricular units 1st sem (without evaluations),-0.027617648645142708,-0.027617648645142708,0.0
+3098,Enrolled->Graduate,borderline,18,Daytime/evening attendance,-0.02808676772360188,-0.2671766363384924,1.0
+3098,Enrolled->Graduate,borderline,19,Marital status,-0.03172833465689304,-0.04723723708517505,1.0
+3098,Enrolled->Graduate,borderline,20,Previous qualification,-0.03183397252792576,-0.15682531376152442,1.0
+3098,Enrolled->Graduate,borderline,21,Application order,-0.055037591428063734,-0.0550375914280637,1.0
+3098,Enrolled->Graduate,borderline,22,Father's occupation,-0.05549433015416507,-0.03979712702039498,9.0
+3098,Enrolled->Graduate,borderline,23,Mother's qualification,-0.1458539312569447,-0.29655544559280467,37.0
+3098,Enrolled->Graduate,borderline,24,Curricular units 1st sem (evaluations),-0.5815942234987062,-0.5815942234987063,11.0
+1633,Enrolled->Graduate,confident,1,Curricular units 1st sem (approved),5.07945344848413,5.07945344848413,13.0
+1633,Enrolled->Graduate,confident,2,Course,0.5235339698728619,0.5619803159436496,8014.0
+1633,Enrolled->Graduate,confident,3,Mother's qualification,0.32046245169353305,0.16976093735767311,38.0
+1633,Enrolled->Graduate,confident,4,Daytime/evening attendance,0.23908986861489054,0.0,0.0
+1633,Enrolled->Graduate,confident,5,Curricular units 1st sem (grade),0.19959508223681427,0.19959508223681435,13.307692307692308
+1633,Enrolled->Graduate,confident,6,Curricular units 1st sem (credited),0.0804475631601746,0.0804475631601746,9.0
+1633,Enrolled->Graduate,confident,7,Age at enrollment,0.05429904223303382,0.05429904223303382,54.0
+1633,Enrolled->Graduate,confident,8,Educational special needs,0.0043041989092371565,0.0,0.0
+1633,Enrolled->Graduate,confident,9,International,0.0038581089430101993,0.0,0.0
+1633,Enrolled->Graduate,confident,10,Nacionality,0.0028979381819683766,0.11686141276356932,1.0
+1633,Enrolled->Graduate,confident,11,Father's occupation,-0.015697203133770096,0.0,122.0
+1633,Enrolled->Graduate,confident,12,Displaced,-0.02270278774353351,0.0,0.0
+1633,Enrolled->Graduate,confident,13,Previous qualification (grade),-0.025789117928875678,-0.02578911792887556,130.0
+1633,Enrolled->Graduate,confident,14,Curricular units 1st sem (without evaluations),-0.027617648645142708,-0.027617648645142708,0.0
+1633,Enrolled->Graduate,confident,15,Marital status,-0.03172833465689304,-0.04723723708517505,1.0
+1633,Enrolled->Graduate,confident,16,Previous qualification,-0.03183397252792576,-0.15682531376152442,1.0
+1633,Enrolled->Graduate,confident,17,Application order,-0.055037591428063734,-0.0550375914280637,1.0
+1633,Enrolled->Graduate,confident,18,Gender,-0.15718647323472926,-0.23989240941056433,1.0
+1633,Enrolled->Graduate,confident,19,Mother's occupation,-0.19864458735760152,-0.09704549874789739,132.0
+1633,Enrolled->Graduate,confident,20,Admission grade,-0.1993127021905804,-0.19931270219058037,100.0
+1633,Enrolled->Graduate,confident,21,Father's qualification,-0.2691456342316159,-0.244263633070195,3.0
+1633,Enrolled->Graduate,confident,22,Application mode,-0.4283729269117273,-0.33218405875710083,43.0
+1633,Enrolled->Graduate,confident,23,Curricular units 1st sem (evaluations),-1.217236393367848,-1.2172363933678483,14.0
+1633,Enrolled->Graduate,confident,24,Curricular units 1st sem (enrolled),-1.5191586290857384,-1.5191586290857384,13.0
+3275,Graduate->Dropout,borderline,1,Curricular units 1st sem (enrolled),4.353230662478946,4.353230662478946,15.0
+3275,Graduate->Dropout,borderline,2,Curricular units 1st sem (credited),1.59293436654989,1.59293436654989,10.0
+3275,Graduate->Dropout,borderline,3,Curricular units 1st sem (evaluations),0.9210899594824019,0.921089959482402,15.0
+3275,Graduate->Dropout,borderline,4,Previous qualification,0.44291052683073917,0.24352823363614762,40.0
+3275,Graduate->Dropout,borderline,5,Application mode,0.40982009892421606,0.4323764830826123,7.0
+3275,Graduate->Dropout,borderline,6,Admission grade,0.2445628998353513,0.24456289983535126,110.0
+3275,Graduate->Dropout,borderline,7,Father's occupation,0.1972752385334693,0.298080669485734,9.0
+3275,Graduate->Dropout,borderline,8,Previous qualification (grade),0.060822571731504245,0.06082257173150421,110.0
+3275,Graduate->Dropout,borderline,9,Curricular units 1st sem (without evaluations),0.04743471029146708,0.04743471029146708,0.0
+3275,Graduate->Dropout,borderline,10,Daytime/evening attendance,0.043401580733005526,0.41285948123798094,1.0
+3275,Graduate->Dropout,borderline,11,Mother's qualification,0.0391865302116183,0.0012145846874642985,37.0
+3275,Graduate->Dropout,borderline,12,Father's qualification,0.017783221157023382,-0.17489506823010537,37.0
+3275,Graduate->Dropout,borderline,13,Displaced,0.009436795926981864,0.0,0.0
+3275,Graduate->Dropout,borderline,14,Educational special needs,-0.0031421456278863482,0.0,0.0
+3275,Graduate->Dropout,borderline,15,International,-0.005547354175781165,0.0,0.0
+3275,Graduate->Dropout,borderline,16,Nacionality,-0.006315863283735876,-0.21468851652054077,1.0
+3275,Graduate->Dropout,borderline,17,Age at enrollment,-0.014293274115693151,-0.014293274115693116,23.0
+3275,Graduate->Dropout,borderline,18,Application order,-0.016520498609319385,-0.016520498609319374,1.0
+3275,Graduate->Dropout,borderline,19,Course,-0.03452042087103732,-0.14578485532563087,9147.0
+3275,Graduate->Dropout,borderline,20,Curricular units 1st sem (grade),-0.03715218640959583,-0.03715218640959597,10.923076923076923
+3275,Graduate->Dropout,borderline,21,Mother's occupation,-0.09672479140924717,-0.10067009247387425,9.0
+3275,Graduate->Dropout,borderline,22,Marital status,-0.1028684615071219,0.012398770723605193,5.0
+3275,Graduate->Dropout,borderline,23,Gender,-0.19896814830415946,0.0,0.0
+3275,Graduate->Dropout,borderline,24,Curricular units 1st sem (approved),-7.957332544019729,-7.957332544019729,13.0
+684,Graduate->Dropout,confident,1,Curricular units 1st sem (enrolled),2.8571188424479814,2.8571188424479814,12.0
+684,Graduate->Dropout,confident,2,Age at enrollment,1.2421310406349988,1.2421310406349988,49.0
+684,Graduate->Dropout,confident,3,Curricular units 1st sem (evaluations),1.1942113216930377,1.1942113216930377,17.0
+684,Graduate->Dropout,confident,4,Curricular units 1st sem (credited),0.9071567099014601,0.9071567099014601,6.0
+684,Graduate->Dropout,confident,5,Previous qualification,0.4231978118835364,0.22381551868894484,19.0
+684,Graduate->Dropout,confident,6,Gender,0.3781482075420036,0.577116355846163,1.0
+684,Graduate->Dropout,confident,7,Application mode,0.30146754448136154,0.32402392863975776,39.0
+684,Graduate->Dropout,confident,8,Admission grade,0.2445628998353513,0.24456289983535126,110.0
+684,Graduate->Dropout,confident,9,Father's occupation,0.1972752385334693,0.298080669485734,9.0
+684,Graduate->Dropout,confident,10,Curricular units 1st sem (without evaluations),0.04743471029146708,0.04743471029146708,0.0
+684,Graduate->Dropout,confident,11,Daytime/evening attendance,0.043401580733005526,0.41285948123798094,1.0
+684,Graduate->Dropout,confident,12,Mother's qualification,0.0391865302116183,0.0012145846874642985,37.0
+684,Graduate->Dropout,confident,13,Father's qualification,0.017783221157023382,-0.17489506823010537,37.0
+684,Graduate->Dropout,confident,14,Displaced,0.009436795926981864,0.0,0.0
+684,Graduate->Dropout,confident,15,Previous qualification (grade),-0.001243500066708818,-0.001243500066708851,133.1
+684,Graduate->Dropout,confident,16,Educational special needs,-0.0031421456278863482,0.0,0.0
+684,Graduate->Dropout,confident,17,International,-0.005547354175781165,0.0,0.0
+684,Graduate->Dropout,confident,18,Nacionality,-0.006315863283735876,-0.21468851652054077,1.0
+684,Graduate->Dropout,confident,19,Application order,-0.016520498609319385,-0.016520498609319374,1.0
+684,Graduate->Dropout,confident,20,Mother's occupation,-0.09672479140924717,-0.10067009247387425,9.0
+684,Graduate->Dropout,confident,21,Marital status,-0.10646195809073808,0.008805274139989022,4.0
+684,Graduate->Dropout,confident,22,Curricular units 1st sem (grade),-0.18249814784556023,-0.1824981478455604,12.0
+684,Graduate->Dropout,confident,23,Course,-0.27977065121392924,-0.39103508566852285,9003.0
+684,Graduate->Dropout,confident,24,Curricular units 1st sem (approved),-2.1921674577569252,-2.1921674577569252,7.0
+1185,Graduate->Enrolled,borderline,1,Curricular units 1st sem (evaluations),0.5815942234987062,0.5815942234987063,11.0
+1185,Graduate->Enrolled,borderline,2,Mother's qualification,0.06283540400905066,0.21353691834491062,19.0
+1185,Graduate->Enrolled,borderline,3,Father's occupation,0.05549433015416507,0.03979712702039498,9.0
+1185,Graduate->Enrolled,borderline,4,Application order,0.055037591428063734,0.0550375914280637,1.0
+1185,Graduate->Enrolled,borderline,5,Previous qualification,0.03183397252792576,0.15682531376152442,1.0
+1185,Graduate->Enrolled,borderline,6,Marital status,0.03172833465689304,0.04723723708517505,1.0
+1185,Graduate->Enrolled,borderline,7,Daytime/evening attendance,0.02808676772360188,0.2671766363384924,1.0
+1185,Graduate->Enrolled,borderline,8,Curricular units 1st sem (without evaluations),0.027617648645142708,0.027617648645142708,0.0
+1185,Graduate->Enrolled,borderline,9,Displaced,0.02270278774353351,0.0,0.0
+1185,Graduate->Enrolled,borderline,10,Admission grade,0.018744915170957322,0.01874491517095729,124.5
+1185,Graduate->Enrolled,borderline,11,Age at enrollment,0.009365350398032742,0.00936535039803274,18.0
+1185,Graduate->Enrolled,borderline,12,Curricular units 1st sem (credited),0.006876703762976066,0.006876703762976069,0.0
+1185,Graduate->Enrolled,borderline,13,Nacionality,-0.0028979381819683766,-0.11686141276356932,1.0
+1185,Graduate->Enrolled,borderline,14,International,-0.0038581089430101993,0.0,0.0
+1185,Graduate->Enrolled,borderline,15,Educational special needs,-0.0043041989092371565,0.0,0.0
+1185,Graduate->Enrolled,borderline,16,Previous qualification (grade),-0.02310596785589383,-0.023105967855893948,135.0
+1185,Graduate->Enrolled,borderline,17,Mother's occupation,-0.02704546963492334,-0.12864455824462745,9.0
+1185,Graduate->Enrolled,borderline,18,Father's qualification,-0.027574740784433595,-0.05245674194585453,19.0
+1185,Graduate->Enrolled,borderline,19,Curricular units 1st sem (grade),-0.037148341854497995,-0.03714834185449807,11.142857142857142
+1185,Graduate->Enrolled,borderline,20,Curricular units 1st sem (enrolled),-0.06116104229310968,-0.061161042293109605,6.0
+1185,Graduate->Enrolled,borderline,21,Gender,-0.0827059361758351,0.0,0.0
+1185,Graduate->Enrolled,borderline,22,Application mode,-0.14656549610891487,-0.24275436426354136,1.0
+1185,Graduate->Enrolled,borderline,23,Curricular units 1st sem (approved),-0.1726353212620068,-0.17263532126200679,5.0
+1185,Graduate->Enrolled,borderline,24,Course,-0.659830400462699,-0.6982767465334865,9238.0
+2280,Graduate->Enrolled,confident,1,Curricular units 1st sem (evaluations),5.878612305741556,5.878612305741556,36.0
+2280,Graduate->Enrolled,confident,2,Curricular units 1st sem (enrolled),2.647958394356344,2.647958394356344,18.0
+2280,Graduate->Enrolled,confident,3,Father's qualification,0.9073142720669627,0.8824322709055418,2.0
+2280,Graduate->Enrolled,confident,4,Application mode,0.4283729269117273,0.33218405875710083,43.0
+2280,Graduate->Enrolled,confident,5,Gender,0.15718647323472926,0.23989240941056433,1.0
+2280,Graduate->Enrolled,confident,6,Application order,0.055037591428063734,0.0550375914280637,1.0
+2280,Graduate->Enrolled,confident,7,Previous qualification,0.03183397252792576,0.15682531376152442,1.0
+2280,Graduate->Enrolled,confident,8,Marital status,0.03172833465689304,0.04723723708517505,1.0
+2280,Graduate->Enrolled,confident,9,Daytime/evening attendance,0.02808676772360188,0.2671766363384924,1.0
+2280,Graduate->Enrolled,confident,10,Previous qualification (grade),0.025789117928875678,0.02578911792887556,130.0
+2280,Graduate->Enrolled,confident,11,Displaced,0.02270278774353351,0.0,0.0
+2280,Graduate->Enrolled,confident,12,Mother's qualification,0.007555440848788833,0.1582569551846488,1.0
+2280,Graduate->Enrolled,confident,13,Father's occupation,0.004085229355684085,-0.01161197377808601,2.0
+2280,Graduate->Enrolled,confident,14,Nacionality,-0.0028979381819683766,-0.11686141276356932,1.0
+2280,Graduate->Enrolled,confident,15,International,-0.0038581089430101993,0.0,0.0
+2280,Graduate->Enrolled,confident,16,Educational special needs,-0.0043041989092371565,0.0,0.0
+2280,Graduate->Enrolled,confident,17,Age at enrollment,-0.008319203110596859,-0.008319203110596859,28.0
+2280,Graduate->Enrolled,confident,18,Admission grade,-0.021790710486509077,-0.021790710486509112,130.0
+2280,Graduate->Enrolled,confident,19,Curricular units 1st sem (credited),-0.0804475631601746,-0.0804475631601746,9.0
+2280,Graduate->Enrolled,confident,20,Mother's occupation,-0.13853164360517312,-0.24013073221487724,4.0
+2280,Graduate->Enrolled,confident,21,Curricular units 1st sem (without evaluations),-0.17827347355769085,-0.17827347355769085,1.0
+2280,Graduate->Enrolled,confident,22,Curricular units 1st sem (grade),-0.1809202554087486,-0.18092025540874868,13.058823529411764
+2280,Graduate->Enrolled,confident,23,Course,-0.23189887020823066,-0.2703452162790182,9003.0
+2280,Graduate->Enrolled,confident,24,Curricular units 1st sem (approved),-7.532862512095192,-7.532862512095192,17.0

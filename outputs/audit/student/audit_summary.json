@@ -1,0 +1,47 @@
+{
+  "n_rows": 4424,
+  "n_features": 36,
+  "class_counts": {
+    "Dropout": 1421,
+    "Enrolled": 794,
+    "Graduate": 2209
+  },
+  "class_percent": {
+    "Dropout": 32.12,
+    "Enrolled": 17.95,
+    "Graduate": 49.93
+  },
+  "unexpected_target_labels": [],
+  "total_missing_cells": 0,
+  "duplicates": {
+    "full_row_duplicates_incl_target": 0,
+    "duplicate_feature_vectors_all36": 0,
+    "duplicate_feature_vectors_main_set": 0,
+    "conflicting_label_groups_main_set": 0,
+    "rows_in_duplicate_main_vectors": 0
+  },
+  "undocumented_codes_present": [],
+  "n_macro_triples": 10,
+  "feature_sets": {
+    "main": 24,
+    "ambiguous_sensitivity": 6,
+    "leakage_only": 6
+  },
+  "nonzero_consistency_checks": {
+    "Application order == 0": 1,
+    "Application order == 9": 1,
+    "Age at enrollment >= 50": 59,
+    "1st: enrolled == 0": 180,
+    "1st: enrolled == 0 & credited == 0": 180,
+    "1st: enrolled > 0 & evaluations == 0": 169,
+    "1st: grade == 0 (structural zero: no approved unit)": 718,
+    "1st: 0 < grade < 10 & approved > 0": 1,
+    "2nd: enrolled == 0": 180,
+    "2nd: enrolled == 0 & credited == 0": 180,
+    "2nd: without evaluations > enrolled": 3,
+    "2nd: enrolled > 0 & evaluations == 0": 221,
+    "2nd: grade == 0 (structural zero: no approved unit)": 870,
+    "1st & 2nd semester records both empty": 180,
+    "1st empty record & Course==171": 180
+  }
+}

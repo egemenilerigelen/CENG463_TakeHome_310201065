@@ -1,0 +1,8 @@
+model,candidate_id,custom_transform,custom_transform_evidence,stores_training_samples,stores_training_samples_evidence,pipeline_steps
+logreg,lr_C0.1_cwbalanced,0,none,0,LogisticRegression: no training rows kept,prep:ColumnTransformer > clf:LogisticRegression
+gnb,gnb_vs1e-03_raw,0,none,0,GaussianNB: no training rows kept,prep:ColumnTransformer > clf:GaussianNB
+knn,knn_k9_uniform_b0.5,1,block=FunctionTransformer,1,KNeighborsClassifier._fit_X holds 2654 rows,prep:ColumnTransformer > block:FunctionTransformer > clf:KNeighborsClassifier
+decision_tree,dt_gini_d12_leaf15_ccp0.0005,0,none,0,DecisionTreeClassifier: no training rows kept,prep:ColumnTransformer > clf:DecisionTreeClassifier
+random_forest,rf_n100_d12_mf1.0,0,none,0,RandomForestClassifier: no training rows kept,prep:ColumnTransformer > clf:RandomForestClassifier
+adaboost,ada_n200_lr1,0,none,0,AdaBoostClassifier: no training rows kept,prep:ColumnTransformer > clf:AdaBoostClassifier
+gradient_boosting,gb_n200_lr0.1,0,none,0,GradientBoostingClassifier: no training rows kept,prep:ColumnTransformer > clf:GradientBoostingClassifier

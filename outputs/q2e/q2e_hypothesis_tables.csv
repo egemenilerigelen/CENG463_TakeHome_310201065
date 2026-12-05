@@ -1,0 +1,14 @@
+hypothesis,true,pred,n,median_s1_enrolled,median_s1_evaluations,median_s1_approved,median_s1_grade,median_s1_approval_ratio,mean_s1_approval_ratio,share_s1_zero_approved,median_Admission grade
+H1 Dropout->Graduate vs correct Dropout / correct Graduate,Dropout,Graduate,39,6.0,8.0,6.0,13.166666666666666,1.0,0.9257722007722007,0.05128205128205128,130.0
+H1 Dropout->Graduate vs correct Dropout / correct Graduate,Dropout,Dropout,177,6.0,6.0,0.0,0.0,0.0,0.19331473190188456,0.632768361581921,122.5
+H1 Dropout->Graduate vs correct Dropout / correct Graduate,Graduate,Graduate,336,6.0,7.0,6.0,13.272077922077923,1.0,0.9574543140391354,0.0,127.65
+H2 Enrolled errors vs the class they are assigned to,Enrolled,Dropout,28,5.0,9.0,2.5,10.708333333333332,0.5357142857142857,0.41144419306184005,0.35714285714285715,119.15
+H2 Enrolled errors vs the class they are assigned to,Dropout,Dropout,177,6.0,6.0,0.0,0.0,0.0,0.19331473190188456,0.632768361581921,122.5
+H2 Enrolled errors vs the class they are assigned to,Enrolled,Enrolled,88,6.0,11.0,4.0,11.727857142857143,0.7142857142857143,0.6798780083262842,0.011363636363636364,121.8
+H2 Enrolled errors vs the class they are assigned to,Enrolled,Graduate,43,6.0,8.0,6.0,12.5,1.0,0.9362126245847177,0.0,125.5
+H2 Enrolled errors vs the class they are assigned to,Graduate,Graduate,336,6.0,7.0,6.0,13.272077922077923,1.0,0.9574543140391354,0.0,127.65
+H3 Dropout/Graduate -> Enrolled vs correct cells,Dropout,Enrolled,68,6.0,10.0,4.0,11.86111111111111,0.6666666666666666,0.6584665955934612,0.014705882352941176,122.0
+H3 Dropout/Graduate -> Enrolled vs correct cells,Dropout,Dropout,177,6.0,6.0,0.0,0.0,0.0,0.19331473190188456,0.632768361581921,122.5
+H3 Dropout/Graduate -> Enrolled vs correct cells,Enrolled,Enrolled,88,6.0,11.0,4.0,11.727857142857143,0.7142857142857143,0.6798780083262842,0.011363636363636364,121.8
+H3 Dropout/Graduate -> Enrolled vs correct cells,Graduate,Enrolled,67,6.0,10.0,5.0,12.0,0.8333333333333334,0.8595350829725829,0.04477611940298507,121.9
+H3 Dropout/Graduate -> Enrolled vs correct cells,Graduate,Graduate,336,6.0,7.0,6.0,13.272077922077923,1.0,0.9574543140391354,0.0,127.65

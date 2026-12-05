@@ -1,0 +1,37 @@
+column,variable_type,dtype,availability_tier,available_at,use_in,evidence,n_missing,n_unique,min,max,n_zero,n_codes_documented,n_codes_present,n_undocumented_codes_present,n_rare_codes_lt10,rows_in_rare_codes_lt10,top_code_share_pct
+Marital status,nominal,int64,enrollment,known at enrollment,main,Paper Table 1 (demographic / socioeconomic / academic at enrollment); UCI abstract,0,6,1.0,6.0,0,6.0,6.0,0.0,2.0,10.0,88.58
+Application mode,nominal,int64,enrollment,known at enrollment,main,Paper Table 1 (demographic / socioeconomic / academic at enrollment); UCI abstract,0,18,1.0,57.0,0,18.0,18.0,0.0,4.0,6.0,38.61
+Application order,ordinal,int64,enrollment,known at enrollment,main,Paper Table 1 (demographic / socioeconomic / academic at enrollment); UCI abstract,0,8,0.0,9.0,1,,,,,,
+Course,nominal,int64,enrollment,known at enrollment,main,Paper Table 1 (demographic / socioeconomic / academic at enrollment); UCI abstract,0,17,33.0,9991.0,0,17.0,17.0,0.0,0.0,0.0,17.31
+Daytime/evening attendance,binary,int64,enrollment,known at enrollment,main,Paper Table 1 (demographic / socioeconomic / academic at enrollment); UCI abstract,0,2,0.0,1.0,483,2.0,2.0,0.0,0.0,0.0,89.08
+Previous qualification,nominal,int64,enrollment,known at enrollment,main,Paper Table 1 (demographic / socioeconomic / academic at enrollment); UCI abstract,0,17,1.0,43.0,0,17.0,17.0,0.0,7.0,29.0,84.02
+Previous qualification (grade),numeric,float64,enrollment,known at enrollment,main,UCI variables table (0-200 admission-stage grade); absent from paper Table 1,0,101,95.0,190.0,0,,,,,,
+Nacionality,nominal,int64,enrollment,known at enrollment,main,Paper Table 1 (demographic / socioeconomic / academic at enrollment); UCI abstract,0,21,1.0,109.0,0,21.0,21.0,0.0,16.0,32.0,97.51
+Mother's qualification,nominal,int64,enrollment,known at enrollment,main,Paper Table 1 (demographic / socioeconomic / academic at enrollment); UCI abstract,0,29,1.0,44.0,0,29.0,29.0,0.0,19.0,68.0,24.16
+Father's qualification,nominal,int64,enrollment,known at enrollment,main,Paper Table 1 (demographic / socioeconomic / academic at enrollment); UCI abstract,0,34,1.0,44.0,0,34.0,34.0,0.0,22.0,54.0,27.33
+Mother's occupation,nominal,int64,enrollment,known at enrollment,main,Paper Table 1 (demographic / socioeconomic / academic at enrollment); UCI abstract,0,32,0.0,194.0,144,32.0,32.0,0.0,18.0,62.0,35.65
+Father's occupation,nominal,int64,enrollment,known at enrollment,main,Paper Table 1 (demographic / socioeconomic / academic at enrollment); UCI abstract,0,46,0.0,195.0,128,46.0,46.0,0.0,32.0,78.0,22.83
+Admission grade,numeric,float64,enrollment,known at enrollment,main,UCI variables table (0-200 admission-stage grade); absent from paper Table 1,0,620,95.0,190.0,0,,,,,,
+Displaced,binary,int64,enrollment,known at enrollment,main,Paper Table 1 (demographic / socioeconomic / academic at enrollment); UCI abstract,0,2,0.0,1.0,1998,2.0,2.0,0.0,0.0,0.0,54.84
+Educational special needs,binary,int64,enrollment,known at enrollment,main,Paper Table 1 (demographic / socioeconomic / academic at enrollment); UCI abstract,0,2,0.0,1.0,4373,2.0,2.0,0.0,0.0,0.0,98.85
+Debtor,binary,int64,ambiguous,reference date not documented,sensitivity_only,"Paper Table 1: socioeconomic; status flag from AMS, snapshot date not stated",0,2,0.0,1.0,3921,2.0,2.0,0.0,0.0,0.0,88.63
+Tuition fees up to date,binary,int64,ambiguous,reference date not documented,sensitivity_only,"Paper Table 1: socioeconomic; status flag from AMS, snapshot date not stated",0,2,0.0,1.0,528,2.0,2.0,0.0,0.0,0.0,88.07
+Gender,binary,int64,enrollment,known at enrollment,main,Paper Table 1 (demographic / socioeconomic / academic at enrollment); UCI abstract,0,2,0.0,1.0,2868,2.0,2.0,0.0,0.0,0.0,64.83
+Scholarship holder,binary,int64,ambiguous,reference date not documented,sensitivity_only,"Paper Table 1: socioeconomic; status flag from AMS, snapshot date not stated",0,2,0.0,1.0,3325,2.0,2.0,0.0,0.0,0.0,75.16
+Age at enrollment,numeric,int64,enrollment,known at enrollment,main,Paper Table 1 (demographic / socioeconomic / academic at enrollment); UCI abstract,0,46,17.0,70.0,0,,,,,,
+International,binary,int64,enrollment,known at enrollment,main,Paper Table 1 (demographic / socioeconomic / academic at enrollment); UCI abstract,0,2,0.0,1.0,4314,2.0,2.0,0.0,0.0,0.0,97.51
+Curricular units 1st sem (credited),numeric,int64,sem1_end,end of 1st semester (= prediction time),main,Paper Table 1: academic data at end of 1st semester,0,21,0.0,20.0,3847,,,,,,
+Curricular units 1st sem (enrolled),numeric,int64,sem1_end,end of 1st semester (= prediction time),main,Paper Table 1: academic data at end of 1st semester,0,23,0.0,26.0,180,,,,,,
+Curricular units 1st sem (evaluations),numeric,int64,sem1_end,end of 1st semester (= prediction time),main,Paper Table 1: academic data at end of 1st semester,0,35,0.0,45.0,349,,,,,,
+Curricular units 1st sem (approved),numeric,int64,sem1_end,end of 1st semester (= prediction time),main,Paper Table 1: academic data at end of 1st semester,0,23,0.0,26.0,718,,,,,,
+Curricular units 1st sem (grade),numeric,float64,sem1_end,end of 1st semester (= prediction time),main,Paper Table 1: academic data at end of 1st semester,0,805,0.0,18.875,718,,,,,,
+Curricular units 1st sem (without evaluations),numeric,int64,sem1_end,end of 1st semester (= prediction time),main,Paper Table 1: academic data at end of 1st semester,0,11,0.0,12.0,4130,,,,,,
+Curricular units 2nd sem (credited),numeric,int64,sem2_end,end of 2nd semester (after prediction time),leakage_demo_only,Paper Table 1: academic data at end of 2nd semester,0,19,0.0,19.0,3894,,,,,,
+Curricular units 2nd sem (enrolled),numeric,int64,sem2_end,end of 2nd semester (after prediction time),leakage_demo_only,Paper Table 1: academic data at end of 2nd semester,0,22,0.0,23.0,180,,,,,,
+Curricular units 2nd sem (evaluations),numeric,int64,sem2_end,end of 2nd semester (after prediction time),leakage_demo_only,Paper Table 1: academic data at end of 2nd semester,0,30,0.0,33.0,401,,,,,,
+Curricular units 2nd sem (approved),numeric,int64,sem2_end,end of 2nd semester (after prediction time),leakage_demo_only,Paper Table 1: academic data at end of 2nd semester,0,20,0.0,20.0,870,,,,,,
+Curricular units 2nd sem (grade),numeric,float64,sem2_end,end of 2nd semester (after prediction time),leakage_demo_only,Paper Table 1: academic data at end of 2nd semester,0,786,0.0,18.571428571428573,870,,,,,,
+Curricular units 2nd sem (without evaluations),numeric,int64,sem2_end,end of 2nd semester (after prediction time),leakage_demo_only,Paper Table 1: academic data at end of 2nd semester,0,10,0.0,12.0,4142,,,,,,
+Unemployment rate,numeric,float64,ambiguous,reference date not documented,sensitivity_only,"Paper Table 1: macroeconomic (PORDATA, added at merge); reference year not stated",0,10,7.6,16.2,0,,,,,,
+Inflation rate,numeric,float64,ambiguous,reference date not documented,sensitivity_only,"Paper Table 1: macroeconomic (PORDATA, added at merge); reference year not stated",0,9,-0.8,3.7,0,,,,,,
+GDP,numeric,float64,ambiguous,reference date not documented,sensitivity_only,"Paper Table 1: macroeconomic (PORDATA, added at merge); reference year not stated",0,10,-4.06,3.51,0,,,,,,

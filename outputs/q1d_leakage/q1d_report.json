@@ -1,0 +1,238 @@
+{
+  "question": "Q1(d) controlled temporal leakage demonstration",
+  "status": "passed",
+  "n_checks": 26,
+  "n_failed": 0,
+  "failed_checks": [],
+  "conditions": {
+    "VALID": {
+      "n_inputs": 24,
+      "inputs": [
+        "Marital status",
+        "Nacionality",
+        "Displaced",
+        "Gender",
+        "Age at enrollment",
+        "International",
+        "Mother's qualification",
+        "Father's qualification",
+        "Mother's occupation",
+        "Father's occupation",
+        "Educational special needs",
+        "Application mode",
+        "Application order",
+        "Course",
+        "Daytime/evening attendance",
+        "Previous qualification",
+        "Previous qualification (grade)",
+        "Admission grade",
+        "Curricular units 1st sem (credited)",
+        "Curricular units 1st sem (enrolled)",
+        "Curricular units 1st sem (evaluations)",
+        "Curricular units 1st sem (approved)",
+        "Curricular units 1st sem (grade)",
+        "Curricular units 1st sem (without evaluations)"
+      ]
+    },
+    "INVALID_SEM2": {
+      "n_inputs": 30,
+      "inputs": [
+        "Marital status",
+        "Nacionality",
+        "Displaced",
+        "Gender",
+        "Age at enrollment",
+        "International",
+        "Mother's qualification",
+        "Father's qualification",
+        "Mother's occupation",
+        "Father's occupation",
+        "Educational special needs",
+        "Application mode",
+        "Application order",
+        "Course",
+        "Daytime/evening attendance",
+        "Previous qualification",
+        "Previous qualification (grade)",
+        "Admission grade",
+        "Curricular units 1st sem (credited)",
+        "Curricular units 1st sem (enrolled)",
+        "Curricular units 1st sem (evaluations)",
+        "Curricular units 1st sem (approved)",
+        "Curricular units 1st sem (grade)",
+        "Curricular units 1st sem (without evaluations)",
+        "Curricular units 2nd sem (credited)",
+        "Curricular units 2nd sem (enrolled)",
+        "Curricular units 2nd sem (evaluations)",
+        "Curricular units 2nd sem (approved)",
+        "Curricular units 2nd sem (grade)",
+        "Curricular units 2nd sem (without evaluations)"
+      ]
+    }
+  },
+  "added_in_invalid": [
+    "Curricular units 2nd sem (credited)",
+    "Curricular units 2nd sem (enrolled)",
+    "Curricular units 2nd sem (evaluations)",
+    "Curricular units 2nd sem (approved)",
+    "Curricular units 2nd sem (grade)",
+    "Curricular units 2nd sem (without evaluations)"
+  ],
+  "preprocessing_profile": "scaled",
+  "model": {
+    "class": "LogisticRegression (L2)",
+    "solver": "lbfgs",
+    "C": 1.0,
+    "class_weight": null,
+    "max_iter": 2000,
+    "random_state": 463
+  },
+  "class_order": [
+    "Dropout",
+    "Enrolled",
+    "Graduate"
+  ],
+  "rows_used": "train split only, 5 saved folds; validation and final test not used",
+  "summary": [
+    {
+      "metric": "macro_f1",
+      "quantity": "VALID",
+      "mean": 0.6116072181042462,
+      "sd_sample": 0.017390715604146775,
+      "min": 0.5826130259166328,
+      "max": 0.6243386243386243,
+      "n_folds": 5,
+      "n_folds_positive": null
+    },
+    {
+      "metric": "macro_f1",
+      "quantity": "INVALID_SEM2",
+      "mean": 0.6636538185806801,
+      "sd_sample": 0.005136446545345633,
+      "min": 0.6554910125314332,
+      "max": 0.6686025858151927,
+      "n_folds": 5,
+      "n_folds_positive": null
+    },
+    {
+      "metric": "macro_f1",
+      "quantity": "INVALID_SEM2 - VALID",
+      "mean": 0.052046600476433745,
+      "sd_sample": 0.02061086300475509,
+      "min": 0.03765500780558484,
+      "max": 0.08598955989855994,
+      "n_folds": 5,
+      "n_folds_positive": 5
+    },
+    {
+      "metric": "accuracy",
+      "quantity": "VALID",
+      "mean": 0.7106207582702626,
+      "sd_sample": 0.014862595231182569,
+      "min": 0.6911487758945386,
+      "max": 0.7231638418079096,
+      "n_folds": 5,
+      "n_folds_positive": null
+    },
+    {
+      "metric": "accuracy",
+      "quantity": "INVALID_SEM2",
+      "mean": 0.749056603773585,
+      "sd_sample": 0.005137558412591112,
+      "min": 0.7452830188679245,
+      "max": 0.7570621468926554,
+      "n_folds": 5,
+      "n_folds_positive": null
+    },
+    {
+      "metric": "accuracy",
+      "quantity": "INVALID_SEM2 - VALID",
+      "mean": 0.03843584550332233,
+      "sd_sample": 0.015802266010085567,
+      "min": 0.02259887005649719,
+      "max": 0.06026365348399243,
+      "n_folds": 5,
+      "n_folds_positive": 5
+    }
+  ],
+  "note": "INVALID_SEM2 is a deliberately invalid condition for Q1(d) only; not a Q2/Q4/Q5 candidate.",
+  "inputs_sha256": {
+    "student_splits.csv": "b6333eae2973a0357b610db97cc4ba7a1f6fb415e714694150e005ece4e38032",
+    "uci697_student_dropout.zip": "e90e55fd65ec462ae283ebeb2cca409319e3460ed898d8754f62fb35cc83a65d"
+  },
+  "data_access": {
+    "raw_archive": {
+      "path": "data/raw/uci697_student_dropout.zip",
+      "sha256": "e90e55fd65ec462ae283ebeb2cca409319e3460ed898d8754f62fb35cc83a65d",
+      "pinned_sha256_matched": true
+    },
+    "membership": {
+      "path": "outputs/splits/student_splits.csv",
+      "sha256": "b6333eae2973a0357b610db97cc4ba7a1f6fb415e714694150e005ece4e38032",
+      "approved_sha256_matched": true
+    },
+    "approval_rule": "raw archive sha256 == pinned and membership sha256 == approved",
+    "sha256_scope": "whole-file byte digests for integrity, taken before parsing; no field is parsed by hashing; parsing uses the same bytes",
+    "membership_fields_read_all_rows": [
+      "row_id",
+      "split",
+      "cv_fold"
+    ],
+    "membership_target_read": "train lines only (2654 rows), compared with raw Target",
+    "raw_lines_parsed": "train rows only (2654 of 4424 records); val/test lines skipped",
+    "raw_columns_parsed": [
+      "Marital status",
+      "Nacionality",
+      "Displaced",
+      "Gender",
+      "Age at enrollment",
+      "International",
+      "Mother's qualification",
+      "Father's qualification",
+      "Mother's occupation",
+      "Father's occupation",
+      "Educational special needs",
+      "Application mode",
+      "Application order",
+      "Course",
+      "Daytime/evening attendance",
+      "Previous qualification",
+      "Previous qualification (grade)",
+      "Admission grade",
+      "Curricular units 1st sem (credited)",
+      "Curricular units 1st sem (enrolled)",
+      "Curricular units 1st sem (evaluations)",
+      "Curricular units 1st sem (approved)",
+      "Curricular units 1st sem (grade)",
+      "Curricular units 1st sem (without evaluations)",
+      "Curricular units 2nd sem (credited)",
+      "Curricular units 2nd sem (enrolled)",
+      "Curricular units 2nd sem (evaluations)",
+      "Curricular units 2nd sem (approved)",
+      "Curricular units 2nd sem (grade)",
+      "Curricular units 2nd sem (without evaluations)",
+      "Target"
+    ],
+    "splits_parsed": [
+      "train"
+    ],
+    "n_records_metadata": {
+      "train": 2654,
+      "val": 885,
+      "test": 885
+    }
+  },
+  "output_verification": {
+    "oof_file": "read back after writing; ids, folds, labels and predictions == memory; fold Macro-F1/Accuracy recomputed from the file",
+    "atol": 1e-12,
+    "rtol": 0,
+    "report_json": "allow_nan=False; strict re-read rejects NaN/Infinity"
+  },
+  "synthetic_inputs": false,
+  "environment": {
+    "python": "3.9.6",
+    "sklearn": "1.6.1",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3"
+  }
+}

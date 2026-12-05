@@ -1,0 +1,153 @@
+{
+  "question": "Q3 concrete regression final evaluation",
+  "frozen_before_test": true,
+  "selected_model": "tree",
+  "selection_rule": "lowest mean saved train GroupKFold RMSE among the five frozen candidates",
+  "decision_sources_sha256": {
+    "outputs/q3e/q3e_frozen_candidates.csv": "bcb8e26c57593a056ccc75fb7608373664c15f156553a178b7e36368f8595fed",
+    "outputs/q3b/q3b_summary.csv": "9f56840b8eafac35e5f9f21dd28305a3c7c84e22913f3558d1d63cdeb02dc242",
+    "outputs/q3c/q3c_selection.json": "45ca34f552d44eacc00f52d766ffebdca77b452b88917c15783418d43404c1cc",
+    "outputs/q3c/q3c_summary.csv": "6e688e2a18f8f7e7a43334acf7bd6e0064169487f4c31b68bfcc2725eabf040f",
+    "outputs/q3d/q3d_selection.json": "9e8a7dc360772e6a2666992b5783be9273e9b6e2a0e382fa270787d4a08f6053",
+    "outputs/q3d/q3d_summary.csv": "2d4601162c5797eb87207ca57466dafdab190f04800f14509df7be02776f756a",
+    "outputs/q3e/q3e_report.json": "097dfca878f0321ddf317cdb8a7bfa8bb3e7c0bbbf24409ba52954c6908443cc",
+    "scripts/q3e_validation.py": "d960b0d12c29cfc4cbd31e4e046d5ac914a0d9cb49e1425ef14e85c15b888813",
+    "ceng463/config.py": "3b316a2a88480b8bf1ab53145334bb6b3b7b8ee054acb24ffa3f29dd92e76256",
+    "ceng463/data.py": "d1dbbde83118157ae37fc546a96f44adbbd32d6ddd135f24c0098f87f474aae3",
+    "ceng463/preprocess.py": "a2ef086a4f6aafaced8bd3b1a04a5ec6579bdcf5e7a53f411d9ab887ed30dfc2"
+  },
+  "raw_archive": {
+    "path": "data/raw/uci165_concrete.zip",
+    "member": "Concrete_Data.xls",
+    "sha256": "dad85d14de8aee4e07479daa774e6b569a313715b71a3b92c95a07cf91c2c9a7"
+  },
+  "membership": {
+    "path": "outputs/splits/concrete_splits.csv",
+    "sha256": "7a5fbe0595d7d87d6bfcef2174eae139d8712d52e4dc86b1e996a4c92915f0cc",
+    "metadata_columns": [
+      "row_id",
+      "mix_group",
+      "split_group",
+      "split",
+      "cv_fold"
+    ],
+    "split_sizes": {
+      "train": 618,
+      "test": 206,
+      "val": 206
+    },
+    "train_fold_sizes": {
+      "0": 129,
+      "1": 124,
+      "2": 115,
+      "3": 115,
+      "4": 135
+    },
+    "group_unit": "split_group",
+    "require_disjoint_groups": [
+      "mix_group",
+      "split_group"
+    ]
+  },
+  "feature_columns": [
+    "cement",
+    "slag",
+    "fly_ash",
+    "water",
+    "superplasticizer",
+    "coarse_agg",
+    "fine_agg",
+    "age_days"
+  ],
+  "target": {
+    "column": "strength_mpa",
+    "unit": "MPa"
+  },
+  "model_seed": 463,
+  "model_factory": "scripts.q3e_validation.make_model",
+  "candidates": [
+    {
+      "model": "dummy_mean",
+      "estimator": "DummyRegressor",
+      "parameters": {
+        "strategy": "mean"
+      },
+      "preprocessing": "passthrough",
+      "cv_rmse_mean_mpa": 16.727335483328133,
+      "cv_rmse_sample_sd_mpa": 1.48721268317686,
+      "cv_rank": 5
+    },
+    {
+      "model": "ols",
+      "estimator": "LinearRegression",
+      "parameters": {},
+      "preprocessing": "standard_scaler_fit_rows_only",
+      "cv_rmse_mean_mpa": 10.483595637878903,
+      "cv_rmse_sample_sd_mpa": 0.8345839971161145,
+      "cv_rank": 4
+    },
+    {
+      "model": "ridge",
+      "estimator": "Ridge",
+      "parameters": {
+        "alpha": 3.1622776601683795
+      },
+      "preprocessing": "standard_scaler_fit_rows_only",
+      "cv_rmse_mean_mpa": 10.477607726336378,
+      "cv_rmse_sample_sd_mpa": 0.8444478643908861,
+      "cv_rank": 3
+    },
+    {
+      "model": "lasso",
+      "estimator": "Lasso",
+      "parameters": {
+        "alpha": 0.03162277660168379,
+        "max_iter": 100000,
+        "tol": 1e-05
+      },
+      "preprocessing": "standard_scaler_fit_rows_only",
+      "cv_rmse_mean_mpa": 10.460229685834108,
+      "cv_rmse_sample_sd_mpa": 0.8295155372784931,
+      "cv_rank": 2
+    },
+    {
+      "model": "tree",
+      "estimator": "DecisionTreeRegressor",
+      "parameters": {
+        "max_depth": 12,
+        "random_state": 463
+      },
+      "preprocessing": "passthrough",
+      "cv_rmse_mean_mpa": 8.92006360459271,
+      "cv_rmse_sample_sd_mpa": 1.6875675612096148,
+      "cv_rank": 1
+    }
+  ],
+  "evaluation": {
+    "rehearsal": {
+      "input_scope": "synthetic three-way split, no real concrete workbook cells",
+      "output_dir": "outputs/q3_rehearsal"
+    },
+    "final": {
+      "fit_splits": [
+        "train",
+        "val"
+      ],
+      "fit_rows": 824,
+      "evaluation_split": "test",
+      "evaluation_rows": 206,
+      "fits_per_model": 1,
+      "evaluation_passes": 1,
+      "output_dir": "outputs/q3_final"
+    },
+    "prediction_csv": {
+      "float_format": "%.17g",
+      "read_float_precision": "round_trip"
+    },
+    "metrics": {
+      "mae_mpa": "MPa",
+      "rmse_mpa": "MPa",
+      "r2": "unitless"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+check,pass,detail
+"split sizes: 2,654 train / 885 validation, disjoint",True,train=2654 val=885 test=885
+frozen settings from q2b_selected.json equal the task's settings,True,"{'logreg': 'lr_C0.1_cwbalanced', 'gnb': 'gnb_vs1e-03_raw', 'knn': 'knn_k9_uniform_b0.5'}"
+no final-test row used for fit or prediction,True,
+each model predicted the same 885 validation row_ids exactly once,True,
+saved y_true matches the split file for every model,True,
+model.classes_ cover CLASS_ORDER; probabilities re-ordered to Dropout/Enrolled/Graduate,True,"{'majority_dummy': 'Dropout;Enrolled;Graduate', 'logreg': 'Dropout;Enrolled;Graduate', 'gnb': 'Dropout;Enrolled;Graduate', 'knn': 'Dropout;Enrolled;Graduate'}"
+aligned probabilities: rows sum to 1 and argmax == predicted class (all models),True,
+"pipelines: imputation medians == train medians; 24 raw inputs (LR/k-NN), 10 (GNB)",True,
+"scalers (LR, k-NN) and estimators (GNB, k-NN) saw exactly the 2,654 train rows",True,
+dummy: majority and class prior learned from train labels; constant probabilities,True,majority=Graduate
+dummy: per-class OvR ROC-AUC == 0.5 for constant scores,True,"[0.5, 0.5, 0.5]"
+LR balanced weights from train labels; predictions and probabilities match BLAS-free softmax,True,weights=1.037124;1.858543;0.667673
+LR: no convergence warning,True,n_iter=48.0
+"k-NN: nominal+binary columns scaled by sqrt(0.5), numeric block unchanged",True,
+k-NN: predictions match BLAS-free reference (mismatches only on distance/vote ties),True,"mismatch=0.0, vote ties=56.0"
+"confusion matrices: total 885, row totals == class support",True,
+accuracy == confusion-matrix diagonal / 885,True,
+"per-class OvR mean == sklearn roc_auc_score(multi_class='ovr', average='macro')",True,
+all metrics and confusion matrices reproduce from the saved prediction files,True,

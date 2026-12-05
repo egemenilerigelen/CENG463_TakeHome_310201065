@@ -1,0 +1,17 @@
+check,pass,detail
+frozen settings read from the selection files == task table (5 models),True,"{'decision_tree': 'dt_gini_d12_leaf15_ccp0.0005', 'random_forest': 'rf_n100_d12_mf1.0', 'adaboost': 'ada_n200_lr1', 'gradient_boosting': 'gb_n200_lr0.1', 'logreg': 'lr_C0.1_cwbalanced'}"
+"raw archive hash pinned; one line per record (4,424 + header)",True,
+"train frame = 2,654 train rows, validation frame = 885 validation rows; disjoint; no test row; columns = 24 inputs + Target",True,
+raw labels == membership-file labels on the parsed train and validation lines,True,
+"no excluded field (2nd semester, ambiguous-time, row_id, split, cv_fold, Target) is a model input",True,
+5 timed fits per model give identical validation classes and probabilities (deterministic refits),True,
+"every pipeline: preprocessing learned from the 2,654 train rows (LR scaler incl.); probabilities sum to 1; prediction == argmax probability",True,
+LR validation classes == Q2(c); probabilities within 1e-12,True,max |dp|=0.00e+00
+RF validation classes and probabilities == Q4(c) selected forest (exact),True,
+built-in importance: every transformed column mapped to one raw field via learned categories; 24 fields per model; sums preserved,True,"{'adaboost': np.float64(1.0), 'decision_tree': np.float64(1.0), 'gradient_boosting': np.float64(1.0), 'random_forest': np.float64(1.0)}"
+"permutations: 30 distinct non-identity permutations of the 885 validation positions (default_rng(463)), shared by all 5 models x 24 fields",True,
+permutation clean score == validation Macro-F1 of the same fit,True,
+"timing: 5 fits x 5 models, 5 warm-up + 30 timed predicts x 5 models; each model in each order position equally often; thread pools limited to 1 inside the timed block",True,2 thread pools
+"validation file: 885 rows per model, same row_ids and y_true as the split; scores, class F1 and confusion matrices recomputed from it",True,
+permutation summary mean / sample SD reproduce from the repeat table; negative drops kept,True,1065 negative repeat drops kept
+final-test lines never parsed; only train and val lines parsed,True,

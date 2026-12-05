@@ -1,0 +1,6 @@
+model,setting,alpha,max_depth,setting_source,cv_source,cv_rmse_mean,cv_rmse_sd_sample,cv_rank
+dummy_mean,strategy=mean,,,fixed (Q3(b)),outputs/q3b/q3b_summary.csv [dummy_mean],16.727335483328133,1.48721268317686,5
+ols,no penalty,,,fixed (Q3(b)),outputs/q3b/q3b_summary.csv [ols],10.483595637878903,0.8345839971161145,4
+ridge,alpha=3.1622776601683795,3.1622776601683795,,outputs/q3d/q3d_selection.json [ridge.selected_alpha],outputs/q3d/q3d_summary.csv [ridge_a3.16228],10.477607726336378,0.8444478643908861,3
+lasso,alpha=0.03162277660168379,0.03162277660168379,,outputs/q3d/q3d_selection.json [lasso.selected_alpha],outputs/q3d/q3d_summary.csv [lasso_a0.0316228],10.460229685834108,0.8295155372784931,2
+tree,"max_depth=12, random_state=463",,12.0,outputs/q3c/q3c_selection.json [selected_max_depth],outputs/q3c/q3c_summary.csv [max_depth=12],8.92006360459271,1.6875675612096148,1

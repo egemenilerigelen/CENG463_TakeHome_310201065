@@ -1,0 +1,19 @@
+true_class,pred_cw_None,pred_cw_balanced,n,changed,effect
+Dropout,Dropout,Dropout,526,False,unchanged
+Dropout,Dropout,Enrolled,71,True,broken (right -> wrong)
+Dropout,Enrolled,Enrolled,82,False,unchanged
+Dropout,Graduate,Dropout,15,True,fixed (wrong -> right)
+Dropout,Graduate,Enrolled,42,True,wrong -> other wrong
+Dropout,Graduate,Graduate,117,False,unchanged
+Enrolled,Dropout,Dropout,89,False,unchanged
+Enrolled,Dropout,Enrolled,53,True,fixed (wrong -> right)
+Enrolled,Enrolled,Enrolled,115,False,unchanged
+Enrolled,Graduate,Dropout,10,True,wrong -> other wrong
+Enrolled,Graduate,Enrolled,73,True,fixed (wrong -> right)
+Enrolled,Graduate,Graduate,136,False,unchanged
+Graduate,Dropout,Dropout,74,False,unchanged
+Graduate,Dropout,Enrolled,18,True,wrong -> other wrong
+Graduate,Enrolled,Enrolled,59,False,unchanged
+Graduate,Graduate,Dropout,15,True,broken (right -> wrong)
+Graduate,Graduate,Enrolled,138,True,broken (right -> wrong)
+Graduate,Graduate,Graduate,1021,False,unchanged

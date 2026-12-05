@@ -1,0 +1,42 @@
+{
+  "question": "Q2(e) validation error analysis of the frozen LR (C=0.1, balanced)",
+  "selection_rule": "per (true->pred) error pair: smallest and largest margin p(pred)-p(true); ties -> smaller row_id",
+  "contribution": "(w_pred - w_true)_j * (z_j - train mean_j) summed per raw field (primary); z=0 baseline kept as secondary",
+  "rows_used": "fit: 2,654 train rows; analysis: 885 validation rows; final test dropped at load",
+  "selected_row_ids": [
+    4263,
+    4091,
+    2918,
+    856,
+    1727,
+    3335,
+    3098,
+    1633,
+    3275,
+    684,
+    1185,
+    2280
+  ],
+  "n_errors": 284,
+  "pair_counts": {
+    "Dropout->Enrolled": 68,
+    "Dropout->Graduate": 39,
+    "Enrolled->Dropout": 28,
+    "Enrolled->Graduate": 43,
+    "Graduate->Dropout": 39,
+    "Graduate->Enrolled": 67
+  },
+  "n_checks": 10,
+  "n_failed": 0,
+  "inputs_sha256": {
+    "student_splits.csv": "b6333eae2973a0357b610db97cc4ba7a1f6fb415e714694150e005ece4e38032",
+    "q2c_predictions_logreg.csv": "88a73e07f7f2a518df4150ae42f8afe0e23b35bb070b5938310aef8835bdbb6f",
+    "q2b_selected.json": "58f3a2a5b2c81e559fba96cbf913b97bcb67b8a3ee50b221e592700b3c64d4e0"
+  },
+  "environment": {
+    "python": "3.9.6",
+    "sklearn": "1.6.1",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3"
+  }
+}

@@ -1,0 +1,11 @@
+check,pass,detail
+final-test rows dropped right after loading (analysis frame = train + validation only),True,dropped 885 test rows
+analysed inputs == the 24 FEATURES_MAIN fields; no 2nd-semester / ambiguous-time / label field,True,
+"frozen candidate from q2b_selected.json is LR C=0.1, balanced",True,lr_C0.1_cwbalanced
+"pipeline fitted on exactly the 2,654 train rows",True,
+refit reproduces saved Q2(c) validation predictions (885/885) and probabilities,True,max |dp|=4.4e-16
+every transformed column maps to one of the 24 raw fields,True,211 columns
+"284 validation errors in six pairs (D->E 68, D->G 39, E->D 28, E->G 43, G->D 39, G->E 67)",True,"{'D->E': 68, 'D->G': 39, 'E->D': 28, 'E->G': 43, 'G->D': 39, 'G->E': 67}"
+"12 distinct validation errors, 2 per pair; rule re-applied independently gives the same rows",True,"[4263, 4091, 2918, 856, 1727, 3335, 3098, 1633, 3275, 684, 1185, 2280]"
+"per-field contributions + baseline difference == logit(pred) - logit(true) >= 0, both baselines (BLAS-free)",True,
+group cells cover the 885 validation rows; error cells sum to 284,True,

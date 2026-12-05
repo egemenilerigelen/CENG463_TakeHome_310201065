@@ -1,0 +1,21 @@
+check,pass,detail
+"raw archive hash pinned; one line per record (4,424 + header)",True,lines=4425
+"analysis frame = the 2,654 train rows only; columns = 24 inputs + Target (+ row_id, cv_fold)",True,
+raw train labels == membership-file train labels (only train lines of the membership file parsed),True,
+"no excluded field (2nd semester, ambiguous-time, row_id, split, cv_fold, Target) is a model input",True,
+no missing input value in the train rows (imputers are inert here),True,
+"5 folds: sizes 531/531/531/531/530, every train row held out once, fit/eval disjoint",True,
+192 candidates x 5 folds = 960 fits; every candidate has the same 5 fold evaluation sets,True,
+"every fit: fit/eval disjoint, 0 rows outside train, root saw all fit rows",True,
+every pipeline saw exactly the 24 raw inputs in fixed order; one-hot width from fit-row categories,True,"{0: np.int64(193), 1: np.int64(203), 2: np.int64(199), 3: np.int64(200), 4: np.int64(205)}"
+imputation statistics and one-hot categories learned from each fit's rows (960/960),True,
+classes cover CLASS_ORDER; prediction == argmax of re-ordered probabilities; no warnings,True,
+realised depth <= max_depth; smallest leaf >= min_samples_leaf,True,
+gini/None/1/0.0 reproduces Q4(a) decision-tree OOF predictions and probabilities exactly,True,
+gini/None/1/0.0 fold Macro-F1 / Accuracy == Q4(a) decision-tree fold scores (exact),True,
+selection: best mean CV Macro-F1 with the documented tie order,True,dt_gini_d12_leaf15_ccp0.0005 mean=0.585737 ties=2 gap_to_next=0.001656
+"selected candidate: 2,654 unique OOF rows; fold scores and mean/SD recomputed from the saved OOF file",True,
+grid summary mean / sample SD reproduce from the fold table (192 candidates),True,
+"gini/entropy pairing: 96 settings x 5 folds, same fold rows, diffs reproduce",True,
+explanation tree: node counts from data == n_node_samples; leaf predictions == majority class,True,depth=3 leaves=8
+"three top leaves distinct, ordered by support (tie -> smaller node id), full root-to-leaf paths",True,

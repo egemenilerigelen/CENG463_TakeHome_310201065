@@ -1,0 +1,73 @@
+{
+  "question": "Q4(c) Random Forest grid on the 5 saved train folds (frozen before validation)",
+  "command": "python scripts/q4c_random_forest.py",
+  "grid": {
+    "n_estimators": [
+      50,
+      100,
+      200
+    ],
+    "max_depth": [
+      6,
+      12,
+      20,
+      null
+    ],
+    "max_features": [
+      "log2",
+      "sqrt",
+      1.0
+    ],
+    "fixed": {
+      "bootstrap": true,
+      "max_samples": null,
+      "class_weight": null,
+      "n_jobs": 1,
+      "random_state": 463,
+      "other": "RandomForestClassifier defaults"
+    }
+  },
+  "n_candidates": 36,
+  "n_fits": 180,
+  "selection_rule": "highest mean CV Macro-F1; within 1e-12 of the best: fewer trees, shallower max_depth (None last), fewer columns (log2, sqrt, 1.0)",
+  "selected": {
+    "candidate_id": "rf_n100_d12_mf1.0",
+    "n_estimators": 100,
+    "max_depth": 12,
+    "max_features": 1.0,
+    "max_features_columns_per_fold": "193;203;199;200;205",
+    "n_model_columns": 193,
+    "cv_macro_f1_mean": 0.6078692493398081,
+    "cv_macro_f1_sd": 0.022733912043119787,
+    "cv_accuracy_mean": 0.7091099029954163,
+    "cv_accuracy_sd": 0.014235123686735128,
+    "fit_macro_f1_mean": 0.9415443043940644,
+    "fit_accuracy_mean": 0.9476262581909373,
+    "tree_depth_mean": 12.0,
+    "tree_leaves_mean": 227.016
+  },
+  "n_within_tol_of_best": 1,
+  "tied_candidates": [
+    "rf_n100_d12_mf1.0"
+  ],
+  "gap_to_next_best": 0.0006994920488301304,
+  "baseline_q4a": {
+    "candidate_id": "rf_n100_dNone_mfsqrt",
+    "n_estimators": 100,
+    "max_depth": null,
+    "max_features": "sqrt",
+    "max_features_columns_per_fold": "13;14;14;14;14",
+    "n_model_columns": 193,
+    "cv_macro_f1_mean": 0.5975727333542956,
+    "cv_macro_f1_sd": 0.020422446147434433,
+    "cv_accuracy_mean": 0.7177770671214867,
+    "cv_accuracy_sd": 0.01589724383318822,
+    "fit_macro_f1_mean": 1.0,
+    "fit_accuracy_mean": 1.0,
+    "tree_depth_mean": 31.426,
+    "tree_leaves_mean": 668.454
+  },
+  "splits_parsed_so_far": [
+    "train"
+  ]
+}

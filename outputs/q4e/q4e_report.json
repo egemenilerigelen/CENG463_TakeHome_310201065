@@ -1,0 +1,120 @@
+{
+  "question": "Q4(e) frozen models on the separate validation split: scores, time, importance",
+  "command": "python scripts/q4e_validation_importance.py",
+  "frozen_settings": [
+    {
+      "model": "decision_tree",
+      "candidate_id": "dt_gini_d12_leaf15_ccp0.0005",
+      "source_file": "outputs/q4b/q4b_selection.json",
+      "source_sha256": "d0c57bc4e15188eeb2ab02e64aad56531bcee0179d904cabce9a96bdf37eb37a",
+      "params": "{\"criterion\": \"gini\", \"max_depth\": 12, \"min_samples_leaf\": 15, \"ccp_alpha\": 0.0005}",
+      "matches_task_table": true,
+      "cv_macro_f1_mean": 0.585737421131432,
+      "cv_macro_f1_sd": 0.034771297589586414,
+      "cv_accuracy_mean": 0.6808506555804286
+    },
+    {
+      "model": "random_forest",
+      "candidate_id": "rf_n100_d12_mf1.0",
+      "source_file": "outputs/q4c/q4c_selection_frozen.json",
+      "source_sha256": "efd50df49942f9fbf2074f8eea94670e141c292125b2a965bb68233e33366979",
+      "params": "{\"n_estimators\": 100, \"max_depth\": 12, \"max_features\": 1.0}",
+      "matches_task_table": true,
+      "cv_macro_f1_mean": 0.6078692493398081,
+      "cv_macro_f1_sd": 0.022733912043119787,
+      "cv_accuracy_mean": 0.7091099029954163
+    },
+    {
+      "model": "adaboost",
+      "candidate_id": "ada_n200_lr1",
+      "source_file": "outputs/q4d/q4d_selection_frozen.json",
+      "source_sha256": "7a8a13db9b93f4eba8c488cb7747bc5aa7bc3470aa008832eecb610251356331",
+      "params": "{\"n_estimators\": 200, \"learning_rate\": 1.0}",
+      "matches_task_table": true,
+      "cv_macro_f1_mean": 0.5731605318282512,
+      "cv_macro_f1_sd": 0.02767348560751214,
+      "cv_accuracy_mean": 0.6974295561951462
+    },
+    {
+      "model": "gradient_boosting",
+      "candidate_id": "gb_n200_lr0.1",
+      "source_file": "outputs/q4d/q4d_selection_frozen.json",
+      "source_sha256": "7a8a13db9b93f4eba8c488cb7747bc5aa7bc3470aa008832eecb610251356331",
+      "params": "{\"n_estimators\": 200, \"learning_rate\": 0.1}",
+      "matches_task_table": true,
+      "cv_macro_f1_mean": 0.6311791801533044,
+      "cv_macro_f1_sd": 0.022296462400096972,
+      "cv_accuracy_mean": 0.7215470987456916
+    },
+    {
+      "model": "logreg",
+      "candidate_id": "lr_C0.1_cwbalanced",
+      "source_file": "outputs/q2b/q2b_selected.json",
+      "source_sha256": "58f3a2a5b2c81e559fba96cbf913b97bcb67b8a3ee50b221e592700b3c64d4e0",
+      "params": "{\"C\": 0.1, \"class_weight\": \"balanced\"}",
+      "matches_task_table": true,
+      "cv_macro_f1_mean": 0.636575871814202,
+      "cv_macro_f1_sd": 0.023791850984675546,
+      "cv_accuracy_mean": 0.68123156735245
+    }
+  ],
+  "rows": {
+    "fit": "2,654 train rows",
+    "evaluate": "885 validation rows",
+    "parsed_splits": [
+      "train",
+      "val"
+    ],
+    "final_test": "not parsed"
+  },
+  "timing_protocol": {
+    "threadpool_limits": 1,
+    "rf_n_jobs": 1,
+    "fit_reps": 5,
+    "predict_warmup": 5,
+    "predict_reps": 30,
+    "clock": "time.perf_counter (wall clock)",
+    "order": "model order rotated by one position per repetition",
+    "excluded": "file reading, pipeline construction, metric computation",
+    "gc": "gc.collect() before, gc.disable() during each timed call",
+    "warnings": "ignored during timed calls; counted in an untimed fit (q4e_warnings.csv)"
+  },
+  "permutation": {
+    "seed": 463,
+    "n_repeats": 30,
+    "generator": "numpy.random.default_rng(463).permutation(885)",
+    "unit": "one raw field at a time (all its one-hot columns move together)",
+    "score": "clean validation Macro-F1 minus permuted Macro-F1; negatives kept"
+  },
+  "n_checks": 16,
+  "n_failed": 0,
+  "inputs_sha256": {
+    "raw_zip": "e90e55fd65ec462ae283ebeb2cca409319e3460ed898d8754f62fb35cc83a65d",
+    "student_splits.csv": "b6333eae2973a0357b610db97cc4ba7a1f6fb415e714694150e005ece4e38032",
+    "q2c_predictions_logreg.csv": "88a73e07f7f2a518df4150ae42f8afe0e23b35bb070b5938310aef8835bdbb6f",
+    "q4c_validation_predictions.csv": "32ced207c8b7b600ee4b33773a3758887c32777c10e71a798653f00e6f0669eb"
+  },
+  "environment": {
+    "python": "3.9.6",
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "cpu": "Apple M5",
+    "machine": "arm64",
+    "sklearn": "1.6.1",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "threadpools_inside_timing": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "version": "0.3.27"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "version": null
+      }
+    ]
+  }
+}

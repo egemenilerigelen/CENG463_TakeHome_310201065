@@ -1,0 +1,64 @@
+column,evaluated_on,n_unseen_codes,n_rows_with_unseen,unseen_codes
+Marital status,val,0,0,
+Marital status,test,0,0,
+Marital status,train_fold0,0,0,
+Marital status,train_fold1,0,0,
+Marital status,train_fold2,0,0,
+Marital status,train_fold3,0,0,
+Marital status,train_fold4,0,0,
+Application mode,val,1,1,57
+Application mode,test,0,0,
+Application mode,train_fold0,1,1,26
+Application mode,train_fold1,1,1,27
+Application mode,train_fold2,0,0,
+Application mode,train_fold3,0,0,
+Application mode,train_fold4,0,0,
+Course,val,0,0,
+Course,test,0,0,
+Course,train_fold0,0,0,
+Course,train_fold1,0,0,
+Course,train_fold2,0,0,
+Course,train_fold3,0,0,
+Course,train_fold4,0,0,
+Previous qualification,val,0,0,
+Previous qualification,test,0,0,
+Previous qualification,train_fold0,0,0,
+Previous qualification,train_fold1,0,0,
+Previous qualification,train_fold2,0,0,
+Previous qualification,train_fold3,2,3,14;15
+Previous qualification,train_fold4,2,2,5;10
+Nacionality,val,1,1,108
+Nacionality,test,1,1,13
+Nacionality,train_fold0,3,3,2;17;62
+Nacionality,train_fold1,0,0,
+Nacionality,train_fold2,3,3,14;25;109
+Nacionality,train_fold3,2,2,24;32
+Nacionality,train_fold4,2,2,103;105
+Mother's qualification,val,0,0,
+Mother's qualification,test,2,2,22;44
+Mother's qualification,train_fold0,3,3,18;26;27
+Mother's qualification,train_fold1,0,0,
+Mother's qualification,train_fold2,4,4,14;36;42;43
+Mother's qualification,train_fold3,1,1,10
+Mother's qualification,train_fold4,0,0,
+Father's qualification,val,2,2,31;33
+Father's qualification,test,3,3,25;27;42
+Father's qualification,train_fold0,5,5,13;18;29;30;41
+Father's qualification,train_fold1,2,2,10;44
+Father's qualification,train_fold2,2,2,26;36
+Father's qualification,train_fold3,2,2,6;20
+Father's qualification,train_fold4,0,0,
+Mother's occupation,val,2,2,122;173
+Mother's occupation,test,4,5,122;125;153;171
+Mother's occupation,train_fold0,2,2,131;152
+Mother's occupation,train_fold1,1,1,132
+Mother's occupation,train_fold2,0,0,
+Mother's occupation,train_fold3,1,1,143
+Mother's occupation,train_fold4,0,0,
+Father's occupation,val,5,7,112;122;151;154;172
+Father's occupation,test,6,6,112;114;122;124;143;153
+Father's occupation,train_fold0,4,4,101;161;163;174
+Father's occupation,train_fold1,4,4,121;131;132;183
+Father's occupation,train_fold2,3,4,103;123;195
+Father's occupation,train_fold3,3,3,102;141;182
+Father's occupation,train_fold4,2,2,134;194

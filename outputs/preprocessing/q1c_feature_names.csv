@@ -1,0 +1,2051 @@
+profile,fold,position,feature
+scaled,0,0,num__Age at enrollment
+scaled,0,1,num__Application order
+scaled,0,2,num__Previous qualification (grade)
+scaled,0,3,num__Admission grade
+scaled,0,4,num__Curricular units 1st sem (credited)
+scaled,0,5,num__Curricular units 1st sem (enrolled)
+scaled,0,6,num__Curricular units 1st sem (evaluations)
+scaled,0,7,num__Curricular units 1st sem (approved)
+scaled,0,8,num__Curricular units 1st sem (grade)
+scaled,0,9,num__Curricular units 1st sem (without evaluations)
+scaled,0,10,nom__Marital status_1
+scaled,0,11,nom__Marital status_2
+scaled,0,12,nom__Marital status_3
+scaled,0,13,nom__Marital status_4
+scaled,0,14,nom__Marital status_5
+scaled,0,15,nom__Marital status_6
+scaled,0,16,nom__Nacionality_1
+scaled,0,17,nom__Nacionality_6
+scaled,0,18,nom__Nacionality_11
+scaled,0,19,nom__Nacionality_14
+scaled,0,20,nom__Nacionality_21
+scaled,0,21,nom__Nacionality_22
+scaled,0,22,nom__Nacionality_24
+scaled,0,23,nom__Nacionality_25
+scaled,0,24,nom__Nacionality_26
+scaled,0,25,nom__Nacionality_32
+scaled,0,26,nom__Nacionality_41
+scaled,0,27,nom__Nacionality_100
+scaled,0,28,nom__Nacionality_101
+scaled,0,29,nom__Nacionality_103
+scaled,0,30,nom__Nacionality_105
+scaled,0,31,nom__Nacionality_109
+scaled,0,32,nom__Mother's qualification_1
+scaled,0,33,nom__Mother's qualification_2
+scaled,0,34,nom__Mother's qualification_3
+scaled,0,35,nom__Mother's qualification_4
+scaled,0,36,nom__Mother's qualification_5
+scaled,0,37,nom__Mother's qualification_6
+scaled,0,38,nom__Mother's qualification_9
+scaled,0,39,nom__Mother's qualification_10
+scaled,0,40,nom__Mother's qualification_11
+scaled,0,41,nom__Mother's qualification_12
+scaled,0,42,nom__Mother's qualification_14
+scaled,0,43,nom__Mother's qualification_19
+scaled,0,44,nom__Mother's qualification_29
+scaled,0,45,nom__Mother's qualification_30
+scaled,0,46,nom__Mother's qualification_34
+scaled,0,47,nom__Mother's qualification_35
+scaled,0,48,nom__Mother's qualification_36
+scaled,0,49,nom__Mother's qualification_37
+scaled,0,50,nom__Mother's qualification_38
+scaled,0,51,nom__Mother's qualification_39
+scaled,0,52,nom__Mother's qualification_40
+scaled,0,53,nom__Mother's qualification_41
+scaled,0,54,nom__Mother's qualification_42
+scaled,0,55,nom__Mother's qualification_43
+scaled,0,56,nom__Father's qualification_1
+scaled,0,57,nom__Father's qualification_2
+scaled,0,58,nom__Father's qualification_3
+scaled,0,59,nom__Father's qualification_4
+scaled,0,60,nom__Father's qualification_5
+scaled,0,61,nom__Father's qualification_6
+scaled,0,62,nom__Father's qualification_9
+scaled,0,63,nom__Father's qualification_10
+scaled,0,64,nom__Father's qualification_11
+scaled,0,65,nom__Father's qualification_12
+scaled,0,66,nom__Father's qualification_14
+scaled,0,67,nom__Father's qualification_19
+scaled,0,68,nom__Father's qualification_20
+scaled,0,69,nom__Father's qualification_22
+scaled,0,70,nom__Father's qualification_26
+scaled,0,71,nom__Father's qualification_34
+scaled,0,72,nom__Father's qualification_35
+scaled,0,73,nom__Father's qualification_36
+scaled,0,74,nom__Father's qualification_37
+scaled,0,75,nom__Father's qualification_38
+scaled,0,76,nom__Father's qualification_39
+scaled,0,77,nom__Father's qualification_40
+scaled,0,78,nom__Father's qualification_43
+scaled,0,79,nom__Father's qualification_44
+scaled,0,80,nom__Mother's occupation_0
+scaled,0,81,nom__Mother's occupation_1
+scaled,0,82,nom__Mother's occupation_2
+scaled,0,83,nom__Mother's occupation_3
+scaled,0,84,nom__Mother's occupation_4
+scaled,0,85,nom__Mother's occupation_5
+scaled,0,86,nom__Mother's occupation_6
+scaled,0,87,nom__Mother's occupation_7
+scaled,0,88,nom__Mother's occupation_8
+scaled,0,89,nom__Mother's occupation_9
+scaled,0,90,nom__Mother's occupation_10
+scaled,0,91,nom__Mother's occupation_90
+scaled,0,92,nom__Mother's occupation_99
+scaled,0,93,nom__Mother's occupation_123
+scaled,0,94,nom__Mother's occupation_132
+scaled,0,95,nom__Mother's occupation_134
+scaled,0,96,nom__Mother's occupation_141
+scaled,0,97,nom__Mother's occupation_143
+scaled,0,98,nom__Mother's occupation_144
+scaled,0,99,nom__Mother's occupation_151
+scaled,0,100,nom__Mother's occupation_175
+scaled,0,101,nom__Mother's occupation_191
+scaled,0,102,nom__Mother's occupation_192
+scaled,0,103,nom__Mother's occupation_193
+scaled,0,104,nom__Mother's occupation_194
+scaled,0,105,nom__Father's occupation_0
+scaled,0,106,nom__Father's occupation_1
+scaled,0,107,nom__Father's occupation_2
+scaled,0,108,nom__Father's occupation_3
+scaled,0,109,nom__Father's occupation_4
+scaled,0,110,nom__Father's occupation_5
+scaled,0,111,nom__Father's occupation_6
+scaled,0,112,nom__Father's occupation_7
+scaled,0,113,nom__Father's occupation_8
+scaled,0,114,nom__Father's occupation_9
+scaled,0,115,nom__Father's occupation_10
+scaled,0,116,nom__Father's occupation_90
+scaled,0,117,nom__Father's occupation_99
+scaled,0,118,nom__Father's occupation_102
+scaled,0,119,nom__Father's occupation_103
+scaled,0,120,nom__Father's occupation_121
+scaled,0,121,nom__Father's occupation_123
+scaled,0,122,nom__Father's occupation_131
+scaled,0,123,nom__Father's occupation_132
+scaled,0,124,nom__Father's occupation_134
+scaled,0,125,nom__Father's occupation_135
+scaled,0,126,nom__Father's occupation_141
+scaled,0,127,nom__Father's occupation_144
+scaled,0,128,nom__Father's occupation_152
+scaled,0,129,nom__Father's occupation_171
+scaled,0,130,nom__Father's occupation_175
+scaled,0,131,nom__Father's occupation_181
+scaled,0,132,nom__Father's occupation_182
+scaled,0,133,nom__Father's occupation_183
+scaled,0,134,nom__Father's occupation_192
+scaled,0,135,nom__Father's occupation_193
+scaled,0,136,nom__Father's occupation_194
+scaled,0,137,nom__Father's occupation_195
+scaled,0,138,nom__Application mode_1
+scaled,0,139,nom__Application mode_2
+scaled,0,140,nom__Application mode_5
+scaled,0,141,nom__Application mode_7
+scaled,0,142,nom__Application mode_10
+scaled,0,143,nom__Application mode_15
+scaled,0,144,nom__Application mode_16
+scaled,0,145,nom__Application mode_17
+scaled,0,146,nom__Application mode_18
+scaled,0,147,nom__Application mode_27
+scaled,0,148,nom__Application mode_39
+scaled,0,149,nom__Application mode_42
+scaled,0,150,nom__Application mode_43
+scaled,0,151,nom__Application mode_44
+scaled,0,152,nom__Application mode_51
+scaled,0,153,nom__Application mode_53
+scaled,0,154,nom__Course_33
+scaled,0,155,nom__Course_171
+scaled,0,156,nom__Course_8014
+scaled,0,157,nom__Course_9003
+scaled,0,158,nom__Course_9070
+scaled,0,159,nom__Course_9085
+scaled,0,160,nom__Course_9119
+scaled,0,161,nom__Course_9130
+scaled,0,162,nom__Course_9147
+scaled,0,163,nom__Course_9238
+scaled,0,164,nom__Course_9254
+scaled,0,165,nom__Course_9500
+scaled,0,166,nom__Course_9556
+scaled,0,167,nom__Course_9670
+scaled,0,168,nom__Course_9773
+scaled,0,169,nom__Course_9853
+scaled,0,170,nom__Course_9991
+scaled,0,171,nom__Previous qualification_1
+scaled,0,172,nom__Previous qualification_2
+scaled,0,173,nom__Previous qualification_3
+scaled,0,174,nom__Previous qualification_4
+scaled,0,175,nom__Previous qualification_5
+scaled,0,176,nom__Previous qualification_6
+scaled,0,177,nom__Previous qualification_9
+scaled,0,178,nom__Previous qualification_10
+scaled,0,179,nom__Previous qualification_12
+scaled,0,180,nom__Previous qualification_14
+scaled,0,181,nom__Previous qualification_15
+scaled,0,182,nom__Previous qualification_19
+scaled,0,183,nom__Previous qualification_38
+scaled,0,184,nom__Previous qualification_39
+scaled,0,185,nom__Previous qualification_40
+scaled,0,186,nom__Previous qualification_42
+scaled,0,187,nom__Previous qualification_43
+scaled,0,188,bin__Displaced
+scaled,0,189,bin__Gender
+scaled,0,190,bin__International
+scaled,0,191,bin__Educational special needs
+scaled,0,192,bin__Daytime/evening attendance
+scaled,1,0,num__Age at enrollment
+scaled,1,1,num__Application order
+scaled,1,2,num__Previous qualification (grade)
+scaled,1,3,num__Admission grade
+scaled,1,4,num__Curricular units 1st sem (credited)
+scaled,1,5,num__Curricular units 1st sem (enrolled)
+scaled,1,6,num__Curricular units 1st sem (evaluations)
+scaled,1,7,num__Curricular units 1st sem (approved)
+scaled,1,8,num__Curricular units 1st sem (grade)
+scaled,1,9,num__Curricular units 1st sem (without evaluations)
+scaled,1,10,nom__Marital status_1
+scaled,1,11,nom__Marital status_2
+scaled,1,12,nom__Marital status_3
+scaled,1,13,nom__Marital status_4
+scaled,1,14,nom__Marital status_5
+scaled,1,15,nom__Marital status_6
+scaled,1,16,nom__Nacionality_1
+scaled,1,17,nom__Nacionality_2
+scaled,1,18,nom__Nacionality_6
+scaled,1,19,nom__Nacionality_11
+scaled,1,20,nom__Nacionality_14
+scaled,1,21,nom__Nacionality_17
+scaled,1,22,nom__Nacionality_21
+scaled,1,23,nom__Nacionality_22
+scaled,1,24,nom__Nacionality_24
+scaled,1,25,nom__Nacionality_25
+scaled,1,26,nom__Nacionality_26
+scaled,1,27,nom__Nacionality_32
+scaled,1,28,nom__Nacionality_41
+scaled,1,29,nom__Nacionality_62
+scaled,1,30,nom__Nacionality_100
+scaled,1,31,nom__Nacionality_101
+scaled,1,32,nom__Nacionality_103
+scaled,1,33,nom__Nacionality_105
+scaled,1,34,nom__Nacionality_109
+scaled,1,35,nom__Mother's qualification_1
+scaled,1,36,nom__Mother's qualification_2
+scaled,1,37,nom__Mother's qualification_3
+scaled,1,38,nom__Mother's qualification_4
+scaled,1,39,nom__Mother's qualification_5
+scaled,1,40,nom__Mother's qualification_6
+scaled,1,41,nom__Mother's qualification_9
+scaled,1,42,nom__Mother's qualification_10
+scaled,1,43,nom__Mother's qualification_11
+scaled,1,44,nom__Mother's qualification_12
+scaled,1,45,nom__Mother's qualification_14
+scaled,1,46,nom__Mother's qualification_18
+scaled,1,47,nom__Mother's qualification_19
+scaled,1,48,nom__Mother's qualification_26
+scaled,1,49,nom__Mother's qualification_27
+scaled,1,50,nom__Mother's qualification_29
+scaled,1,51,nom__Mother's qualification_30
+scaled,1,52,nom__Mother's qualification_34
+scaled,1,53,nom__Mother's qualification_35
+scaled,1,54,nom__Mother's qualification_36
+scaled,1,55,nom__Mother's qualification_37
+scaled,1,56,nom__Mother's qualification_38
+scaled,1,57,nom__Mother's qualification_39
+scaled,1,58,nom__Mother's qualification_40
+scaled,1,59,nom__Mother's qualification_41
+scaled,1,60,nom__Mother's qualification_42
+scaled,1,61,nom__Mother's qualification_43
+scaled,1,62,nom__Father's qualification_1
+scaled,1,63,nom__Father's qualification_2
+scaled,1,64,nom__Father's qualification_3
+scaled,1,65,nom__Father's qualification_4
+scaled,1,66,nom__Father's qualification_5
+scaled,1,67,nom__Father's qualification_6
+scaled,1,68,nom__Father's qualification_9
+scaled,1,69,nom__Father's qualification_11
+scaled,1,70,nom__Father's qualification_12
+scaled,1,71,nom__Father's qualification_13
+scaled,1,72,nom__Father's qualification_14
+scaled,1,73,nom__Father's qualification_18
+scaled,1,74,nom__Father's qualification_19
+scaled,1,75,nom__Father's qualification_20
+scaled,1,76,nom__Father's qualification_22
+scaled,1,77,nom__Father's qualification_26
+scaled,1,78,nom__Father's qualification_29
+scaled,1,79,nom__Father's qualification_30
+scaled,1,80,nom__Father's qualification_34
+scaled,1,81,nom__Father's qualification_35
+scaled,1,82,nom__Father's qualification_36
+scaled,1,83,nom__Father's qualification_37
+scaled,1,84,nom__Father's qualification_38
+scaled,1,85,nom__Father's qualification_39
+scaled,1,86,nom__Father's qualification_40
+scaled,1,87,nom__Father's qualification_41
+scaled,1,88,nom__Father's qualification_43
+scaled,1,89,nom__Mother's occupation_0
+scaled,1,90,nom__Mother's occupation_1
+scaled,1,91,nom__Mother's occupation_2
+scaled,1,92,nom__Mother's occupation_3
+scaled,1,93,nom__Mother's occupation_4
+scaled,1,94,nom__Mother's occupation_5
+scaled,1,95,nom__Mother's occupation_6
+scaled,1,96,nom__Mother's occupation_7
+scaled,1,97,nom__Mother's occupation_8
+scaled,1,98,nom__Mother's occupation_9
+scaled,1,99,nom__Mother's occupation_10
+scaled,1,100,nom__Mother's occupation_90
+scaled,1,101,nom__Mother's occupation_99
+scaled,1,102,nom__Mother's occupation_123
+scaled,1,103,nom__Mother's occupation_131
+scaled,1,104,nom__Mother's occupation_134
+scaled,1,105,nom__Mother's occupation_141
+scaled,1,106,nom__Mother's occupation_143
+scaled,1,107,nom__Mother's occupation_144
+scaled,1,108,nom__Mother's occupation_151
+scaled,1,109,nom__Mother's occupation_152
+scaled,1,110,nom__Mother's occupation_175
+scaled,1,111,nom__Mother's occupation_191
+scaled,1,112,nom__Mother's occupation_192
+scaled,1,113,nom__Mother's occupation_193
+scaled,1,114,nom__Mother's occupation_194
+scaled,1,115,nom__Father's occupation_0
+scaled,1,116,nom__Father's occupation_1
+scaled,1,117,nom__Father's occupation_2
+scaled,1,118,nom__Father's occupation_3
+scaled,1,119,nom__Father's occupation_4
+scaled,1,120,nom__Father's occupation_5
+scaled,1,121,nom__Father's occupation_6
+scaled,1,122,nom__Father's occupation_7
+scaled,1,123,nom__Father's occupation_8
+scaled,1,124,nom__Father's occupation_9
+scaled,1,125,nom__Father's occupation_10
+scaled,1,126,nom__Father's occupation_90
+scaled,1,127,nom__Father's occupation_99
+scaled,1,128,nom__Father's occupation_101
+scaled,1,129,nom__Father's occupation_102
+scaled,1,130,nom__Father's occupation_103
+scaled,1,131,nom__Father's occupation_123
+scaled,1,132,nom__Father's occupation_134
+scaled,1,133,nom__Father's occupation_135
+scaled,1,134,nom__Father's occupation_141
+scaled,1,135,nom__Father's occupation_144
+scaled,1,136,nom__Father's occupation_152
+scaled,1,137,nom__Father's occupation_161
+scaled,1,138,nom__Father's occupation_163
+scaled,1,139,nom__Father's occupation_171
+scaled,1,140,nom__Father's occupation_174
+scaled,1,141,nom__Father's occupation_175
+scaled,1,142,nom__Father's occupation_181
+scaled,1,143,nom__Father's occupation_182
+scaled,1,144,nom__Father's occupation_192
+scaled,1,145,nom__Father's occupation_193
+scaled,1,146,nom__Father's occupation_194
+scaled,1,147,nom__Father's occupation_195
+scaled,1,148,nom__Application mode_1
+scaled,1,149,nom__Application mode_2
+scaled,1,150,nom__Application mode_5
+scaled,1,151,nom__Application mode_7
+scaled,1,152,nom__Application mode_10
+scaled,1,153,nom__Application mode_15
+scaled,1,154,nom__Application mode_16
+scaled,1,155,nom__Application mode_17
+scaled,1,156,nom__Application mode_18
+scaled,1,157,nom__Application mode_26
+scaled,1,158,nom__Application mode_39
+scaled,1,159,nom__Application mode_42
+scaled,1,160,nom__Application mode_43
+scaled,1,161,nom__Application mode_44
+scaled,1,162,nom__Application mode_51
+scaled,1,163,nom__Application mode_53
+scaled,1,164,nom__Course_33
+scaled,1,165,nom__Course_171
+scaled,1,166,nom__Course_8014
+scaled,1,167,nom__Course_9003
+scaled,1,168,nom__Course_9070
+scaled,1,169,nom__Course_9085
+scaled,1,170,nom__Course_9119
+scaled,1,171,nom__Course_9130
+scaled,1,172,nom__Course_9147
+scaled,1,173,nom__Course_9238
+scaled,1,174,nom__Course_9254
+scaled,1,175,nom__Course_9500
+scaled,1,176,nom__Course_9556
+scaled,1,177,nom__Course_9670
+scaled,1,178,nom__Course_9773
+scaled,1,179,nom__Course_9853
+scaled,1,180,nom__Course_9991
+scaled,1,181,nom__Previous qualification_1
+scaled,1,182,nom__Previous qualification_2
+scaled,1,183,nom__Previous qualification_3
+scaled,1,184,nom__Previous qualification_4
+scaled,1,185,nom__Previous qualification_5
+scaled,1,186,nom__Previous qualification_6
+scaled,1,187,nom__Previous qualification_9
+scaled,1,188,nom__Previous qualification_10
+scaled,1,189,nom__Previous qualification_12
+scaled,1,190,nom__Previous qualification_14
+scaled,1,191,nom__Previous qualification_15
+scaled,1,192,nom__Previous qualification_19
+scaled,1,193,nom__Previous qualification_38
+scaled,1,194,nom__Previous qualification_39
+scaled,1,195,nom__Previous qualification_40
+scaled,1,196,nom__Previous qualification_42
+scaled,1,197,nom__Previous qualification_43
+scaled,1,198,bin__Displaced
+scaled,1,199,bin__Gender
+scaled,1,200,bin__International
+scaled,1,201,bin__Educational special needs
+scaled,1,202,bin__Daytime/evening attendance
+scaled,2,0,num__Age at enrollment
+scaled,2,1,num__Application order
+scaled,2,2,num__Previous qualification (grade)
+scaled,2,3,num__Admission grade
+scaled,2,4,num__Curricular units 1st sem (credited)
+scaled,2,5,num__Curricular units 1st sem (enrolled)
+scaled,2,6,num__Curricular units 1st sem (evaluations)
+scaled,2,7,num__Curricular units 1st sem (approved)
+scaled,2,8,num__Curricular units 1st sem (grade)
+scaled,2,9,num__Curricular units 1st sem (without evaluations)
+scaled,2,10,nom__Marital status_1
+scaled,2,11,nom__Marital status_2
+scaled,2,12,nom__Marital status_3
+scaled,2,13,nom__Marital status_4
+scaled,2,14,nom__Marital status_5
+scaled,2,15,nom__Marital status_6
+scaled,2,16,nom__Nacionality_1
+scaled,2,17,nom__Nacionality_2
+scaled,2,18,nom__Nacionality_6
+scaled,2,19,nom__Nacionality_11
+scaled,2,20,nom__Nacionality_17
+scaled,2,21,nom__Nacionality_21
+scaled,2,22,nom__Nacionality_22
+scaled,2,23,nom__Nacionality_24
+scaled,2,24,nom__Nacionality_26
+scaled,2,25,nom__Nacionality_32
+scaled,2,26,nom__Nacionality_41
+scaled,2,27,nom__Nacionality_62
+scaled,2,28,nom__Nacionality_100
+scaled,2,29,nom__Nacionality_101
+scaled,2,30,nom__Nacionality_103
+scaled,2,31,nom__Nacionality_105
+scaled,2,32,nom__Mother's qualification_1
+scaled,2,33,nom__Mother's qualification_2
+scaled,2,34,nom__Mother's qualification_3
+scaled,2,35,nom__Mother's qualification_4
+scaled,2,36,nom__Mother's qualification_5
+scaled,2,37,nom__Mother's qualification_6
+scaled,2,38,nom__Mother's qualification_9
+scaled,2,39,nom__Mother's qualification_10
+scaled,2,40,nom__Mother's qualification_11
+scaled,2,41,nom__Mother's qualification_12
+scaled,2,42,nom__Mother's qualification_18
+scaled,2,43,nom__Mother's qualification_19
+scaled,2,44,nom__Mother's qualification_26
+scaled,2,45,nom__Mother's qualification_27
+scaled,2,46,nom__Mother's qualification_29
+scaled,2,47,nom__Mother's qualification_30
+scaled,2,48,nom__Mother's qualification_34
+scaled,2,49,nom__Mother's qualification_35
+scaled,2,50,nom__Mother's qualification_37
+scaled,2,51,nom__Mother's qualification_38
+scaled,2,52,nom__Mother's qualification_39
+scaled,2,53,nom__Mother's qualification_40
+scaled,2,54,nom__Mother's qualification_41
+scaled,2,55,nom__Father's qualification_1
+scaled,2,56,nom__Father's qualification_2
+scaled,2,57,nom__Father's qualification_3
+scaled,2,58,nom__Father's qualification_4
+scaled,2,59,nom__Father's qualification_5
+scaled,2,60,nom__Father's qualification_6
+scaled,2,61,nom__Father's qualification_9
+scaled,2,62,nom__Father's qualification_10
+scaled,2,63,nom__Father's qualification_11
+scaled,2,64,nom__Father's qualification_12
+scaled,2,65,nom__Father's qualification_13
+scaled,2,66,nom__Father's qualification_14
+scaled,2,67,nom__Father's qualification_18
+scaled,2,68,nom__Father's qualification_19
+scaled,2,69,nom__Father's qualification_20
+scaled,2,70,nom__Father's qualification_22
+scaled,2,71,nom__Father's qualification_29
+scaled,2,72,nom__Father's qualification_30
+scaled,2,73,nom__Father's qualification_34
+scaled,2,74,nom__Father's qualification_35
+scaled,2,75,nom__Father's qualification_37
+scaled,2,76,nom__Father's qualification_38
+scaled,2,77,nom__Father's qualification_39
+scaled,2,78,nom__Father's qualification_40
+scaled,2,79,nom__Father's qualification_41
+scaled,2,80,nom__Father's qualification_43
+scaled,2,81,nom__Father's qualification_44
+scaled,2,82,nom__Mother's occupation_0
+scaled,2,83,nom__Mother's occupation_1
+scaled,2,84,nom__Mother's occupation_2
+scaled,2,85,nom__Mother's occupation_3
+scaled,2,86,nom__Mother's occupation_4
+scaled,2,87,nom__Mother's occupation_5
+scaled,2,88,nom__Mother's occupation_6
+scaled,2,89,nom__Mother's occupation_7
+scaled,2,90,nom__Mother's occupation_8
+scaled,2,91,nom__Mother's occupation_9
+scaled,2,92,nom__Mother's occupation_10
+scaled,2,93,nom__Mother's occupation_90
+scaled,2,94,nom__Mother's occupation_99
+scaled,2,95,nom__Mother's occupation_123
+scaled,2,96,nom__Mother's occupation_131
+scaled,2,97,nom__Mother's occupation_132
+scaled,2,98,nom__Mother's occupation_134
+scaled,2,99,nom__Mother's occupation_141
+scaled,2,100,nom__Mother's occupation_143
+scaled,2,101,nom__Mother's occupation_144
+scaled,2,102,nom__Mother's occupation_151
+scaled,2,103,nom__Mother's occupation_152
+scaled,2,104,nom__Mother's occupation_175
+scaled,2,105,nom__Mother's occupation_191
+scaled,2,106,nom__Mother's occupation_192
+scaled,2,107,nom__Mother's occupation_193
+scaled,2,108,nom__Mother's occupation_194
+scaled,2,109,nom__Father's occupation_0
+scaled,2,110,nom__Father's occupation_1
+scaled,2,111,nom__Father's occupation_2
+scaled,2,112,nom__Father's occupation_3
+scaled,2,113,nom__Father's occupation_4
+scaled,2,114,nom__Father's occupation_5
+scaled,2,115,nom__Father's occupation_6
+scaled,2,116,nom__Father's occupation_7
+scaled,2,117,nom__Father's occupation_8
+scaled,2,118,nom__Father's occupation_9
+scaled,2,119,nom__Father's occupation_10
+scaled,2,120,nom__Father's occupation_90
+scaled,2,121,nom__Father's occupation_99
+scaled,2,122,nom__Father's occupation_101
+scaled,2,123,nom__Father's occupation_102
+scaled,2,124,nom__Father's occupation_121
+scaled,2,125,nom__Father's occupation_131
+scaled,2,126,nom__Father's occupation_132
+scaled,2,127,nom__Father's occupation_134
+scaled,2,128,nom__Father's occupation_135
+scaled,2,129,nom__Father's occupation_141
+scaled,2,130,nom__Father's occupation_144
+scaled,2,131,nom__Father's occupation_152
+scaled,2,132,nom__Father's occupation_161
+scaled,2,133,nom__Father's occupation_163
+scaled,2,134,nom__Father's occupation_171
+scaled,2,135,nom__Father's occupation_174
+scaled,2,136,nom__Father's occupation_175
+scaled,2,137,nom__Father's occupation_181
+scaled,2,138,nom__Father's occupation_182
+scaled,2,139,nom__Father's occupation_183
+scaled,2,140,nom__Father's occupation_192
+scaled,2,141,nom__Father's occupation_193
+scaled,2,142,nom__Father's occupation_194
+scaled,2,143,nom__Application mode_1
+scaled,2,144,nom__Application mode_2
+scaled,2,145,nom__Application mode_5
+scaled,2,146,nom__Application mode_7
+scaled,2,147,nom__Application mode_10
+scaled,2,148,nom__Application mode_15
+scaled,2,149,nom__Application mode_16
+scaled,2,150,nom__Application mode_17
+scaled,2,151,nom__Application mode_18
+scaled,2,152,nom__Application mode_26
+scaled,2,153,nom__Application mode_27
+scaled,2,154,nom__Application mode_39
+scaled,2,155,nom__Application mode_42
+scaled,2,156,nom__Application mode_43
+scaled,2,157,nom__Application mode_44
+scaled,2,158,nom__Application mode_51
+scaled,2,159,nom__Application mode_53
+scaled,2,160,nom__Course_33
+scaled,2,161,nom__Course_171
+scaled,2,162,nom__Course_8014
+scaled,2,163,nom__Course_9003
+scaled,2,164,nom__Course_9070
+scaled,2,165,nom__Course_9085
+scaled,2,166,nom__Course_9119
+scaled,2,167,nom__Course_9130
+scaled,2,168,nom__Course_9147
+scaled,2,169,nom__Course_9238
+scaled,2,170,nom__Course_9254
+scaled,2,171,nom__Course_9500
+scaled,2,172,nom__Course_9556
+scaled,2,173,nom__Course_9670
+scaled,2,174,nom__Course_9773
+scaled,2,175,nom__Course_9853
+scaled,2,176,nom__Course_9991
+scaled,2,177,nom__Previous qualification_1
+scaled,2,178,nom__Previous qualification_2
+scaled,2,179,nom__Previous qualification_3
+scaled,2,180,nom__Previous qualification_4
+scaled,2,181,nom__Previous qualification_5
+scaled,2,182,nom__Previous qualification_6
+scaled,2,183,nom__Previous qualification_9
+scaled,2,184,nom__Previous qualification_10
+scaled,2,185,nom__Previous qualification_12
+scaled,2,186,nom__Previous qualification_14
+scaled,2,187,nom__Previous qualification_15
+scaled,2,188,nom__Previous qualification_19
+scaled,2,189,nom__Previous qualification_38
+scaled,2,190,nom__Previous qualification_39
+scaled,2,191,nom__Previous qualification_40
+scaled,2,192,nom__Previous qualification_42
+scaled,2,193,nom__Previous qualification_43
+scaled,2,194,bin__Displaced
+scaled,2,195,bin__Gender
+scaled,2,196,bin__International
+scaled,2,197,bin__Educational special needs
+scaled,2,198,bin__Daytime/evening attendance
+scaled,3,0,num__Age at enrollment
+scaled,3,1,num__Application order
+scaled,3,2,num__Previous qualification (grade)
+scaled,3,3,num__Admission grade
+scaled,3,4,num__Curricular units 1st sem (credited)
+scaled,3,5,num__Curricular units 1st sem (enrolled)
+scaled,3,6,num__Curricular units 1st sem (evaluations)
+scaled,3,7,num__Curricular units 1st sem (approved)
+scaled,3,8,num__Curricular units 1st sem (grade)
+scaled,3,9,num__Curricular units 1st sem (without evaluations)
+scaled,3,10,nom__Marital status_1
+scaled,3,11,nom__Marital status_2
+scaled,3,12,nom__Marital status_3
+scaled,3,13,nom__Marital status_4
+scaled,3,14,nom__Marital status_5
+scaled,3,15,nom__Marital status_6
+scaled,3,16,nom__Nacionality_1
+scaled,3,17,nom__Nacionality_2
+scaled,3,18,nom__Nacionality_6
+scaled,3,19,nom__Nacionality_11
+scaled,3,20,nom__Nacionality_14
+scaled,3,21,nom__Nacionality_17
+scaled,3,22,nom__Nacionality_21
+scaled,3,23,nom__Nacionality_22
+scaled,3,24,nom__Nacionality_25
+scaled,3,25,nom__Nacionality_26
+scaled,3,26,nom__Nacionality_41
+scaled,3,27,nom__Nacionality_62
+scaled,3,28,nom__Nacionality_100
+scaled,3,29,nom__Nacionality_101
+scaled,3,30,nom__Nacionality_103
+scaled,3,31,nom__Nacionality_105
+scaled,3,32,nom__Nacionality_109
+scaled,3,33,nom__Mother's qualification_1
+scaled,3,34,nom__Mother's qualification_2
+scaled,3,35,nom__Mother's qualification_3
+scaled,3,36,nom__Mother's qualification_4
+scaled,3,37,nom__Mother's qualification_5
+scaled,3,38,nom__Mother's qualification_6
+scaled,3,39,nom__Mother's qualification_9
+scaled,3,40,nom__Mother's qualification_11
+scaled,3,41,nom__Mother's qualification_12
+scaled,3,42,nom__Mother's qualification_14
+scaled,3,43,nom__Mother's qualification_18
+scaled,3,44,nom__Mother's qualification_19
+scaled,3,45,nom__Mother's qualification_26
+scaled,3,46,nom__Mother's qualification_27
+scaled,3,47,nom__Mother's qualification_29
+scaled,3,48,nom__Mother's qualification_30
+scaled,3,49,nom__Mother's qualification_34
+scaled,3,50,nom__Mother's qualification_35
+scaled,3,51,nom__Mother's qualification_36
+scaled,3,52,nom__Mother's qualification_37
+scaled,3,53,nom__Mother's qualification_38
+scaled,3,54,nom__Mother's qualification_39
+scaled,3,55,nom__Mother's qualification_40
+scaled,3,56,nom__Mother's qualification_41
+scaled,3,57,nom__Mother's qualification_42
+scaled,3,58,nom__Mother's qualification_43
+scaled,3,59,nom__Father's qualification_1
+scaled,3,60,nom__Father's qualification_2
+scaled,3,61,nom__Father's qualification_3
+scaled,3,62,nom__Father's qualification_4
+scaled,3,63,nom__Father's qualification_5
+scaled,3,64,nom__Father's qualification_9
+scaled,3,65,nom__Father's qualification_10
+scaled,3,66,nom__Father's qualification_11
+scaled,3,67,nom__Father's qualification_12
+scaled,3,68,nom__Father's qualification_13
+scaled,3,69,nom__Father's qualification_14
+scaled,3,70,nom__Father's qualification_18
+scaled,3,71,nom__Father's qualification_19
+scaled,3,72,nom__Father's qualification_22
+scaled,3,73,nom__Father's qualification_26
+scaled,3,74,nom__Father's qualification_29
+scaled,3,75,nom__Father's qualification_30
+scaled,3,76,nom__Father's qualification_34
+scaled,3,77,nom__Father's qualification_35
+scaled,3,78,nom__Father's qualification_36
+scaled,3,79,nom__Father's qualification_37
+scaled,3,80,nom__Father's qualification_38
+scaled,3,81,nom__Father's qualification_39
+scaled,3,82,nom__Father's qualification_40
+scaled,3,83,nom__Father's qualification_41
+scaled,3,84,nom__Father's qualification_43
+scaled,3,85,nom__Father's qualification_44
+scaled,3,86,nom__Mother's occupation_0
+scaled,3,87,nom__Mother's occupation_1
+scaled,3,88,nom__Mother's occupation_2
+scaled,3,89,nom__Mother's occupation_3
+scaled,3,90,nom__Mother's occupation_4
+scaled,3,91,nom__Mother's occupation_5
+scaled,3,92,nom__Mother's occupation_6
+scaled,3,93,nom__Mother's occupation_7
+scaled,3,94,nom__Mother's occupation_8
+scaled,3,95,nom__Mother's occupation_9
+scaled,3,96,nom__Mother's occupation_10
+scaled,3,97,nom__Mother's occupation_90
+scaled,3,98,nom__Mother's occupation_99
+scaled,3,99,nom__Mother's occupation_123
+scaled,3,100,nom__Mother's occupation_131
+scaled,3,101,nom__Mother's occupation_132
+scaled,3,102,nom__Mother's occupation_134
+scaled,3,103,nom__Mother's occupation_141
+scaled,3,104,nom__Mother's occupation_144
+scaled,3,105,nom__Mother's occupation_151
+scaled,3,106,nom__Mother's occupation_152
+scaled,3,107,nom__Mother's occupation_175
+scaled,3,108,nom__Mother's occupation_191
+scaled,3,109,nom__Mother's occupation_192
+scaled,3,110,nom__Mother's occupation_193
+scaled,3,111,nom__Mother's occupation_194
+scaled,3,112,nom__Father's occupation_0
+scaled,3,113,nom__Father's occupation_1
+scaled,3,114,nom__Father's occupation_2
+scaled,3,115,nom__Father's occupation_3
+scaled,3,116,nom__Father's occupation_4
+scaled,3,117,nom__Father's occupation_5
+scaled,3,118,nom__Father's occupation_6
+scaled,3,119,nom__Father's occupation_7
+scaled,3,120,nom__Father's occupation_8
+scaled,3,121,nom__Father's occupation_9
+scaled,3,122,nom__Father's occupation_10
+scaled,3,123,nom__Father's occupation_90
+scaled,3,124,nom__Father's occupation_99
+scaled,3,125,nom__Father's occupation_101
+scaled,3,126,nom__Father's occupation_103
+scaled,3,127,nom__Father's occupation_121
+scaled,3,128,nom__Father's occupation_123
+scaled,3,129,nom__Father's occupation_131
+scaled,3,130,nom__Father's occupation_132
+scaled,3,131,nom__Father's occupation_134
+scaled,3,132,nom__Father's occupation_135
+scaled,3,133,nom__Father's occupation_144
+scaled,3,134,nom__Father's occupation_152
+scaled,3,135,nom__Father's occupation_161
+scaled,3,136,nom__Father's occupation_163
+scaled,3,137,nom__Father's occupation_171
+scaled,3,138,nom__Father's occupation_174
+scaled,3,139,nom__Father's occupation_175
+scaled,3,140,nom__Father's occupation_181
+scaled,3,141,nom__Father's occupation_183
+scaled,3,142,nom__Father's occupation_192
+scaled,3,143,nom__Father's occupation_193
+scaled,3,144,nom__Father's occupation_194
+scaled,3,145,nom__Father's occupation_195
+scaled,3,146,nom__Application mode_1
+scaled,3,147,nom__Application mode_2
+scaled,3,148,nom__Application mode_5
+scaled,3,149,nom__Application mode_7
+scaled,3,150,nom__Application mode_10
+scaled,3,151,nom__Application mode_15
+scaled,3,152,nom__Application mode_16
+scaled,3,153,nom__Application mode_17
+scaled,3,154,nom__Application mode_18
+scaled,3,155,nom__Application mode_26
+scaled,3,156,nom__Application mode_27
+scaled,3,157,nom__Application mode_39
+scaled,3,158,nom__Application mode_42
+scaled,3,159,nom__Application mode_43
+scaled,3,160,nom__Application mode_44
+scaled,3,161,nom__Application mode_51
+scaled,3,162,nom__Application mode_53
+scaled,3,163,nom__Course_33
+scaled,3,164,nom__Course_171
+scaled,3,165,nom__Course_8014
+scaled,3,166,nom__Course_9003
+scaled,3,167,nom__Course_9070
+scaled,3,168,nom__Course_9085
+scaled,3,169,nom__Course_9119
+scaled,3,170,nom__Course_9130
+scaled,3,171,nom__Course_9147
+scaled,3,172,nom__Course_9238
+scaled,3,173,nom__Course_9254
+scaled,3,174,nom__Course_9500
+scaled,3,175,nom__Course_9556
+scaled,3,176,nom__Course_9670
+scaled,3,177,nom__Course_9773
+scaled,3,178,nom__Course_9853
+scaled,3,179,nom__Course_9991
+scaled,3,180,nom__Previous qualification_1
+scaled,3,181,nom__Previous qualification_2
+scaled,3,182,nom__Previous qualification_3
+scaled,3,183,nom__Previous qualification_4
+scaled,3,184,nom__Previous qualification_5
+scaled,3,185,nom__Previous qualification_6
+scaled,3,186,nom__Previous qualification_9
+scaled,3,187,nom__Previous qualification_10
+scaled,3,188,nom__Previous qualification_12
+scaled,3,189,nom__Previous qualification_19
+scaled,3,190,nom__Previous qualification_38
+scaled,3,191,nom__Previous qualification_39
+scaled,3,192,nom__Previous qualification_40
+scaled,3,193,nom__Previous qualification_42
+scaled,3,194,nom__Previous qualification_43
+scaled,3,195,bin__Displaced
+scaled,3,196,bin__Gender
+scaled,3,197,bin__International
+scaled,3,198,bin__Educational special needs
+scaled,3,199,bin__Daytime/evening attendance
+scaled,4,0,num__Age at enrollment
+scaled,4,1,num__Application order
+scaled,4,2,num__Previous qualification (grade)
+scaled,4,3,num__Admission grade
+scaled,4,4,num__Curricular units 1st sem (credited)
+scaled,4,5,num__Curricular units 1st sem (enrolled)
+scaled,4,6,num__Curricular units 1st sem (evaluations)
+scaled,4,7,num__Curricular units 1st sem (approved)
+scaled,4,8,num__Curricular units 1st sem (grade)
+scaled,4,9,num__Curricular units 1st sem (without evaluations)
+scaled,4,10,nom__Marital status_1
+scaled,4,11,nom__Marital status_2
+scaled,4,12,nom__Marital status_3
+scaled,4,13,nom__Marital status_4
+scaled,4,14,nom__Marital status_5
+scaled,4,15,nom__Marital status_6
+scaled,4,16,nom__Nacionality_1
+scaled,4,17,nom__Nacionality_2
+scaled,4,18,nom__Nacionality_6
+scaled,4,19,nom__Nacionality_11
+scaled,4,20,nom__Nacionality_14
+scaled,4,21,nom__Nacionality_17
+scaled,4,22,nom__Nacionality_21
+scaled,4,23,nom__Nacionality_22
+scaled,4,24,nom__Nacionality_24
+scaled,4,25,nom__Nacionality_25
+scaled,4,26,nom__Nacionality_26
+scaled,4,27,nom__Nacionality_32
+scaled,4,28,nom__Nacionality_41
+scaled,4,29,nom__Nacionality_62
+scaled,4,30,nom__Nacionality_100
+scaled,4,31,nom__Nacionality_101
+scaled,4,32,nom__Nacionality_109
+scaled,4,33,nom__Mother's qualification_1
+scaled,4,34,nom__Mother's qualification_2
+scaled,4,35,nom__Mother's qualification_3
+scaled,4,36,nom__Mother's qualification_4
+scaled,4,37,nom__Mother's qualification_5
+scaled,4,38,nom__Mother's qualification_6
+scaled,4,39,nom__Mother's qualification_9
+scaled,4,40,nom__Mother's qualification_10
+scaled,4,41,nom__Mother's qualification_11
+scaled,4,42,nom__Mother's qualification_12
+scaled,4,43,nom__Mother's qualification_14
+scaled,4,44,nom__Mother's qualification_18
+scaled,4,45,nom__Mother's qualification_19
+scaled,4,46,nom__Mother's qualification_26
+scaled,4,47,nom__Mother's qualification_27
+scaled,4,48,nom__Mother's qualification_29
+scaled,4,49,nom__Mother's qualification_30
+scaled,4,50,nom__Mother's qualification_34
+scaled,4,51,nom__Mother's qualification_35
+scaled,4,52,nom__Mother's qualification_36
+scaled,4,53,nom__Mother's qualification_37
+scaled,4,54,nom__Mother's qualification_38
+scaled,4,55,nom__Mother's qualification_39
+scaled,4,56,nom__Mother's qualification_40
+scaled,4,57,nom__Mother's qualification_41
+scaled,4,58,nom__Mother's qualification_42
+scaled,4,59,nom__Mother's qualification_43
+scaled,4,60,nom__Father's qualification_1
+scaled,4,61,nom__Father's qualification_2
+scaled,4,62,nom__Father's qualification_3
+scaled,4,63,nom__Father's qualification_4
+scaled,4,64,nom__Father's qualification_5
+scaled,4,65,nom__Father's qualification_6
+scaled,4,66,nom__Father's qualification_9
+scaled,4,67,nom__Father's qualification_10
+scaled,4,68,nom__Father's qualification_11
+scaled,4,69,nom__Father's qualification_12
+scaled,4,70,nom__Father's qualification_13
+scaled,4,71,nom__Father's qualification_14
+scaled,4,72,nom__Father's qualification_18
+scaled,4,73,nom__Father's qualification_19
+scaled,4,74,nom__Father's qualification_20
+scaled,4,75,nom__Father's qualification_22
+scaled,4,76,nom__Father's qualification_26
+scaled,4,77,nom__Father's qualification_29
+scaled,4,78,nom__Father's qualification_30
+scaled,4,79,nom__Father's qualification_34
+scaled,4,80,nom__Father's qualification_35
+scaled,4,81,nom__Father's qualification_36
+scaled,4,82,nom__Father's qualification_37
+scaled,4,83,nom__Father's qualification_38
+scaled,4,84,nom__Father's qualification_39
+scaled,4,85,nom__Father's qualification_40
+scaled,4,86,nom__Father's qualification_41
+scaled,4,87,nom__Father's qualification_43
+scaled,4,88,nom__Father's qualification_44
+scaled,4,89,nom__Mother's occupation_0
+scaled,4,90,nom__Mother's occupation_1
+scaled,4,91,nom__Mother's occupation_2
+scaled,4,92,nom__Mother's occupation_3
+scaled,4,93,nom__Mother's occupation_4
+scaled,4,94,nom__Mother's occupation_5
+scaled,4,95,nom__Mother's occupation_6
+scaled,4,96,nom__Mother's occupation_7
+scaled,4,97,nom__Mother's occupation_8
+scaled,4,98,nom__Mother's occupation_9
+scaled,4,99,nom__Mother's occupation_10
+scaled,4,100,nom__Mother's occupation_90
+scaled,4,101,nom__Mother's occupation_99
+scaled,4,102,nom__Mother's occupation_123
+scaled,4,103,nom__Mother's occupation_131
+scaled,4,104,nom__Mother's occupation_132
+scaled,4,105,nom__Mother's occupation_134
+scaled,4,106,nom__Mother's occupation_141
+scaled,4,107,nom__Mother's occupation_143
+scaled,4,108,nom__Mother's occupation_144
+scaled,4,109,nom__Mother's occupation_151
+scaled,4,110,nom__Mother's occupation_152
+scaled,4,111,nom__Mother's occupation_175
+scaled,4,112,nom__Mother's occupation_191
+scaled,4,113,nom__Mother's occupation_192
+scaled,4,114,nom__Mother's occupation_193
+scaled,4,115,nom__Mother's occupation_194
+scaled,4,116,nom__Father's occupation_0
+scaled,4,117,nom__Father's occupation_1
+scaled,4,118,nom__Father's occupation_2
+scaled,4,119,nom__Father's occupation_3
+scaled,4,120,nom__Father's occupation_4
+scaled,4,121,nom__Father's occupation_5
+scaled,4,122,nom__Father's occupation_6
+scaled,4,123,nom__Father's occupation_7
+scaled,4,124,nom__Father's occupation_8
+scaled,4,125,nom__Father's occupation_9
+scaled,4,126,nom__Father's occupation_10
+scaled,4,127,nom__Father's occupation_90
+scaled,4,128,nom__Father's occupation_99
+scaled,4,129,nom__Father's occupation_101
+scaled,4,130,nom__Father's occupation_102
+scaled,4,131,nom__Father's occupation_103
+scaled,4,132,nom__Father's occupation_121
+scaled,4,133,nom__Father's occupation_123
+scaled,4,134,nom__Father's occupation_131
+scaled,4,135,nom__Father's occupation_132
+scaled,4,136,nom__Father's occupation_135
+scaled,4,137,nom__Father's occupation_141
+scaled,4,138,nom__Father's occupation_144
+scaled,4,139,nom__Father's occupation_152
+scaled,4,140,nom__Father's occupation_161
+scaled,4,141,nom__Father's occupation_163
+scaled,4,142,nom__Father's occupation_171
+scaled,4,143,nom__Father's occupation_174
+scaled,4,144,nom__Father's occupation_175
+scaled,4,145,nom__Father's occupation_181
+scaled,4,146,nom__Father's occupation_182
+scaled,4,147,nom__Father's occupation_183
+scaled,4,148,nom__Father's occupation_192
+scaled,4,149,nom__Father's occupation_193
+scaled,4,150,nom__Father's occupation_195
+scaled,4,151,nom__Application mode_1
+scaled,4,152,nom__Application mode_2
+scaled,4,153,nom__Application mode_5
+scaled,4,154,nom__Application mode_7
+scaled,4,155,nom__Application mode_10
+scaled,4,156,nom__Application mode_15
+scaled,4,157,nom__Application mode_16
+scaled,4,158,nom__Application mode_17
+scaled,4,159,nom__Application mode_18
+scaled,4,160,nom__Application mode_26
+scaled,4,161,nom__Application mode_27
+scaled,4,162,nom__Application mode_39
+scaled,4,163,nom__Application mode_42
+scaled,4,164,nom__Application mode_43
+scaled,4,165,nom__Application mode_44
+scaled,4,166,nom__Application mode_51
+scaled,4,167,nom__Application mode_53
+scaled,4,168,nom__Course_33
+scaled,4,169,nom__Course_171
+scaled,4,170,nom__Course_8014
+scaled,4,171,nom__Course_9003
+scaled,4,172,nom__Course_9070
+scaled,4,173,nom__Course_9085
+scaled,4,174,nom__Course_9119
+scaled,4,175,nom__Course_9130
+scaled,4,176,nom__Course_9147
+scaled,4,177,nom__Course_9238
+scaled,4,178,nom__Course_9254
+scaled,4,179,nom__Course_9500
+scaled,4,180,nom__Course_9556
+scaled,4,181,nom__Course_9670
+scaled,4,182,nom__Course_9773
+scaled,4,183,nom__Course_9853
+scaled,4,184,nom__Course_9991
+scaled,4,185,nom__Previous qualification_1
+scaled,4,186,nom__Previous qualification_2
+scaled,4,187,nom__Previous qualification_3
+scaled,4,188,nom__Previous qualification_4
+scaled,4,189,nom__Previous qualification_6
+scaled,4,190,nom__Previous qualification_9
+scaled,4,191,nom__Previous qualification_12
+scaled,4,192,nom__Previous qualification_14
+scaled,4,193,nom__Previous qualification_15
+scaled,4,194,nom__Previous qualification_19
+scaled,4,195,nom__Previous qualification_38
+scaled,4,196,nom__Previous qualification_39
+scaled,4,197,nom__Previous qualification_40
+scaled,4,198,nom__Previous qualification_42
+scaled,4,199,nom__Previous qualification_43
+scaled,4,200,bin__Displaced
+scaled,4,201,bin__Gender
+scaled,4,202,bin__International
+scaled,4,203,bin__Educational special needs
+scaled,4,204,bin__Daytime/evening attendance
+tree,0,0,num__Age at enrollment
+tree,0,1,num__Application order
+tree,0,2,num__Previous qualification (grade)
+tree,0,3,num__Admission grade
+tree,0,4,num__Curricular units 1st sem (credited)
+tree,0,5,num__Curricular units 1st sem (enrolled)
+tree,0,6,num__Curricular units 1st sem (evaluations)
+tree,0,7,num__Curricular units 1st sem (approved)
+tree,0,8,num__Curricular units 1st sem (grade)
+tree,0,9,num__Curricular units 1st sem (without evaluations)
+tree,0,10,nom__Marital status_1
+tree,0,11,nom__Marital status_2
+tree,0,12,nom__Marital status_3
+tree,0,13,nom__Marital status_4
+tree,0,14,nom__Marital status_5
+tree,0,15,nom__Marital status_6
+tree,0,16,nom__Nacionality_1
+tree,0,17,nom__Nacionality_6
+tree,0,18,nom__Nacionality_11
+tree,0,19,nom__Nacionality_14
+tree,0,20,nom__Nacionality_21
+tree,0,21,nom__Nacionality_22
+tree,0,22,nom__Nacionality_24
+tree,0,23,nom__Nacionality_25
+tree,0,24,nom__Nacionality_26
+tree,0,25,nom__Nacionality_32
+tree,0,26,nom__Nacionality_41
+tree,0,27,nom__Nacionality_100
+tree,0,28,nom__Nacionality_101
+tree,0,29,nom__Nacionality_103
+tree,0,30,nom__Nacionality_105
+tree,0,31,nom__Nacionality_109
+tree,0,32,nom__Mother's qualification_1
+tree,0,33,nom__Mother's qualification_2
+tree,0,34,nom__Mother's qualification_3
+tree,0,35,nom__Mother's qualification_4
+tree,0,36,nom__Mother's qualification_5
+tree,0,37,nom__Mother's qualification_6
+tree,0,38,nom__Mother's qualification_9
+tree,0,39,nom__Mother's qualification_10
+tree,0,40,nom__Mother's qualification_11
+tree,0,41,nom__Mother's qualification_12
+tree,0,42,nom__Mother's qualification_14
+tree,0,43,nom__Mother's qualification_19
+tree,0,44,nom__Mother's qualification_29
+tree,0,45,nom__Mother's qualification_30
+tree,0,46,nom__Mother's qualification_34
+tree,0,47,nom__Mother's qualification_35
+tree,0,48,nom__Mother's qualification_36
+tree,0,49,nom__Mother's qualification_37
+tree,0,50,nom__Mother's qualification_38
+tree,0,51,nom__Mother's qualification_39
+tree,0,52,nom__Mother's qualification_40
+tree,0,53,nom__Mother's qualification_41
+tree,0,54,nom__Mother's qualification_42
+tree,0,55,nom__Mother's qualification_43
+tree,0,56,nom__Father's qualification_1
+tree,0,57,nom__Father's qualification_2
+tree,0,58,nom__Father's qualification_3
+tree,0,59,nom__Father's qualification_4
+tree,0,60,nom__Father's qualification_5
+tree,0,61,nom__Father's qualification_6
+tree,0,62,nom__Father's qualification_9
+tree,0,63,nom__Father's qualification_10
+tree,0,64,nom__Father's qualification_11
+tree,0,65,nom__Father's qualification_12
+tree,0,66,nom__Father's qualification_14
+tree,0,67,nom__Father's qualification_19
+tree,0,68,nom__Father's qualification_20
+tree,0,69,nom__Father's qualification_22
+tree,0,70,nom__Father's qualification_26
+tree,0,71,nom__Father's qualification_34
+tree,0,72,nom__Father's qualification_35
+tree,0,73,nom__Father's qualification_36
+tree,0,74,nom__Father's qualification_37
+tree,0,75,nom__Father's qualification_38
+tree,0,76,nom__Father's qualification_39
+tree,0,77,nom__Father's qualification_40
+tree,0,78,nom__Father's qualification_43
+tree,0,79,nom__Father's qualification_44
+tree,0,80,nom__Mother's occupation_0
+tree,0,81,nom__Mother's occupation_1
+tree,0,82,nom__Mother's occupation_2
+tree,0,83,nom__Mother's occupation_3
+tree,0,84,nom__Mother's occupation_4
+tree,0,85,nom__Mother's occupation_5
+tree,0,86,nom__Mother's occupation_6
+tree,0,87,nom__Mother's occupation_7
+tree,0,88,nom__Mother's occupation_8
+tree,0,89,nom__Mother's occupation_9
+tree,0,90,nom__Mother's occupation_10
+tree,0,91,nom__Mother's occupation_90
+tree,0,92,nom__Mother's occupation_99
+tree,0,93,nom__Mother's occupation_123
+tree,0,94,nom__Mother's occupation_132
+tree,0,95,nom__Mother's occupation_134
+tree,0,96,nom__Mother's occupation_141
+tree,0,97,nom__Mother's occupation_143
+tree,0,98,nom__Mother's occupation_144
+tree,0,99,nom__Mother's occupation_151
+tree,0,100,nom__Mother's occupation_175
+tree,0,101,nom__Mother's occupation_191
+tree,0,102,nom__Mother's occupation_192
+tree,0,103,nom__Mother's occupation_193
+tree,0,104,nom__Mother's occupation_194
+tree,0,105,nom__Father's occupation_0
+tree,0,106,nom__Father's occupation_1
+tree,0,107,nom__Father's occupation_2
+tree,0,108,nom__Father's occupation_3
+tree,0,109,nom__Father's occupation_4
+tree,0,110,nom__Father's occupation_5
+tree,0,111,nom__Father's occupation_6
+tree,0,112,nom__Father's occupation_7
+tree,0,113,nom__Father's occupation_8
+tree,0,114,nom__Father's occupation_9
+tree,0,115,nom__Father's occupation_10
+tree,0,116,nom__Father's occupation_90
+tree,0,117,nom__Father's occupation_99
+tree,0,118,nom__Father's occupation_102
+tree,0,119,nom__Father's occupation_103
+tree,0,120,nom__Father's occupation_121
+tree,0,121,nom__Father's occupation_123
+tree,0,122,nom__Father's occupation_131
+tree,0,123,nom__Father's occupation_132
+tree,0,124,nom__Father's occupation_134
+tree,0,125,nom__Father's occupation_135
+tree,0,126,nom__Father's occupation_141
+tree,0,127,nom__Father's occupation_144
+tree,0,128,nom__Father's occupation_152
+tree,0,129,nom__Father's occupation_171
+tree,0,130,nom__Father's occupation_175
+tree,0,131,nom__Father's occupation_181
+tree,0,132,nom__Father's occupation_182
+tree,0,133,nom__Father's occupation_183
+tree,0,134,nom__Father's occupation_192
+tree,0,135,nom__Father's occupation_193
+tree,0,136,nom__Father's occupation_194
+tree,0,137,nom__Father's occupation_195
+tree,0,138,nom__Application mode_1
+tree,0,139,nom__Application mode_2
+tree,0,140,nom__Application mode_5
+tree,0,141,nom__Application mode_7
+tree,0,142,nom__Application mode_10
+tree,0,143,nom__Application mode_15
+tree,0,144,nom__Application mode_16
+tree,0,145,nom__Application mode_17
+tree,0,146,nom__Application mode_18
+tree,0,147,nom__Application mode_27
+tree,0,148,nom__Application mode_39
+tree,0,149,nom__Application mode_42
+tree,0,150,nom__Application mode_43
+tree,0,151,nom__Application mode_44
+tree,0,152,nom__Application mode_51
+tree,0,153,nom__Application mode_53
+tree,0,154,nom__Course_33
+tree,0,155,nom__Course_171
+tree,0,156,nom__Course_8014
+tree,0,157,nom__Course_9003
+tree,0,158,nom__Course_9070
+tree,0,159,nom__Course_9085
+tree,0,160,nom__Course_9119
+tree,0,161,nom__Course_9130
+tree,0,162,nom__Course_9147
+tree,0,163,nom__Course_9238
+tree,0,164,nom__Course_9254
+tree,0,165,nom__Course_9500
+tree,0,166,nom__Course_9556
+tree,0,167,nom__Course_9670
+tree,0,168,nom__Course_9773
+tree,0,169,nom__Course_9853
+tree,0,170,nom__Course_9991
+tree,0,171,nom__Previous qualification_1
+tree,0,172,nom__Previous qualification_2
+tree,0,173,nom__Previous qualification_3
+tree,0,174,nom__Previous qualification_4
+tree,0,175,nom__Previous qualification_5
+tree,0,176,nom__Previous qualification_6
+tree,0,177,nom__Previous qualification_9
+tree,0,178,nom__Previous qualification_10
+tree,0,179,nom__Previous qualification_12
+tree,0,180,nom__Previous qualification_14
+tree,0,181,nom__Previous qualification_15
+tree,0,182,nom__Previous qualification_19
+tree,0,183,nom__Previous qualification_38
+tree,0,184,nom__Previous qualification_39
+tree,0,185,nom__Previous qualification_40
+tree,0,186,nom__Previous qualification_42
+tree,0,187,nom__Previous qualification_43
+tree,0,188,bin__Displaced
+tree,0,189,bin__Gender
+tree,0,190,bin__International
+tree,0,191,bin__Educational special needs
+tree,0,192,bin__Daytime/evening attendance
+tree,1,0,num__Age at enrollment
+tree,1,1,num__Application order
+tree,1,2,num__Previous qualification (grade)
+tree,1,3,num__Admission grade
+tree,1,4,num__Curricular units 1st sem (credited)
+tree,1,5,num__Curricular units 1st sem (enrolled)
+tree,1,6,num__Curricular units 1st sem (evaluations)
+tree,1,7,num__Curricular units 1st sem (approved)
+tree,1,8,num__Curricular units 1st sem (grade)
+tree,1,9,num__Curricular units 1st sem (without evaluations)
+tree,1,10,nom__Marital status_1
+tree,1,11,nom__Marital status_2
+tree,1,12,nom__Marital status_3
+tree,1,13,nom__Marital status_4
+tree,1,14,nom__Marital status_5
+tree,1,15,nom__Marital status_6
+tree,1,16,nom__Nacionality_1
+tree,1,17,nom__Nacionality_2
+tree,1,18,nom__Nacionality_6
+tree,1,19,nom__Nacionality_11
+tree,1,20,nom__Nacionality_14
+tree,1,21,nom__Nacionality_17
+tree,1,22,nom__Nacionality_21
+tree,1,23,nom__Nacionality_22
+tree,1,24,nom__Nacionality_24
+tree,1,25,nom__Nacionality_25
+tree,1,26,nom__Nacionality_26
+tree,1,27,nom__Nacionality_32
+tree,1,28,nom__Nacionality_41
+tree,1,29,nom__Nacionality_62
+tree,1,30,nom__Nacionality_100
+tree,1,31,nom__Nacionality_101
+tree,1,32,nom__Nacionality_103
+tree,1,33,nom__Nacionality_105
+tree,1,34,nom__Nacionality_109
+tree,1,35,nom__Mother's qualification_1
+tree,1,36,nom__Mother's qualification_2
+tree,1,37,nom__Mother's qualification_3
+tree,1,38,nom__Mother's qualification_4
+tree,1,39,nom__Mother's qualification_5
+tree,1,40,nom__Mother's qualification_6
+tree,1,41,nom__Mother's qualification_9
+tree,1,42,nom__Mother's qualification_10
+tree,1,43,nom__Mother's qualification_11
+tree,1,44,nom__Mother's qualification_12
+tree,1,45,nom__Mother's qualification_14
+tree,1,46,nom__Mother's qualification_18
+tree,1,47,nom__Mother's qualification_19
+tree,1,48,nom__Mother's qualification_26
+tree,1,49,nom__Mother's qualification_27
+tree,1,50,nom__Mother's qualification_29
+tree,1,51,nom__Mother's qualification_30
+tree,1,52,nom__Mother's qualification_34
+tree,1,53,nom__Mother's qualification_35
+tree,1,54,nom__Mother's qualification_36
+tree,1,55,nom__Mother's qualification_37
+tree,1,56,nom__Mother's qualification_38
+tree,1,57,nom__Mother's qualification_39
+tree,1,58,nom__Mother's qualification_40
+tree,1,59,nom__Mother's qualification_41
+tree,1,60,nom__Mother's qualification_42
+tree,1,61,nom__Mother's qualification_43
+tree,1,62,nom__Father's qualification_1
+tree,1,63,nom__Father's qualification_2
+tree,1,64,nom__Father's qualification_3
+tree,1,65,nom__Father's qualification_4
+tree,1,66,nom__Father's qualification_5
+tree,1,67,nom__Father's qualification_6
+tree,1,68,nom__Father's qualification_9
+tree,1,69,nom__Father's qualification_11
+tree,1,70,nom__Father's qualification_12
+tree,1,71,nom__Father's qualification_13
+tree,1,72,nom__Father's qualification_14
+tree,1,73,nom__Father's qualification_18
+tree,1,74,nom__Father's qualification_19
+tree,1,75,nom__Father's qualification_20
+tree,1,76,nom__Father's qualification_22
+tree,1,77,nom__Father's qualification_26
+tree,1,78,nom__Father's qualification_29
+tree,1,79,nom__Father's qualification_30
+tree,1,80,nom__Father's qualification_34
+tree,1,81,nom__Father's qualification_35
+tree,1,82,nom__Father's qualification_36
+tree,1,83,nom__Father's qualification_37
+tree,1,84,nom__Father's qualification_38
+tree,1,85,nom__Father's qualification_39
+tree,1,86,nom__Father's qualification_40
+tree,1,87,nom__Father's qualification_41
+tree,1,88,nom__Father's qualification_43
+tree,1,89,nom__Mother's occupation_0
+tree,1,90,nom__Mother's occupation_1
+tree,1,91,nom__Mother's occupation_2
+tree,1,92,nom__Mother's occupation_3
+tree,1,93,nom__Mother's occupation_4
+tree,1,94,nom__Mother's occupation_5
+tree,1,95,nom__Mother's occupation_6
+tree,1,96,nom__Mother's occupation_7
+tree,1,97,nom__Mother's occupation_8
+tree,1,98,nom__Mother's occupation_9
+tree,1,99,nom__Mother's occupation_10
+tree,1,100,nom__Mother's occupation_90
+tree,1,101,nom__Mother's occupation_99
+tree,1,102,nom__Mother's occupation_123
+tree,1,103,nom__Mother's occupation_131
+tree,1,104,nom__Mother's occupation_134
+tree,1,105,nom__Mother's occupation_141
+tree,1,106,nom__Mother's occupation_143
+tree,1,107,nom__Mother's occupation_144
+tree,1,108,nom__Mother's occupation_151
+tree,1,109,nom__Mother's occupation_152
+tree,1,110,nom__Mother's occupation_175
+tree,1,111,nom__Mother's occupation_191
+tree,1,112,nom__Mother's occupation_192
+tree,1,113,nom__Mother's occupation_193
+tree,1,114,nom__Mother's occupation_194
+tree,1,115,nom__Father's occupation_0
+tree,1,116,nom__Father's occupation_1
+tree,1,117,nom__Father's occupation_2
+tree,1,118,nom__Father's occupation_3
+tree,1,119,nom__Father's occupation_4
+tree,1,120,nom__Father's occupation_5
+tree,1,121,nom__Father's occupation_6
+tree,1,122,nom__Father's occupation_7
+tree,1,123,nom__Father's occupation_8
+tree,1,124,nom__Father's occupation_9
+tree,1,125,nom__Father's occupation_10
+tree,1,126,nom__Father's occupation_90
+tree,1,127,nom__Father's occupation_99
+tree,1,128,nom__Father's occupation_101
+tree,1,129,nom__Father's occupation_102
+tree,1,130,nom__Father's occupation_103
+tree,1,131,nom__Father's occupation_123
+tree,1,132,nom__Father's occupation_134
+tree,1,133,nom__Father's occupation_135
+tree,1,134,nom__Father's occupation_141
+tree,1,135,nom__Father's occupation_144
+tree,1,136,nom__Father's occupation_152
+tree,1,137,nom__Father's occupation_161
+tree,1,138,nom__Father's occupation_163
+tree,1,139,nom__Father's occupation_171
+tree,1,140,nom__Father's occupation_174
+tree,1,141,nom__Father's occupation_175
+tree,1,142,nom__Father's occupation_181
+tree,1,143,nom__Father's occupation_182
+tree,1,144,nom__Father's occupation_192
+tree,1,145,nom__Father's occupation_193
+tree,1,146,nom__Father's occupation_194
+tree,1,147,nom__Father's occupation_195
+tree,1,148,nom__Application mode_1
+tree,1,149,nom__Application mode_2
+tree,1,150,nom__Application mode_5
+tree,1,151,nom__Application mode_7
+tree,1,152,nom__Application mode_10
+tree,1,153,nom__Application mode_15
+tree,1,154,nom__Application mode_16
+tree,1,155,nom__Application mode_17
+tree,1,156,nom__Application mode_18
+tree,1,157,nom__Application mode_26
+tree,1,158,nom__Application mode_39
+tree,1,159,nom__Application mode_42
+tree,1,160,nom__Application mode_43
+tree,1,161,nom__Application mode_44
+tree,1,162,nom__Application mode_51
+tree,1,163,nom__Application mode_53
+tree,1,164,nom__Course_33
+tree,1,165,nom__Course_171
+tree,1,166,nom__Course_8014
+tree,1,167,nom__Course_9003
+tree,1,168,nom__Course_9070
+tree,1,169,nom__Course_9085
+tree,1,170,nom__Course_9119
+tree,1,171,nom__Course_9130
+tree,1,172,nom__Course_9147
+tree,1,173,nom__Course_9238
+tree,1,174,nom__Course_9254
+tree,1,175,nom__Course_9500
+tree,1,176,nom__Course_9556
+tree,1,177,nom__Course_9670
+tree,1,178,nom__Course_9773
+tree,1,179,nom__Course_9853
+tree,1,180,nom__Course_9991
+tree,1,181,nom__Previous qualification_1
+tree,1,182,nom__Previous qualification_2
+tree,1,183,nom__Previous qualification_3
+tree,1,184,nom__Previous qualification_4
+tree,1,185,nom__Previous qualification_5
+tree,1,186,nom__Previous qualification_6
+tree,1,187,nom__Previous qualification_9
+tree,1,188,nom__Previous qualification_10
+tree,1,189,nom__Previous qualification_12
+tree,1,190,nom__Previous qualification_14
+tree,1,191,nom__Previous qualification_15
+tree,1,192,nom__Previous qualification_19
+tree,1,193,nom__Previous qualification_38
+tree,1,194,nom__Previous qualification_39
+tree,1,195,nom__Previous qualification_40
+tree,1,196,nom__Previous qualification_42
+tree,1,197,nom__Previous qualification_43
+tree,1,198,bin__Displaced
+tree,1,199,bin__Gender
+tree,1,200,bin__International
+tree,1,201,bin__Educational special needs
+tree,1,202,bin__Daytime/evening attendance
+tree,2,0,num__Age at enrollment
+tree,2,1,num__Application order
+tree,2,2,num__Previous qualification (grade)
+tree,2,3,num__Admission grade
+tree,2,4,num__Curricular units 1st sem (credited)
+tree,2,5,num__Curricular units 1st sem (enrolled)
+tree,2,6,num__Curricular units 1st sem (evaluations)
+tree,2,7,num__Curricular units 1st sem (approved)
+tree,2,8,num__Curricular units 1st sem (grade)
+tree,2,9,num__Curricular units 1st sem (without evaluations)
+tree,2,10,nom__Marital status_1
+tree,2,11,nom__Marital status_2
+tree,2,12,nom__Marital status_3
+tree,2,13,nom__Marital status_4
+tree,2,14,nom__Marital status_5
+tree,2,15,nom__Marital status_6
+tree,2,16,nom__Nacionality_1
+tree,2,17,nom__Nacionality_2
+tree,2,18,nom__Nacionality_6
+tree,2,19,nom__Nacionality_11
+tree,2,20,nom__Nacionality_17
+tree,2,21,nom__Nacionality_21
+tree,2,22,nom__Nacionality_22
+tree,2,23,nom__Nacionality_24
+tree,2,24,nom__Nacionality_26
+tree,2,25,nom__Nacionality_32
+tree,2,26,nom__Nacionality_41
+tree,2,27,nom__Nacionality_62
+tree,2,28,nom__Nacionality_100
+tree,2,29,nom__Nacionality_101
+tree,2,30,nom__Nacionality_103
+tree,2,31,nom__Nacionality_105
+tree,2,32,nom__Mother's qualification_1
+tree,2,33,nom__Mother's qualification_2
+tree,2,34,nom__Mother's qualification_3
+tree,2,35,nom__Mother's qualification_4
+tree,2,36,nom__Mother's qualification_5
+tree,2,37,nom__Mother's qualification_6
+tree,2,38,nom__Mother's qualification_9
+tree,2,39,nom__Mother's qualification_10
+tree,2,40,nom__Mother's qualification_11
+tree,2,41,nom__Mother's qualification_12
+tree,2,42,nom__Mother's qualification_18
+tree,2,43,nom__Mother's qualification_19
+tree,2,44,nom__Mother's qualification_26
+tree,2,45,nom__Mother's qualification_27
+tree,2,46,nom__Mother's qualification_29
+tree,2,47,nom__Mother's qualification_30
+tree,2,48,nom__Mother's qualification_34
+tree,2,49,nom__Mother's qualification_35
+tree,2,50,nom__Mother's qualification_37
+tree,2,51,nom__Mother's qualification_38
+tree,2,52,nom__Mother's qualification_39
+tree,2,53,nom__Mother's qualification_40
+tree,2,54,nom__Mother's qualification_41
+tree,2,55,nom__Father's qualification_1
+tree,2,56,nom__Father's qualification_2
+tree,2,57,nom__Father's qualification_3
+tree,2,58,nom__Father's qualification_4
+tree,2,59,nom__Father's qualification_5
+tree,2,60,nom__Father's qualification_6
+tree,2,61,nom__Father's qualification_9
+tree,2,62,nom__Father's qualification_10
+tree,2,63,nom__Father's qualification_11
+tree,2,64,nom__Father's qualification_12
+tree,2,65,nom__Father's qualification_13
+tree,2,66,nom__Father's qualification_14
+tree,2,67,nom__Father's qualification_18
+tree,2,68,nom__Father's qualification_19
+tree,2,69,nom__Father's qualification_20
+tree,2,70,nom__Father's qualification_22
+tree,2,71,nom__Father's qualification_29
+tree,2,72,nom__Father's qualification_30
+tree,2,73,nom__Father's qualification_34
+tree,2,74,nom__Father's qualification_35
+tree,2,75,nom__Father's qualification_37
+tree,2,76,nom__Father's qualification_38
+tree,2,77,nom__Father's qualification_39
+tree,2,78,nom__Father's qualification_40
+tree,2,79,nom__Father's qualification_41
+tree,2,80,nom__Father's qualification_43
+tree,2,81,nom__Father's qualification_44
+tree,2,82,nom__Mother's occupation_0
+tree,2,83,nom__Mother's occupation_1
+tree,2,84,nom__Mother's occupation_2
+tree,2,85,nom__Mother's occupation_3
+tree,2,86,nom__Mother's occupation_4
+tree,2,87,nom__Mother's occupation_5
+tree,2,88,nom__Mother's occupation_6
+tree,2,89,nom__Mother's occupation_7
+tree,2,90,nom__Mother's occupation_8
+tree,2,91,nom__Mother's occupation_9
+tree,2,92,nom__Mother's occupation_10
+tree,2,93,nom__Mother's occupation_90
+tree,2,94,nom__Mother's occupation_99
+tree,2,95,nom__Mother's occupation_123
+tree,2,96,nom__Mother's occupation_131
+tree,2,97,nom__Mother's occupation_132
+tree,2,98,nom__Mother's occupation_134
+tree,2,99,nom__Mother's occupation_141
+tree,2,100,nom__Mother's occupation_143
+tree,2,101,nom__Mother's occupation_144
+tree,2,102,nom__Mother's occupation_151
+tree,2,103,nom__Mother's occupation_152
+tree,2,104,nom__Mother's occupation_175
+tree,2,105,nom__Mother's occupation_191
+tree,2,106,nom__Mother's occupation_192
+tree,2,107,nom__Mother's occupation_193
+tree,2,108,nom__Mother's occupation_194
+tree,2,109,nom__Father's occupation_0
+tree,2,110,nom__Father's occupation_1
+tree,2,111,nom__Father's occupation_2
+tree,2,112,nom__Father's occupation_3
+tree,2,113,nom__Father's occupation_4
+tree,2,114,nom__Father's occupation_5
+tree,2,115,nom__Father's occupation_6
+tree,2,116,nom__Father's occupation_7
+tree,2,117,nom__Father's occupation_8
+tree,2,118,nom__Father's occupation_9
+tree,2,119,nom__Father's occupation_10
+tree,2,120,nom__Father's occupation_90
+tree,2,121,nom__Father's occupation_99
+tree,2,122,nom__Father's occupation_101
+tree,2,123,nom__Father's occupation_102
+tree,2,124,nom__Father's occupation_121
+tree,2,125,nom__Father's occupation_131
+tree,2,126,nom__Father's occupation_132
+tree,2,127,nom__Father's occupation_134
+tree,2,128,nom__Father's occupation_135
+tree,2,129,nom__Father's occupation_141
+tree,2,130,nom__Father's occupation_144
+tree,2,131,nom__Father's occupation_152
+tree,2,132,nom__Father's occupation_161
+tree,2,133,nom__Father's occupation_163
+tree,2,134,nom__Father's occupation_171
+tree,2,135,nom__Father's occupation_174
+tree,2,136,nom__Father's occupation_175
+tree,2,137,nom__Father's occupation_181
+tree,2,138,nom__Father's occupation_182
+tree,2,139,nom__Father's occupation_183
+tree,2,140,nom__Father's occupation_192
+tree,2,141,nom__Father's occupation_193
+tree,2,142,nom__Father's occupation_194
+tree,2,143,nom__Application mode_1
+tree,2,144,nom__Application mode_2
+tree,2,145,nom__Application mode_5
+tree,2,146,nom__Application mode_7
+tree,2,147,nom__Application mode_10
+tree,2,148,nom__Application mode_15
+tree,2,149,nom__Application mode_16
+tree,2,150,nom__Application mode_17
+tree,2,151,nom__Application mode_18
+tree,2,152,nom__Application mode_26
+tree,2,153,nom__Application mode_27
+tree,2,154,nom__Application mode_39
+tree,2,155,nom__Application mode_42
+tree,2,156,nom__Application mode_43
+tree,2,157,nom__Application mode_44
+tree,2,158,nom__Application mode_51
+tree,2,159,nom__Application mode_53
+tree,2,160,nom__Course_33
+tree,2,161,nom__Course_171
+tree,2,162,nom__Course_8014
+tree,2,163,nom__Course_9003
+tree,2,164,nom__Course_9070
+tree,2,165,nom__Course_9085
+tree,2,166,nom__Course_9119
+tree,2,167,nom__Course_9130
+tree,2,168,nom__Course_9147
+tree,2,169,nom__Course_9238
+tree,2,170,nom__Course_9254
+tree,2,171,nom__Course_9500
+tree,2,172,nom__Course_9556
+tree,2,173,nom__Course_9670
+tree,2,174,nom__Course_9773
+tree,2,175,nom__Course_9853
+tree,2,176,nom__Course_9991
+tree,2,177,nom__Previous qualification_1
+tree,2,178,nom__Previous qualification_2
+tree,2,179,nom__Previous qualification_3
+tree,2,180,nom__Previous qualification_4
+tree,2,181,nom__Previous qualification_5
+tree,2,182,nom__Previous qualification_6
+tree,2,183,nom__Previous qualification_9
+tree,2,184,nom__Previous qualification_10
+tree,2,185,nom__Previous qualification_12
+tree,2,186,nom__Previous qualification_14
+tree,2,187,nom__Previous qualification_15
+tree,2,188,nom__Previous qualification_19
+tree,2,189,nom__Previous qualification_38
+tree,2,190,nom__Previous qualification_39
+tree,2,191,nom__Previous qualification_40
+tree,2,192,nom__Previous qualification_42
+tree,2,193,nom__Previous qualification_43
+tree,2,194,bin__Displaced
+tree,2,195,bin__Gender
+tree,2,196,bin__International
+tree,2,197,bin__Educational special needs
+tree,2,198,bin__Daytime/evening attendance
+tree,3,0,num__Age at enrollment
+tree,3,1,num__Application order
+tree,3,2,num__Previous qualification (grade)
+tree,3,3,num__Admission grade
+tree,3,4,num__Curricular units 1st sem (credited)
+tree,3,5,num__Curricular units 1st sem (enrolled)
+tree,3,6,num__Curricular units 1st sem (evaluations)
+tree,3,7,num__Curricular units 1st sem (approved)
+tree,3,8,num__Curricular units 1st sem (grade)
+tree,3,9,num__Curricular units 1st sem (without evaluations)
+tree,3,10,nom__Marital status_1
+tree,3,11,nom__Marital status_2
+tree,3,12,nom__Marital status_3
+tree,3,13,nom__Marital status_4
+tree,3,14,nom__Marital status_5
+tree,3,15,nom__Marital status_6
+tree,3,16,nom__Nacionality_1
+tree,3,17,nom__Nacionality_2
+tree,3,18,nom__Nacionality_6
+tree,3,19,nom__Nacionality_11
+tree,3,20,nom__Nacionality_14
+tree,3,21,nom__Nacionality_17
+tree,3,22,nom__Nacionality_21
+tree,3,23,nom__Nacionality_22
+tree,3,24,nom__Nacionality_25
+tree,3,25,nom__Nacionality_26
+tree,3,26,nom__Nacionality_41
+tree,3,27,nom__Nacionality_62
+tree,3,28,nom__Nacionality_100
+tree,3,29,nom__Nacionality_101
+tree,3,30,nom__Nacionality_103
+tree,3,31,nom__Nacionality_105
+tree,3,32,nom__Nacionality_109
+tree,3,33,nom__Mother's qualification_1
+tree,3,34,nom__Mother's qualification_2
+tree,3,35,nom__Mother's qualification_3
+tree,3,36,nom__Mother's qualification_4
+tree,3,37,nom__Mother's qualification_5
+tree,3,38,nom__Mother's qualification_6
+tree,3,39,nom__Mother's qualification_9
+tree,3,40,nom__Mother's qualification_11
+tree,3,41,nom__Mother's qualification_12
+tree,3,42,nom__Mother's qualification_14
+tree,3,43,nom__Mother's qualification_18
+tree,3,44,nom__Mother's qualification_19
+tree,3,45,nom__Mother's qualification_26
+tree,3,46,nom__Mother's qualification_27
+tree,3,47,nom__Mother's qualification_29
+tree,3,48,nom__Mother's qualification_30
+tree,3,49,nom__Mother's qualification_34
+tree,3,50,nom__Mother's qualification_35
+tree,3,51,nom__Mother's qualification_36
+tree,3,52,nom__Mother's qualification_37
+tree,3,53,nom__Mother's qualification_38
+tree,3,54,nom__Mother's qualification_39
+tree,3,55,nom__Mother's qualification_40
+tree,3,56,nom__Mother's qualification_41
+tree,3,57,nom__Mother's qualification_42
+tree,3,58,nom__Mother's qualification_43
+tree,3,59,nom__Father's qualification_1
+tree,3,60,nom__Father's qualification_2
+tree,3,61,nom__Father's qualification_3
+tree,3,62,nom__Father's qualification_4
+tree,3,63,nom__Father's qualification_5
+tree,3,64,nom__Father's qualification_9
+tree,3,65,nom__Father's qualification_10
+tree,3,66,nom__Father's qualification_11
+tree,3,67,nom__Father's qualification_12
+tree,3,68,nom__Father's qualification_13
+tree,3,69,nom__Father's qualification_14
+tree,3,70,nom__Father's qualification_18
+tree,3,71,nom__Father's qualification_19
+tree,3,72,nom__Father's qualification_22
+tree,3,73,nom__Father's qualification_26
+tree,3,74,nom__Father's qualification_29
+tree,3,75,nom__Father's qualification_30
+tree,3,76,nom__Father's qualification_34
+tree,3,77,nom__Father's qualification_35
+tree,3,78,nom__Father's qualification_36
+tree,3,79,nom__Father's qualification_37
+tree,3,80,nom__Father's qualification_38
+tree,3,81,nom__Father's qualification_39
+tree,3,82,nom__Father's qualification_40
+tree,3,83,nom__Father's qualification_41
+tree,3,84,nom__Father's qualification_43
+tree,3,85,nom__Father's qualification_44
+tree,3,86,nom__Mother's occupation_0
+tree,3,87,nom__Mother's occupation_1
+tree,3,88,nom__Mother's occupation_2
+tree,3,89,nom__Mother's occupation_3
+tree,3,90,nom__Mother's occupation_4
+tree,3,91,nom__Mother's occupation_5
+tree,3,92,nom__Mother's occupation_6
+tree,3,93,nom__Mother's occupation_7
+tree,3,94,nom__Mother's occupation_8
+tree,3,95,nom__Mother's occupation_9
+tree,3,96,nom__Mother's occupation_10
+tree,3,97,nom__Mother's occupation_90
+tree,3,98,nom__Mother's occupation_99
+tree,3,99,nom__Mother's occupation_123
+tree,3,100,nom__Mother's occupation_131
+tree,3,101,nom__Mother's occupation_132
+tree,3,102,nom__Mother's occupation_134
+tree,3,103,nom__Mother's occupation_141
+tree,3,104,nom__Mother's occupation_144
+tree,3,105,nom__Mother's occupation_151
+tree,3,106,nom__Mother's occupation_152
+tree,3,107,nom__Mother's occupation_175
+tree,3,108,nom__Mother's occupation_191
+tree,3,109,nom__Mother's occupation_192
+tree,3,110,nom__Mother's occupation_193
+tree,3,111,nom__Mother's occupation_194
+tree,3,112,nom__Father's occupation_0
+tree,3,113,nom__Father's occupation_1
+tree,3,114,nom__Father's occupation_2
+tree,3,115,nom__Father's occupation_3
+tree,3,116,nom__Father's occupation_4
+tree,3,117,nom__Father's occupation_5
+tree,3,118,nom__Father's occupation_6
+tree,3,119,nom__Father's occupation_7
+tree,3,120,nom__Father's occupation_8
+tree,3,121,nom__Father's occupation_9
+tree,3,122,nom__Father's occupation_10
+tree,3,123,nom__Father's occupation_90
+tree,3,124,nom__Father's occupation_99
+tree,3,125,nom__Father's occupation_101
+tree,3,126,nom__Father's occupation_103
+tree,3,127,nom__Father's occupation_121
+tree,3,128,nom__Father's occupation_123
+tree,3,129,nom__Father's occupation_131
+tree,3,130,nom__Father's occupation_132
+tree,3,131,nom__Father's occupation_134
+tree,3,132,nom__Father's occupation_135
+tree,3,133,nom__Father's occupation_144
+tree,3,134,nom__Father's occupation_152
+tree,3,135,nom__Father's occupation_161
+tree,3,136,nom__Father's occupation_163
+tree,3,137,nom__Father's occupation_171
+tree,3,138,nom__Father's occupation_174
+tree,3,139,nom__Father's occupation_175
+tree,3,140,nom__Father's occupation_181
+tree,3,141,nom__Father's occupation_183
+tree,3,142,nom__Father's occupation_192
+tree,3,143,nom__Father's occupation_193
+tree,3,144,nom__Father's occupation_194
+tree,3,145,nom__Father's occupation_195
+tree,3,146,nom__Application mode_1
+tree,3,147,nom__Application mode_2
+tree,3,148,nom__Application mode_5
+tree,3,149,nom__Application mode_7
+tree,3,150,nom__Application mode_10
+tree,3,151,nom__Application mode_15
+tree,3,152,nom__Application mode_16
+tree,3,153,nom__Application mode_17
+tree,3,154,nom__Application mode_18
+tree,3,155,nom__Application mode_26
+tree,3,156,nom__Application mode_27
+tree,3,157,nom__Application mode_39
+tree,3,158,nom__Application mode_42
+tree,3,159,nom__Application mode_43
+tree,3,160,nom__Application mode_44
+tree,3,161,nom__Application mode_51
+tree,3,162,nom__Application mode_53
+tree,3,163,nom__Course_33
+tree,3,164,nom__Course_171
+tree,3,165,nom__Course_8014
+tree,3,166,nom__Course_9003
+tree,3,167,nom__Course_9070
+tree,3,168,nom__Course_9085
+tree,3,169,nom__Course_9119
+tree,3,170,nom__Course_9130
+tree,3,171,nom__Course_9147
+tree,3,172,nom__Course_9238
+tree,3,173,nom__Course_9254
+tree,3,174,nom__Course_9500
+tree,3,175,nom__Course_9556
+tree,3,176,nom__Course_9670
+tree,3,177,nom__Course_9773
+tree,3,178,nom__Course_9853
+tree,3,179,nom__Course_9991
+tree,3,180,nom__Previous qualification_1
+tree,3,181,nom__Previous qualification_2
+tree,3,182,nom__Previous qualification_3
+tree,3,183,nom__Previous qualification_4
+tree,3,184,nom__Previous qualification_5
+tree,3,185,nom__Previous qualification_6
+tree,3,186,nom__Previous qualification_9
+tree,3,187,nom__Previous qualification_10
+tree,3,188,nom__Previous qualification_12
+tree,3,189,nom__Previous qualification_19
+tree,3,190,nom__Previous qualification_38
+tree,3,191,nom__Previous qualification_39
+tree,3,192,nom__Previous qualification_40
+tree,3,193,nom__Previous qualification_42
+tree,3,194,nom__Previous qualification_43
+tree,3,195,bin__Displaced
+tree,3,196,bin__Gender
+tree,3,197,bin__International
+tree,3,198,bin__Educational special needs
+tree,3,199,bin__Daytime/evening attendance
+tree,4,0,num__Age at enrollment
+tree,4,1,num__Application order
+tree,4,2,num__Previous qualification (grade)
+tree,4,3,num__Admission grade
+tree,4,4,num__Curricular units 1st sem (credited)
+tree,4,5,num__Curricular units 1st sem (enrolled)
+tree,4,6,num__Curricular units 1st sem (evaluations)
+tree,4,7,num__Curricular units 1st sem (approved)
+tree,4,8,num__Curricular units 1st sem (grade)
+tree,4,9,num__Curricular units 1st sem (without evaluations)
+tree,4,10,nom__Marital status_1
+tree,4,11,nom__Marital status_2
+tree,4,12,nom__Marital status_3
+tree,4,13,nom__Marital status_4
+tree,4,14,nom__Marital status_5
+tree,4,15,nom__Marital status_6
+tree,4,16,nom__Nacionality_1
+tree,4,17,nom__Nacionality_2
+tree,4,18,nom__Nacionality_6
+tree,4,19,nom__Nacionality_11
+tree,4,20,nom__Nacionality_14
+tree,4,21,nom__Nacionality_17
+tree,4,22,nom__Nacionality_21
+tree,4,23,nom__Nacionality_22
+tree,4,24,nom__Nacionality_24
+tree,4,25,nom__Nacionality_25
+tree,4,26,nom__Nacionality_26
+tree,4,27,nom__Nacionality_32
+tree,4,28,nom__Nacionality_41
+tree,4,29,nom__Nacionality_62
+tree,4,30,nom__Nacionality_100
+tree,4,31,nom__Nacionality_101
+tree,4,32,nom__Nacionality_109
+tree,4,33,nom__Mother's qualification_1
+tree,4,34,nom__Mother's qualification_2
+tree,4,35,nom__Mother's qualification_3
+tree,4,36,nom__Mother's qualification_4
+tree,4,37,nom__Mother's qualification_5
+tree,4,38,nom__Mother's qualification_6
+tree,4,39,nom__Mother's qualification_9
+tree,4,40,nom__Mother's qualification_10
+tree,4,41,nom__Mother's qualification_11
+tree,4,42,nom__Mother's qualification_12
+tree,4,43,nom__Mother's qualification_14
+tree,4,44,nom__Mother's qualification_18
+tree,4,45,nom__Mother's qualification_19
+tree,4,46,nom__Mother's qualification_26
+tree,4,47,nom__Mother's qualification_27
+tree,4,48,nom__Mother's qualification_29
+tree,4,49,nom__Mother's qualification_30
+tree,4,50,nom__Mother's qualification_34
+tree,4,51,nom__Mother's qualification_35
+tree,4,52,nom__Mother's qualification_36
+tree,4,53,nom__Mother's qualification_37
+tree,4,54,nom__Mother's qualification_38
+tree,4,55,nom__Mother's qualification_39
+tree,4,56,nom__Mother's qualification_40
+tree,4,57,nom__Mother's qualification_41
+tree,4,58,nom__Mother's qualification_42
+tree,4,59,nom__Mother's qualification_43
+tree,4,60,nom__Father's qualification_1
+tree,4,61,nom__Father's qualification_2
+tree,4,62,nom__Father's qualification_3
+tree,4,63,nom__Father's qualification_4
+tree,4,64,nom__Father's qualification_5
+tree,4,65,nom__Father's qualification_6
+tree,4,66,nom__Father's qualification_9
+tree,4,67,nom__Father's qualification_10
+tree,4,68,nom__Father's qualification_11
+tree,4,69,nom__Father's qualification_12
+tree,4,70,nom__Father's qualification_13
+tree,4,71,nom__Father's qualification_14
+tree,4,72,nom__Father's qualification_18
+tree,4,73,nom__Father's qualification_19
+tree,4,74,nom__Father's qualification_20
+tree,4,75,nom__Father's qualification_22
+tree,4,76,nom__Father's qualification_26
+tree,4,77,nom__Father's qualification_29
+tree,4,78,nom__Father's qualification_30
+tree,4,79,nom__Father's qualification_34
+tree,4,80,nom__Father's qualification_35
+tree,4,81,nom__Father's qualification_36
+tree,4,82,nom__Father's qualification_37
+tree,4,83,nom__Father's qualification_38
+tree,4,84,nom__Father's qualification_39
+tree,4,85,nom__Father's qualification_40
+tree,4,86,nom__Father's qualification_41
+tree,4,87,nom__Father's qualification_43
+tree,4,88,nom__Father's qualification_44
+tree,4,89,nom__Mother's occupation_0
+tree,4,90,nom__Mother's occupation_1
+tree,4,91,nom__Mother's occupation_2
+tree,4,92,nom__Mother's occupation_3
+tree,4,93,nom__Mother's occupation_4
+tree,4,94,nom__Mother's occupation_5
+tree,4,95,nom__Mother's occupation_6
+tree,4,96,nom__Mother's occupation_7
+tree,4,97,nom__Mother's occupation_8
+tree,4,98,nom__Mother's occupation_9
+tree,4,99,nom__Mother's occupation_10
+tree,4,100,nom__Mother's occupation_90
+tree,4,101,nom__Mother's occupation_99
+tree,4,102,nom__Mother's occupation_123
+tree,4,103,nom__Mother's occupation_131
+tree,4,104,nom__Mother's occupation_132
+tree,4,105,nom__Mother's occupation_134
+tree,4,106,nom__Mother's occupation_141
+tree,4,107,nom__Mother's occupation_143
+tree,4,108,nom__Mother's occupation_144
+tree,4,109,nom__Mother's occupation_151
+tree,4,110,nom__Mother's occupation_152
+tree,4,111,nom__Mother's occupation_175
+tree,4,112,nom__Mother's occupation_191
+tree,4,113,nom__Mother's occupation_192
+tree,4,114,nom__Mother's occupation_193
+tree,4,115,nom__Mother's occupation_194
+tree,4,116,nom__Father's occupation_0
+tree,4,117,nom__Father's occupation_1
+tree,4,118,nom__Father's occupation_2
+tree,4,119,nom__Father's occupation_3
+tree,4,120,nom__Father's occupation_4
+tree,4,121,nom__Father's occupation_5
+tree,4,122,nom__Father's occupation_6
+tree,4,123,nom__Father's occupation_7
+tree,4,124,nom__Father's occupation_8
+tree,4,125,nom__Father's occupation_9
+tree,4,126,nom__Father's occupation_10
+tree,4,127,nom__Father's occupation_90
+tree,4,128,nom__Father's occupation_99
+tree,4,129,nom__Father's occupation_101
+tree,4,130,nom__Father's occupation_102
+tree,4,131,nom__Father's occupation_103
+tree,4,132,nom__Father's occupation_121
+tree,4,133,nom__Father's occupation_123
+tree,4,134,nom__Father's occupation_131
+tree,4,135,nom__Father's occupation_132
+tree,4,136,nom__Father's occupation_135
+tree,4,137,nom__Father's occupation_141
+tree,4,138,nom__Father's occupation_144
+tree,4,139,nom__Father's occupation_152
+tree,4,140,nom__Father's occupation_161
+tree,4,141,nom__Father's occupation_163
+tree,4,142,nom__Father's occupation_171
+tree,4,143,nom__Father's occupation_174
+tree,4,144,nom__Father's occupation_175
+tree,4,145,nom__Father's occupation_181
+tree,4,146,nom__Father's occupation_182
+tree,4,147,nom__Father's occupation_183
+tree,4,148,nom__Father's occupation_192
+tree,4,149,nom__Father's occupation_193
+tree,4,150,nom__Father's occupation_195
+tree,4,151,nom__Application mode_1
+tree,4,152,nom__Application mode_2
+tree,4,153,nom__Application mode_5
+tree,4,154,nom__Application mode_7
+tree,4,155,nom__Application mode_10
+tree,4,156,nom__Application mode_15
+tree,4,157,nom__Application mode_16
+tree,4,158,nom__Application mode_17
+tree,4,159,nom__Application mode_18
+tree,4,160,nom__Application mode_26
+tree,4,161,nom__Application mode_27
+tree,4,162,nom__Application mode_39
+tree,4,163,nom__Application mode_42
+tree,4,164,nom__Application mode_43
+tree,4,165,nom__Application mode_44
+tree,4,166,nom__Application mode_51
+tree,4,167,nom__Application mode_53
+tree,4,168,nom__Course_33
+tree,4,169,nom__Course_171
+tree,4,170,nom__Course_8014
+tree,4,171,nom__Course_9003
+tree,4,172,nom__Course_9070
+tree,4,173,nom__Course_9085
+tree,4,174,nom__Course_9119
+tree,4,175,nom__Course_9130
+tree,4,176,nom__Course_9147
+tree,4,177,nom__Course_9238
+tree,4,178,nom__Course_9254
+tree,4,179,nom__Course_9500
+tree,4,180,nom__Course_9556
+tree,4,181,nom__Course_9670
+tree,4,182,nom__Course_9773
+tree,4,183,nom__Course_9853
+tree,4,184,nom__Course_9991
+tree,4,185,nom__Previous qualification_1
+tree,4,186,nom__Previous qualification_2
+tree,4,187,nom__Previous qualification_3
+tree,4,188,nom__Previous qualification_4
+tree,4,189,nom__Previous qualification_6
+tree,4,190,nom__Previous qualification_9
+tree,4,191,nom__Previous qualification_12
+tree,4,192,nom__Previous qualification_14
+tree,4,193,nom__Previous qualification_15
+tree,4,194,nom__Previous qualification_19
+tree,4,195,nom__Previous qualification_38
+tree,4,196,nom__Previous qualification_39
+tree,4,197,nom__Previous qualification_40
+tree,4,198,nom__Previous qualification_42
+tree,4,199,nom__Previous qualification_43
+tree,4,200,bin__Displaced
+tree,4,201,bin__Gender
+tree,4,202,bin__International
+tree,4,203,bin__Educational special needs
+tree,4,204,bin__Daytime/evening attendance
+gnb,0,0,num__Age at enrollment
+gnb,0,1,num__Application order
+gnb,0,2,num__Previous qualification (grade)
+gnb,0,3,num__Admission grade
+gnb,0,4,num__Curricular units 1st sem (credited)
+gnb,0,5,num__Curricular units 1st sem (enrolled)
+gnb,0,6,num__Curricular units 1st sem (evaluations)
+gnb,0,7,num__Curricular units 1st sem (approved)
+gnb,0,8,num__Curricular units 1st sem (grade)
+gnb,0,9,num__Curricular units 1st sem (without evaluations)
+gnb,1,0,num__Age at enrollment
+gnb,1,1,num__Application order
+gnb,1,2,num__Previous qualification (grade)
+gnb,1,3,num__Admission grade
+gnb,1,4,num__Curricular units 1st sem (credited)
+gnb,1,5,num__Curricular units 1st sem (enrolled)
+gnb,1,6,num__Curricular units 1st sem (evaluations)
+gnb,1,7,num__Curricular units 1st sem (approved)
+gnb,1,8,num__Curricular units 1st sem (grade)
+gnb,1,9,num__Curricular units 1st sem (without evaluations)
+gnb,2,0,num__Age at enrollment
+gnb,2,1,num__Application order
+gnb,2,2,num__Previous qualification (grade)
+gnb,2,3,num__Admission grade
+gnb,2,4,num__Curricular units 1st sem (credited)
+gnb,2,5,num__Curricular units 1st sem (enrolled)
+gnb,2,6,num__Curricular units 1st sem (evaluations)
+gnb,2,7,num__Curricular units 1st sem (approved)
+gnb,2,8,num__Curricular units 1st sem (grade)
+gnb,2,9,num__Curricular units 1st sem (without evaluations)
+gnb,3,0,num__Age at enrollment
+gnb,3,1,num__Application order
+gnb,3,2,num__Previous qualification (grade)
+gnb,3,3,num__Admission grade
+gnb,3,4,num__Curricular units 1st sem (credited)
+gnb,3,5,num__Curricular units 1st sem (enrolled)
+gnb,3,6,num__Curricular units 1st sem (evaluations)
+gnb,3,7,num__Curricular units 1st sem (approved)
+gnb,3,8,num__Curricular units 1st sem (grade)
+gnb,3,9,num__Curricular units 1st sem (without evaluations)
+gnb,4,0,num__Age at enrollment
+gnb,4,1,num__Application order
+gnb,4,2,num__Previous qualification (grade)
+gnb,4,3,num__Admission grade
+gnb,4,4,num__Curricular units 1st sem (credited)
+gnb,4,5,num__Curricular units 1st sem (enrolled)
+gnb,4,6,num__Curricular units 1st sem (evaluations)
+gnb,4,7,num__Curricular units 1st sem (approved)
+gnb,4,8,num__Curricular units 1st sem (grade)
+gnb,4,9,num__Curricular units 1st sem (without evaluations)

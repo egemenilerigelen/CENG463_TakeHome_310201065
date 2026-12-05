@@ -1,0 +1,13 @@
+mode,synthetic,model,phase,category,message
+final,False,ols,predict,RuntimeWarning,divide by zero encountered in matmul
+final,False,ols,predict,RuntimeWarning,overflow encountered in matmul
+final,False,ols,predict,RuntimeWarning,invalid value encountered in matmul
+final,False,ridge,fit,RuntimeWarning,divide by zero encountered in matmul
+final,False,ridge,fit,RuntimeWarning,overflow encountered in matmul
+final,False,ridge,fit,RuntimeWarning,invalid value encountered in matmul
+final,False,ridge,predict,RuntimeWarning,divide by zero encountered in matmul
+final,False,ridge,predict,RuntimeWarning,overflow encountered in matmul
+final,False,ridge,predict,RuntimeWarning,invalid value encountered in matmul
+final,False,lasso,predict,RuntimeWarning,divide by zero encountered in matmul
+final,False,lasso,predict,RuntimeWarning,overflow encountered in matmul
+final,False,lasso,predict,RuntimeWarning,invalid value encountered in matmul

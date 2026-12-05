@@ -1,0 +1,109 @@
+{
+  "question": "Q4(d) AdaBoost and Gradient Boosting n_estimators x learning_rate on the 5 saved train folds",
+  "frozen": true,
+  "command": "python scripts/q4d_boosting.py",
+  "grid": {
+    "n_estimators": [
+      25,
+      50,
+      100,
+      200
+    ],
+    "learning_rate": [
+      0.025,
+      0.1,
+      0.5,
+      1.0
+    ],
+    "fixed": {
+      "adaboost": "AdaBoostClassifier(random_state=463) defaults: depth-1 stump, algorithm='deprecated' (= SAMME in sklearn 1.6)",
+      "gradient_boosting": "GradientBoostingClassifier(random_state=463) defaults: loss='log_loss', max_depth=3, subsample=1.0, n_iter_no_change=None",
+      "sample_weight": null
+    }
+  },
+  "n_candidates": 32,
+  "n_fits": 160,
+  "rows_used": "train split only (2,654 rows parsed from the raw archive), 5 saved folds; validation and final-test inputs/labels not parsed",
+  "selection_rule": "per family: highest mean CV Macro-F1; within 1e-12 of the best: fewer n_estimators, then smaller learning_rate",
+  "selected": {
+    "adaboost": {
+      "candidate_id": "ada_n200_lr1",
+      "n_estimators": 200,
+      "learning_rate": 1.0,
+      "cv_macro_f1_mean": 0.5731605318282512,
+      "cv_macro_f1_sd": 0.02767348560751214,
+      "cv_accuracy_mean": 0.6974295561951462,
+      "cv_accuracy_sd": 0.014363433807022511,
+      "fit_macro_f1_mean": 0.5863537377948103,
+      "stages_realized_mean": 200.0,
+      "total_trees_mean": 200.0,
+      "folds_early_stopped": 0,
+      "tied_candidates": [
+        "ada_n200_lr1"
+      ],
+      "gap_to_next_best": 0.003794766112476977
+    },
+    "gradient_boosting": {
+      "candidate_id": "gb_n200_lr0.1",
+      "n_estimators": 200,
+      "learning_rate": 0.1,
+      "cv_macro_f1_mean": 0.6311791801533044,
+      "cv_macro_f1_sd": 0.022296462400096972,
+      "cv_accuracy_mean": 0.7215470987456916,
+      "cv_accuracy_sd": 0.013680398943255807,
+      "fit_macro_f1_mean": 0.8147428455146379,
+      "stages_realized_mean": 200.0,
+      "total_trees_mean": 600.0,
+      "folds_early_stopped": 0,
+      "tied_candidates": [
+        "gb_n200_lr0.1"
+      ],
+      "gap_to_next_best": 0.00633752330204862
+    }
+  },
+  "q4a_default": {
+    "adaboost": {
+      "candidate_id": "ada_n50_lr1",
+      "n_estimators": 50,
+      "learning_rate": 1.0,
+      "cv_macro_f1_mean": 0.5580540897770042,
+      "cv_macro_f1_sd": 0.030894847633937166,
+      "cv_accuracy_mean": 0.6944163735209465,
+      "cv_accuracy_sd": 0.015903199638092013,
+      "fit_macro_f1_mean": 0.5628556178516998,
+      "stages_realized_mean": 50.0,
+      "total_trees_mean": 50.0,
+      "folds_early_stopped": 0
+    },
+    "gradient_boosting": {
+      "candidate_id": "gb_n100_lr0.1",
+      "n_estimators": 100,
+      "learning_rate": 0.1,
+      "cv_macro_f1_mean": 0.6248416568512558,
+      "cv_macro_f1_sd": 0.02842981729424673,
+      "cv_accuracy_mean": 0.7223011050705326,
+      "cv_accuracy_sd": 0.01899886437125345,
+      "fit_macro_f1_mean": 0.7439755889602883,
+      "stages_realized_mean": 100.0,
+      "total_trees_mean": 300.0,
+      "folds_early_stopped": 0
+    }
+  },
+  "adaboost_early_stopped_fits": 0,
+  "n_checks": 21,
+  "n_failed": 0,
+  "inputs_sha256": {
+    "raw_zip": "e90e55fd65ec462ae283ebeb2cca409319e3460ed898d8754f62fb35cc83a65d",
+    "student_splits.csv": "b6333eae2973a0357b610db97cc4ba7a1f6fb415e714694150e005ece4e38032",
+    "q4a_oof_predictions.csv": "64679e08169173f0eefb3bd223c544e89007f0cf28ae14effcaa9d74830b88e4",
+    "q4a_fold_scores.csv": "ed4122c06c4e645525ea3629d60d065b48bfdc927ce59fb9ef838ed16ee27cae"
+  },
+  "environment": {
+    "python": "3.9.6",
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "sklearn": "1.6.1",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "matplotlib": "3.9.4"
+  }
+}

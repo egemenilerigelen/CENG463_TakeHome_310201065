@@ -1,0 +1,36 @@
+{
+  "n_rows": 1030,
+  "n_columns": 9,
+  "total_missing_cells": 0,
+  "zeros_are_absent_components": {
+    "slag": 466,
+    "fly_ash": 566,
+    "superplasticizer": 379
+  },
+  "exact_full_row_duplicates_extra_copies": 25,
+  "rows_involved_in_exact_duplicates": 36,
+  "same_mix_same_age_extra_copies": 34,
+  "same_mix_same_age_cells": 19,
+  "same_mix_same_age_cells_with_different_strength": 9,
+  "max_strength_range_within_mix_age_cell_mpa": 32.998,
+  "n_mix_groups": 428,
+  "group_size": {
+    "min": 1,
+    "median": 1.0,
+    "mean": 2.407,
+    "max": 20
+  },
+  "singleton_groups": 246,
+  "rows_in_groups_ge_5": 526,
+  "n_distinct_ages": 14,
+  "near_duplicate_tolerance_kg_m3": 1.0,
+  "n_near_duplicate_mix_pairs": 117,
+  "n_split_groups": 315,
+  "split_groups_merging_multiple_mixes": 109,
+  "split_group_size": {
+    "min": 1,
+    "median": 2.0,
+    "max": 20
+  },
+  "cross_mix_pairs_same_age_strength_within_0.01mpa": 92
+}

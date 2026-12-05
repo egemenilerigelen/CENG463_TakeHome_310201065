@@ -1,0 +1,28 @@
+check,pass,detail
+"inputs == FEATURES_MAIN (24), no 2nd-semester/ambiguous/id/label field",True,
+"train split has 2,654 rows",True,2654
+fold 0: identical fit/eval row_ids for all 4 models; disjoint; train split only,True,fit=2123 eval=531
+fold 1: identical fit/eval row_ids for all 4 models; disjoint; train split only,True,fit=2123 eval=531
+fold 2: identical fit/eval row_ids for all 4 models; disjoint; train split only,True,fit=2123 eval=531
+fold 3: identical fit/eval row_ids for all 4 models; disjoint; train split only,True,fit=2123 eval=531
+fold 4: identical fit/eval row_ids for all 4 models; disjoint; train split only,True,fit=2124 eval=530
+class order == CLASS_ORDER for every fitted model,True,
+LR/k-NN: scaler fitted on exactly the fit rows,True,
+all preprocessing imputers: medians equal fit-row medians,True,
+dummy/GNB/k-NN: estimator saw exactly the fit rows,True,
+LR and k-NN use all 24 FEATURES_MAIN raw inputs,True,
+GNB uses exactly the 9 numeric + 1 ordinal inputs (numeric block only),True,"['Age at enrollment', 'Application order', 'Previous qualification (grade)', 'Admission grade', 'Curricular units 1st sem (credited)', 'Curricular units 1st sem (enrolled)', 'Curricular units 1st sem (evaluations)', 'Curricular units 1st sem (approved)', 'Curricular units 1st sem (grade)', 'Curricular units 1st sem (without evaluations)']"
+GNB var_smoothing == 1e-9,True,
+"k-NN effective metric is Euclidean, k=5, uniform",True,
+LR: no convergence warning,True,max n_iter=102.0 / 2000
+LR: predictions match BLAS-free einsum decision values,True,
+k-NN: predictions match an independent broadcasting implementation (any mismatch only on k-th/(k+1)-th distance ties),True,"{""n_rows"": 2654, ""n_mismatch"": 0, ""n_mismatch_without_tie"": 0, ""n_tie_rows"": 0}"
+dummy: every prediction equals the majority class of its fold's fit labels,True,
+"majority_dummy: every one of the 2,654 train rows predicted exactly once out-of-fold",True,2654
+"logreg: every one of the 2,654 train rows predicted exactly once out-of-fold",True,2654
+"gnb: every one of the 2,654 train rows predicted exactly once out-of-fold",True,2654
+"knn: every one of the 2,654 train rows predicted exactly once out-of-fold",True,2654
+"wide OOF table: 2,654 rows, no missing prediction",True,
+"Q1(d) OOF file covers the same 2,654 row_ids with the same fold and y_true",True,"unmatched=0, fold differences=0"
+logreg predictions identical to Q1(d) pred_VALID by row_id,True,mismatches=0
+fold metrics reproduce from the saved OOF predictions,True,

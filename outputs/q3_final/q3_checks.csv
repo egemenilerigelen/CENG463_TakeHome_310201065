@@ -1,0 +1,26 @@
+check,pass,detail
+"preflight: freeze/source/archive/membership hashes, metadata-only 824/206 plan",True,fit=824 eval=206
+five frozen regressors in order; train-CV leader is the selected depth-12 tree,True,
+manifest settings and CV RMSEs equal the hash-verified Q3(b-d) selection outputs,True,
+Lasso solver settings in the factory equal the manifest,True,
+"fit/evaluation row IDs, mix_groups and split_groups disjoint; sizes as planned",True,fit=824 evaluate=206
+"input row IDs equal membership IDs; eight inputs plus target, all finite",True,
+evaluation target varies (R^2 defined),True,sd=16.3903 MPa
+dummy_mean: built estimator matches the frozen class and parameters,True,
+dummy_mean: one finite prediction per evaluation row,True,
+ols: built estimator matches the frozen class and parameters,True,
+ols: one finite prediction per evaluation row,True,
+"ols: scaler learned from the fit rows only (count, mean, variance)",True,
+ridge: built estimator matches the frozen class and parameters,True,
+ridge: one finite prediction per evaluation row,True,
+"ridge: scaler learned from the fit rows only (count, mean, variance)",True,
+lasso: built estimator matches the frozen class and parameters,True,
+lasso: one finite prediction per evaluation row,True,
+"lasso: scaler learned from the fit rows only (count, mean, variance)",True,
+tree: built estimator matches the frozen class and parameters,True,
+tree: one finite prediction per evaluation row,True,
+prediction CSV contract is %.17g / round_trip,True,
+written predictions read back (round_trip) identical to memory,True,
+each of the five candidates covers the same evaluation IDs exactly once,True,
+metrics recomputed from the written file equal the in-memory metrics,True,
+MAE/RMSE/R^2 finite for every candidate,True,

@@ -1,0 +1,3 @@
+scope,condition,candidate_id,risk_classes,n_true_risk,n_true_graduate,captured_risk,missed_risk,risk_recall,false_alerts,false_alert_rate_graduate,total_alerts,alert_precision
+pooled_oof_2654,cw_None,lr_C1_cwNone,Dropout+Enrolled,1329,1325,936,393,0.7042889390519187,151,0.11396226415094339,1087,0.8610855565777369
+pooled_oof_2654,cw_balanced,lr_C1_cwbalanced,Dropout+Enrolled,1329,1325,1076,253,0.8096313017306245,304,0.22943396226415094,1380,0.7797101449275362

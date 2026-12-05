@@ -1,0 +1,96 @@
+candidate_id,check,pass,source,detail
+,q5a manifest: the seven finalists,True,outputs/q5a/q5a_candidate_manifest.json,"['adaboost', 'decision_tree', 'gnb', 'gradient_boosting', 'knn', 'logreg', 'random_forest']"
+lr_C0.1_cwbalanced,q5a manifest: selection file SHA-256 unchanged,True,outputs/q2b/q2b_selected.json,58f3a2a5b2c81e55
+gnb_vs1e-03_raw,q5a manifest: selection file SHA-256 unchanged,True,outputs/q2b/q2b_selected.json,58f3a2a5b2c81e55
+knn_k9_uniform_b0.5,q5a manifest: selection file SHA-256 unchanged,True,outputs/q2b/q2b_selected.json,58f3a2a5b2c81e55
+dt_gini_d12_leaf15_ccp0.0005,q5a manifest: selection file SHA-256 unchanged,True,outputs/q4b/q4b_selection.json,d0c57bc4e15188ee
+rf_n100_d12_mf1.0,q5a manifest: selection file SHA-256 unchanged,True,outputs/q4c/q4c_selection_frozen.json,efd50df49942f9fb
+ada_n200_lr1,q5a manifest: selection file SHA-256 unchanged,True,outputs/q4d/q4d_selection_frozen.json,7a8a13db9b93f4eb
+gb_n200_lr0.1,q5a manifest: selection file SHA-256 unchanged,True,outputs/q4d/q4d_selection_frozen.json,7a8a13db9b93f4eb
+membership,membership: header,True,outputs/splits/student_splits.csv,"row_id,split,cv_fold,Target"
+membership,membership: row_id unique,True,outputs/splits/student_splits.csv,0
+membership,"membership: 2,654 train / 885 validation, disjoint from each other and from test",True,outputs/splits/student_splits.csv,train=2654 val=885 test=885
+,"raw parse: train/val frames = membership ids, columns = 24 inputs + Target, no test row",True,data/raw/uci697_student_dropout.zip,train=2654 val=885
+membership,raw labels == membership labels on train and validation lines,True,outputs/splits/student_splits.csv,
+,model inputs: 24 allowed fields (enrolment + 1st semester); SEM1 block = 6 fields,True,,24
+,clean train and validation inputs contain no NaN,True,,
+,mask order: permutation of the 885 validation ids,True,,885
+,"mask 0%: 0 students, contains previous level",True,,n=0 frac=0.0000
+,"mask 10%: 89 students, contains previous level",True,,n=89 frac=0.1006
+,"mask 25%: 221 students, contains previous level",True,,n=221 frac=0.2497
+,"mask 50%: 443 students, contains previous level",True,,n=443 frac=0.5006
+,"mask 0%: exactly 6 x 0 changed cells, all TIER_SEM1 of masked rows, other 18 inputs intact",True,,0
+,"mask 10%: exactly 6 x 89 changed cells, all TIER_SEM1 of masked rows, other 18 inputs intact",True,,534
+,"mask 25%: exactly 6 x 221 changed cells, all TIER_SEM1 of masked rows, other 18 inputs intact",True,,1326
+,"mask 50%: exactly 6 x 443 changed cells, all TIER_SEM1 of masked rows, other 18 inputs intact",True,,2658
+lr_C0.1_cwbalanced,"fit: 2,654 train rows only, 24 inputs, preprocessing learned from train rows",True,,prep_from_train=True
+lr_C0.1_cwbalanced,level 0%: predict == argmax of aligned predict_proba,True,,
+lr_C0.1_cwbalanced,level 10%: predict == argmax of aligned predict_proba,True,,
+lr_C0.1_cwbalanced,level 25%: predict == argmax of aligned predict_proba,True,,
+lr_C0.1_cwbalanced,level 50%: predict == argmax of aligned predict_proba,True,,
+gnb_vs1e-03_raw,"fit: 2,654 train rows only, 24 inputs, preprocessing learned from train rows",True,,prep_from_train=True
+gnb_vs1e-03_raw,level 0%: predict == argmax of aligned predict_proba,True,,
+gnb_vs1e-03_raw,level 10%: predict == argmax of aligned predict_proba,True,,
+gnb_vs1e-03_raw,level 25%: predict == argmax of aligned predict_proba,True,,
+gnb_vs1e-03_raw,level 50%: predict == argmax of aligned predict_proba,True,,
+knn_k9_uniform_b0.5,"fit: 2,654 train rows only, 24 inputs, preprocessing learned from train rows",True,,prep_from_train=True
+knn_k9_uniform_b0.5,level 0%: predict == argmax of aligned predict_proba,True,,
+knn_k9_uniform_b0.5,level 10%: predict == argmax of aligned predict_proba,True,,
+knn_k9_uniform_b0.5,level 25%: predict == argmax of aligned predict_proba,True,,
+knn_k9_uniform_b0.5,level 50%: predict == argmax of aligned predict_proba,True,,
+dt_gini_d12_leaf15_ccp0.0005,"fit: 2,654 train rows only, 24 inputs, preprocessing learned from train rows",True,,prep_from_train=True
+dt_gini_d12_leaf15_ccp0.0005,level 0%: predict == argmax of aligned predict_proba,True,,
+dt_gini_d12_leaf15_ccp0.0005,level 10%: predict == argmax of aligned predict_proba,True,,
+dt_gini_d12_leaf15_ccp0.0005,level 25%: predict == argmax of aligned predict_proba,True,,
+dt_gini_d12_leaf15_ccp0.0005,level 50%: predict == argmax of aligned predict_proba,True,,
+rf_n100_d12_mf1.0,"fit: 2,654 train rows only, 24 inputs, preprocessing learned from train rows",True,,prep_from_train=True
+rf_n100_d12_mf1.0,level 0%: predict == argmax of aligned predict_proba,True,,
+rf_n100_d12_mf1.0,level 10%: predict == argmax of aligned predict_proba,True,,
+rf_n100_d12_mf1.0,level 25%: predict == argmax of aligned predict_proba,True,,
+rf_n100_d12_mf1.0,level 50%: predict == argmax of aligned predict_proba,True,,
+ada_n200_lr1,"fit: 2,654 train rows only, 24 inputs, preprocessing learned from train rows",True,,prep_from_train=True
+ada_n200_lr1,level 0%: predict == argmax of aligned predict_proba,True,,
+ada_n200_lr1,level 10%: predict == argmax of aligned predict_proba,True,,
+ada_n200_lr1,level 25%: predict == argmax of aligned predict_proba,True,,
+ada_n200_lr1,level 50%: predict == argmax of aligned predict_proba,True,,
+gb_n200_lr0.1,"fit: 2,654 train rows only, 24 inputs, preprocessing learned from train rows",True,,prep_from_train=True
+gb_n200_lr0.1,level 0%: predict == argmax of aligned predict_proba,True,,
+gb_n200_lr0.1,level 10%: predict == argmax of aligned predict_proba,True,,
+gb_n200_lr0.1,level 25%: predict == argmax of aligned predict_proba,True,,
+gb_n200_lr0.1,level 50%: predict == argmax of aligned predict_proba,True,,
+lr_C0.1_cwbalanced,level 0: same 885 row_ids and y_true as saved validation predictions,True,outputs/q4e/q4e_validation_predictions.csv,n=885
+lr_C0.1_cwbalanced,level 0: class predictions identical to saved validation predictions,True,outputs/q4e/q4e_validation_predictions.csv,mismatches=0
+gnb_vs1e-03_raw,level 0: same 885 row_ids and y_true as saved validation predictions,True,outputs/q2c/q2c_predictions_gnb.csv,n=885
+gnb_vs1e-03_raw,level 0: class predictions identical to saved validation predictions,True,outputs/q2c/q2c_predictions_gnb.csv,mismatches=0
+knn_k9_uniform_b0.5,level 0: same 885 row_ids and y_true as saved validation predictions,True,outputs/q2c/q2c_predictions_knn.csv,n=885
+knn_k9_uniform_b0.5,level 0: class predictions identical to saved validation predictions,True,outputs/q2c/q2c_predictions_knn.csv,mismatches=0
+dt_gini_d12_leaf15_ccp0.0005,level 0: same 885 row_ids and y_true as saved validation predictions,True,outputs/q4e/q4e_validation_predictions.csv,n=885
+dt_gini_d12_leaf15_ccp0.0005,level 0: class predictions identical to saved validation predictions,True,outputs/q4e/q4e_validation_predictions.csv,mismatches=0
+rf_n100_d12_mf1.0,level 0: same 885 row_ids and y_true as saved validation predictions,True,outputs/q4e/q4e_validation_predictions.csv,n=885
+rf_n100_d12_mf1.0,level 0: class predictions identical to saved validation predictions,True,outputs/q4e/q4e_validation_predictions.csv,mismatches=0
+ada_n200_lr1,level 0: same 885 row_ids and y_true as saved validation predictions,True,outputs/q4e/q4e_validation_predictions.csv,n=885
+ada_n200_lr1,level 0: class predictions identical to saved validation predictions,True,outputs/q4e/q4e_validation_predictions.csv,mismatches=0
+gb_n200_lr0.1,level 0: same 885 row_ids and y_true as saved validation predictions,True,outputs/q4e/q4e_validation_predictions.csv,n=885
+gb_n200_lr0.1,level 0: class predictions identical to saved validation predictions,True,outputs/q4e/q4e_validation_predictions.csv,mismatches=0
+lr_C0.1_cwbalanced,level 10%: predictions of the 796 unmasked students equal level 0,True,,0
+lr_C0.1_cwbalanced,level 25%: predictions of the 664 unmasked students equal level 0,True,,0
+lr_C0.1_cwbalanced,level 50%: predictions of the 442 unmasked students equal level 0,True,,0
+gnb_vs1e-03_raw,level 10%: predictions of the 796 unmasked students equal level 0,True,,0
+gnb_vs1e-03_raw,level 25%: predictions of the 664 unmasked students equal level 0,True,,0
+gnb_vs1e-03_raw,level 50%: predictions of the 442 unmasked students equal level 0,True,,0
+knn_k9_uniform_b0.5,level 10%: predictions of the 796 unmasked students equal level 0,True,,0
+knn_k9_uniform_b0.5,level 25%: predictions of the 664 unmasked students equal level 0,True,,0
+knn_k9_uniform_b0.5,level 50%: predictions of the 442 unmasked students equal level 0,True,,0
+dt_gini_d12_leaf15_ccp0.0005,level 10%: predictions of the 796 unmasked students equal level 0,True,,0
+dt_gini_d12_leaf15_ccp0.0005,level 25%: predictions of the 664 unmasked students equal level 0,True,,0
+dt_gini_d12_leaf15_ccp0.0005,level 50%: predictions of the 442 unmasked students equal level 0,True,,0
+rf_n100_d12_mf1.0,level 10%: predictions of the 796 unmasked students equal level 0,True,,0
+rf_n100_d12_mf1.0,level 25%: predictions of the 664 unmasked students equal level 0,True,,0
+rf_n100_d12_mf1.0,level 50%: predictions of the 442 unmasked students equal level 0,True,,0
+ada_n200_lr1,level 10%: predictions of the 796 unmasked students equal level 0,True,,0
+ada_n200_lr1,level 25%: predictions of the 664 unmasked students equal level 0,True,,0
+ada_n200_lr1,level 50%: predictions of the 442 unmasked students equal level 0,True,,0
+gb_n200_lr0.1,level 10%: predictions of the 796 unmasked students equal level 0,True,,0
+gb_n200_lr0.1,level 25%: predictions of the 664 unmasked students equal level 0,True,,0
+gb_n200_lr0.1,level 50%: predictions of the 442 unmasked students equal level 0,True,,0
+,"score table: 7 models x 4 levels = 28 rows, 885 rows each",True,,28

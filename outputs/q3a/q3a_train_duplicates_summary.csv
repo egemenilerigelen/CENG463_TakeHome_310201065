@@ -1,0 +1,9 @@
+quantity,value
+"exact full-row duplicates (8 inputs + target), extra copies",15.0
+rows involved in exact full-row duplicates,21.0
+same mix (mix_group) and same age: cells with >1 record,6.0
+same mix and same age: extra records,16.0
+same mix and same age: cells with different strength (range > 1e-9 MPa),1.0
+same mix and same age: max strength range (MPa),32.998321360000006
+exact mix groups in train,258.0
+split groups in train,188.0

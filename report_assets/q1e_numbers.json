@@ -1,0 +1,96 @@
+{
+  "numbers": {
+    "n_rows": 4424,
+    "n_predictors": 36,
+    "types": [
+      9,
+      8,
+      1,
+      18
+    ],
+    "class_counts": {
+      "Dropout": 1421,
+      "Enrolled": 794,
+      "Graduate": 2209
+    },
+    "class_pct": {
+      "Dropout": 32.12,
+      "Enrolled": 17.95,
+      "Graduate": 49.93
+    },
+    "missing_cells": 0,
+    "undocumented_codes": 0,
+    "coded_missing_cells": 278,
+    "coded_missing_students": 148,
+    "dup_rows": 0,
+    "dup_vec_36": 0,
+    "dup_vec_24": 0,
+    "father_occ_codes": 46,
+    "father_occ_rare": 32,
+    "unseen_val": [
+      11,
+      13
+    ],
+    "unseen_test": [
+      16,
+      17
+    ],
+    "unseen_val_students": 12,
+    "unseen_test_students": 15,
+    "app_order_0": 1,
+    "app_order_9": 1,
+    "allzero_records": 180,
+    "allzero_course171": 180,
+    "course171_total": 215,
+    "grade0": 718,
+    "grade0_with_eval": 369,
+    "feature_tiers": [
+      18,
+      6,
+      6,
+      6
+    ],
+    "main_types": [
+      9,
+      5,
+      1,
+      9
+    ],
+    "split": [
+      2654,
+      885,
+      885
+    ],
+    "fold_eval": [
+      530,
+      531
+    ],
+    "fold_fit": [
+      2123,
+      2124
+    ],
+    "onehot_cols": [
+      193,
+      205
+    ],
+    "q1d_macro_f1": [
+      0.6116,
+      0.6637
+    ],
+    "seed": 463
+  },
+  "sources": {
+    "raw": "data/raw/uci697_student_dropout.zip (sha256 pinned in ceng463/config.py)",
+    "audit": [
+      "outputs/audit/student/audit_summary.json",
+      "outputs/audit/student/consistency_checks.csv"
+    ],
+    "splits": [
+      "outputs/splits/student_splits.csv",
+      "outputs/splits/student_class_counts_by_subset.csv",
+      "outputs/splits/student_unseen_categories.csv"
+    ],
+    "q1c": "outputs/preprocessing/q1c_fold_summary.csv",
+    "q1d": "outputs/q1d_leakage/q1d_summary.csv"
+  }
+}

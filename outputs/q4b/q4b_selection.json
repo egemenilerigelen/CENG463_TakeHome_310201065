@@ -1,0 +1,226 @@
+{
+  "question": "Q4(b) single decision tree grid on the 5 saved train folds",
+  "command": "python scripts/q4b_tree_tuning.py",
+  "grid": {
+    "criterion": [
+      "gini",
+      "entropy"
+    ],
+    "max_depth": [
+      2,
+      3,
+      5,
+      8,
+      12,
+      null
+    ],
+    "min_samples_leaf": [
+      1,
+      5,
+      15,
+      30
+    ],
+    "ccp_alpha": [
+      0.0,
+      0.0005,
+      0.002,
+      0.005
+    ],
+    "fixed": {
+      "class_weight": null,
+      "random_state": 463,
+      "other": "DecisionTreeClassifier defaults"
+    }
+  },
+  "n_candidates": 192,
+  "n_fits": 960,
+  "rows_used": "train split only (2,654 rows parsed from the raw archive), 5 saved folds; validation and final-test inputs/labels not read",
+  "selection_rule": "highest mean CV Macro-F1; within 1e-12 of the best: fewer mean leaves, smaller max_depth (None last), larger min_samples_leaf, larger ccp_alpha, then gini",
+  "selected": {
+    "candidate_id": "dt_gini_d12_leaf15_ccp0.0005",
+    "grid_order": 73,
+    "criterion": "gini",
+    "max_depth": 12,
+    "min_samples_leaf": 15,
+    "ccp_alpha": 0.0005,
+    "cv_macro_f1_mean": 0.585737421131432,
+    "cv_macro_f1_sd": 0.034771297589586414,
+    "cv_accuracy_mean": 0.6808506555804286,
+    "cv_accuracy_sd": 0.019689000337366206,
+    "fit_macro_f1_mean": 0.6803463593136451,
+    "leaves_mean": 66.0,
+    "depth_mean": 11.2
+  },
+  "n_within_tol_of_best": 2,
+  "tied_candidates": [
+    "dt_gini_d12_leaf15_ccp0.0005",
+    "dt_gini_dNone_leaf15_ccp0.0005"
+  ],
+  "gap_to_next_best": 0.001655777000635128,
+  "best_per_criterion": {
+    "gini": {
+      "candidate_id": "dt_gini_d12_leaf15_ccp0.0005",
+      "grid_order": 73,
+      "criterion": "gini",
+      "max_depth": 12,
+      "min_samples_leaf": 15,
+      "ccp_alpha": 0.0005,
+      "cv_macro_f1_mean": 0.585737421131432,
+      "cv_macro_f1_sd": 0.034771297589586414,
+      "cv_accuracy_mean": 0.6808506555804286,
+      "cv_accuracy_sd": 0.019689000337366206,
+      "fit_macro_f1_mean": 0.6803463593136451,
+      "leaves_mean": 66.0,
+      "depth_mean": 11.2
+    },
+    "entropy": {
+      "candidate_id": "dt_entropy_d12_leaf15_ccp0.0005",
+      "grid_order": 169,
+      "criterion": "entropy",
+      "max_depth": 12,
+      "min_samples_leaf": 15,
+      "ccp_alpha": 0.0005,
+      "cv_macro_f1_mean": 0.5755459695740475,
+      "cv_macro_f1_sd": 0.027146741100622714,
+      "cv_accuracy_mean": 0.6706818747112959,
+      "cv_accuracy_sd": 0.016266443602335062,
+      "fit_macro_f1_mean": 0.6736593914840332,
+      "leaves_mean": 94.8,
+      "depth_mean": 12.0
+    }
+  },
+  "baseline_q4a": {
+    "candidate_id": "dt_gini_dNone_leaf1_ccp0",
+    "grid_order": 80,
+    "criterion": "gini",
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "ccp_alpha": 0.0,
+    "cv_macro_f1_mean": 0.5629297429921882,
+    "cv_macro_f1_sd": 0.011098150614853313,
+    "cv_accuracy_mean": 0.6277347830721671,
+    "cv_accuracy_sd": 0.011059757801903356,
+    "fit_macro_f1_mean": 1.0,
+    "leaves_mean": 506.2,
+    "depth_mean": 27.6
+  },
+  "criterion_pairing": {
+    "n_pairs": 480,
+    "n_settings": 96,
+    "mean_diff_macro_f1_entropy_minus_gini": -0.00048425567202225344,
+    "median_diff_macro_f1": 0.0,
+    "pairs_entropy_higher": 182,
+    "pairs_equal": 93,
+    "pairs_gini_higher": 205,
+    "settings_mean_entropy_higher": 40,
+    "settings_mean_equal": 0,
+    "settings_mean_gini_higher": 56,
+    "by_max_depth": {
+      "2": {
+        "mean_diff": -0.005377080223454789,
+        "pairs_entropy_higher": 0.0,
+        "pairs_gini_higher": 32.0
+      },
+      "3": {
+        "mean_diff": -0.0259103227305161,
+        "pairs_entropy_higher": 8.0,
+        "pairs_gini_higher": 28.0
+      },
+      "5": {
+        "mean_diff": 0.011542178821636138,
+        "pairs_entropy_higher": 38.0,
+        "pairs_gini_higher": 41.0
+      },
+      "8": {
+        "mean_diff": 0.006502820528876407,
+        "pairs_entropy_higher": 47.0,
+        "pairs_gini_higher": 33.0
+      },
+      "12": {
+        "mean_diff": 0.005906382834579855,
+        "pairs_entropy_higher": 45.0,
+        "pairs_gini_higher": 35.0
+      },
+      "None": {
+        "mean_diff": 0.004430486736744971,
+        "pairs_entropy_higher": 44.0,
+        "pairs_gini_higher": 36.0
+      }
+    }
+  },
+  "explanation_tree": {
+    "criterion": "gini",
+    "max_depth": 3,
+    "min_samples_leaf": 5,
+    "ccp_alpha": 0.0,
+    "fit_rows": 2654,
+    "depth": 3,
+    "leaves": 8,
+    "train_fit_scores": {
+      "macro_f1": 0.5748298579272584,
+      "accuracy": 0.6887716654107008
+    },
+    "top_leaves": [
+      {
+        "leaf_rank": 1,
+        "leaf_node": 13,
+        "support": 916,
+        "support_share": 0.34513941220798794,
+        "n_Dropout": 69,
+        "n_Enrolled": 87,
+        "n_Graduate": 760,
+        "share_Dropout": 0.07532751091703056,
+        "share_Enrolled": 0.09497816593886463,
+        "share_Graduate": 0.8296943231441049,
+        "predicted": "Graduate",
+        "path": "Curricular units 1st sem (approved) >= 5 AND Curricular units 1st sem (approved) >= 6 AND Age at enrollment <= 22",
+        "path_simplified": "6 <= Curricular units 1st sem (approved) AND Age at enrollment <= 22"
+      },
+      {
+        "leaf_rank": 2,
+        "leaf_node": 4,
+        "support": 496,
+        "support_share": 0.186887716654107,
+        "n_Dropout": 423,
+        "n_Enrolled": 68,
+        "n_Graduate": 5,
+        "share_Dropout": 0.8528225806451613,
+        "share_Enrolled": 0.13709677419354838,
+        "share_Graduate": 0.010080645161290322,
+        "predicted": "Dropout",
+        "path": "Curricular units 1st sem (approved) <= 4 AND Curricular units 1st sem (approved) <= 2 AND Curricular units 1st sem (enrolled) >= 1",
+        "path_simplified": "Curricular units 1st sem (approved) <= 2 AND 1 <= Curricular units 1st sem (enrolled)"
+      },
+      {
+        "leaf_rank": 3,
+        "leaf_node": 14,
+        "support": 283,
+        "support_share": 0.10663149962321025,
+        "n_Dropout": 56,
+        "n_Enrolled": 47,
+        "n_Graduate": 180,
+        "share_Dropout": 0.1978798586572438,
+        "share_Enrolled": 0.16607773851590105,
+        "share_Graduate": 0.6360424028268551,
+        "predicted": "Graduate",
+        "path": "Curricular units 1st sem (approved) >= 5 AND Curricular units 1st sem (approved) >= 6 AND Age at enrollment >= 23",
+        "path_simplified": "6 <= Curricular units 1st sem (approved) AND 23 <= Age at enrollment"
+      }
+    ]
+  },
+  "n_checks": 20,
+  "n_failed": 0,
+  "inputs_sha256": {
+    "raw_zip": "e90e55fd65ec462ae283ebeb2cca409319e3460ed898d8754f62fb35cc83a65d",
+    "student_splits.csv": "b6333eae2973a0357b610db97cc4ba7a1f6fb415e714694150e005ece4e38032",
+    "q4a_oof_predictions.csv": "64679e08169173f0eefb3bd223c544e89007f0cf28ae14effcaa9d74830b88e4",
+    "q4a_fold_scores.csv": "ed4122c06c4e645525ea3629d60d065b48bfdc927ce59fb9ef838ed16ee27cae"
+  },
+  "environment": {
+    "python": "3.9.6",
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "sklearn": "1.6.1",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3"
+  }
+}

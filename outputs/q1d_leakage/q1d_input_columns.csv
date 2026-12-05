@@ -1,0 +1,271 @@
+condition,fold,position,raw_input_column,block,is_2nd_semester
+VALID,0,0,Marital status,nom,False
+VALID,0,1,Nacionality,nom,False
+VALID,0,2,Displaced,bin,False
+VALID,0,3,Gender,bin,False
+VALID,0,4,Age at enrollment,num,False
+VALID,0,5,International,bin,False
+VALID,0,6,Mother's qualification,nom,False
+VALID,0,7,Father's qualification,nom,False
+VALID,0,8,Mother's occupation,nom,False
+VALID,0,9,Father's occupation,nom,False
+VALID,0,10,Educational special needs,bin,False
+VALID,0,11,Application mode,nom,False
+VALID,0,12,Application order,num,False
+VALID,0,13,Course,nom,False
+VALID,0,14,Daytime/evening attendance,bin,False
+VALID,0,15,Previous qualification,nom,False
+VALID,0,16,Previous qualification (grade),num,False
+VALID,0,17,Admission grade,num,False
+VALID,0,18,Curricular units 1st sem (credited),num,False
+VALID,0,19,Curricular units 1st sem (enrolled),num,False
+VALID,0,20,Curricular units 1st sem (evaluations),num,False
+VALID,0,21,Curricular units 1st sem (approved),num,False
+VALID,0,22,Curricular units 1st sem (grade),num,False
+VALID,0,23,Curricular units 1st sem (without evaluations),num,False
+VALID,1,0,Marital status,nom,False
+VALID,1,1,Nacionality,nom,False
+VALID,1,2,Displaced,bin,False
+VALID,1,3,Gender,bin,False
+VALID,1,4,Age at enrollment,num,False
+VALID,1,5,International,bin,False
+VALID,1,6,Mother's qualification,nom,False
+VALID,1,7,Father's qualification,nom,False
+VALID,1,8,Mother's occupation,nom,False
+VALID,1,9,Father's occupation,nom,False
+VALID,1,10,Educational special needs,bin,False
+VALID,1,11,Application mode,nom,False
+VALID,1,12,Application order,num,False
+VALID,1,13,Course,nom,False
+VALID,1,14,Daytime/evening attendance,bin,False
+VALID,1,15,Previous qualification,nom,False
+VALID,1,16,Previous qualification (grade),num,False
+VALID,1,17,Admission grade,num,False
+VALID,1,18,Curricular units 1st sem (credited),num,False
+VALID,1,19,Curricular units 1st sem (enrolled),num,False
+VALID,1,20,Curricular units 1st sem (evaluations),num,False
+VALID,1,21,Curricular units 1st sem (approved),num,False
+VALID,1,22,Curricular units 1st sem (grade),num,False
+VALID,1,23,Curricular units 1st sem (without evaluations),num,False
+VALID,2,0,Marital status,nom,False
+VALID,2,1,Nacionality,nom,False
+VALID,2,2,Displaced,bin,False
+VALID,2,3,Gender,bin,False
+VALID,2,4,Age at enrollment,num,False
+VALID,2,5,International,bin,False
+VALID,2,6,Mother's qualification,nom,False
+VALID,2,7,Father's qualification,nom,False
+VALID,2,8,Mother's occupation,nom,False
+VALID,2,9,Father's occupation,nom,False
+VALID,2,10,Educational special needs,bin,False
+VALID,2,11,Application mode,nom,False
+VALID,2,12,Application order,num,False
+VALID,2,13,Course,nom,False
+VALID,2,14,Daytime/evening attendance,bin,False
+VALID,2,15,Previous qualification,nom,False
+VALID,2,16,Previous qualification (grade),num,False
+VALID,2,17,Admission grade,num,False
+VALID,2,18,Curricular units 1st sem (credited),num,False
+VALID,2,19,Curricular units 1st sem (enrolled),num,False
+VALID,2,20,Curricular units 1st sem (evaluations),num,False
+VALID,2,21,Curricular units 1st sem (approved),num,False
+VALID,2,22,Curricular units 1st sem (grade),num,False
+VALID,2,23,Curricular units 1st sem (without evaluations),num,False
+VALID,3,0,Marital status,nom,False
+VALID,3,1,Nacionality,nom,False
+VALID,3,2,Displaced,bin,False
+VALID,3,3,Gender,bin,False
+VALID,3,4,Age at enrollment,num,False
+VALID,3,5,International,bin,False
+VALID,3,6,Mother's qualification,nom,False
+VALID,3,7,Father's qualification,nom,False
+VALID,3,8,Mother's occupation,nom,False
+VALID,3,9,Father's occupation,nom,False
+VALID,3,10,Educational special needs,bin,False
+VALID,3,11,Application mode,nom,False
+VALID,3,12,Application order,num,False
+VALID,3,13,Course,nom,False
+VALID,3,14,Daytime/evening attendance,bin,False
+VALID,3,15,Previous qualification,nom,False
+VALID,3,16,Previous qualification (grade),num,False
+VALID,3,17,Admission grade,num,False
+VALID,3,18,Curricular units 1st sem (credited),num,False
+VALID,3,19,Curricular units 1st sem (enrolled),num,False
+VALID,3,20,Curricular units 1st sem (evaluations),num,False
+VALID,3,21,Curricular units 1st sem (approved),num,False
+VALID,3,22,Curricular units 1st sem (grade),num,False
+VALID,3,23,Curricular units 1st sem (without evaluations),num,False
+VALID,4,0,Marital status,nom,False
+VALID,4,1,Nacionality,nom,False
+VALID,4,2,Displaced,bin,False
+VALID,4,3,Gender,bin,False
+VALID,4,4,Age at enrollment,num,False
+VALID,4,5,International,bin,False
+VALID,4,6,Mother's qualification,nom,False
+VALID,4,7,Father's qualification,nom,False
+VALID,4,8,Mother's occupation,nom,False
+VALID,4,9,Father's occupation,nom,False
+VALID,4,10,Educational special needs,bin,False
+VALID,4,11,Application mode,nom,False
+VALID,4,12,Application order,num,False
+VALID,4,13,Course,nom,False
+VALID,4,14,Daytime/evening attendance,bin,False
+VALID,4,15,Previous qualification,nom,False
+VALID,4,16,Previous qualification (grade),num,False
+VALID,4,17,Admission grade,num,False
+VALID,4,18,Curricular units 1st sem (credited),num,False
+VALID,4,19,Curricular units 1st sem (enrolled),num,False
+VALID,4,20,Curricular units 1st sem (evaluations),num,False
+VALID,4,21,Curricular units 1st sem (approved),num,False
+VALID,4,22,Curricular units 1st sem (grade),num,False
+VALID,4,23,Curricular units 1st sem (without evaluations),num,False
+INVALID_SEM2,0,0,Marital status,nom,False
+INVALID_SEM2,0,1,Nacionality,nom,False
+INVALID_SEM2,0,2,Displaced,bin,False
+INVALID_SEM2,0,3,Gender,bin,False
+INVALID_SEM2,0,4,Age at enrollment,num,False
+INVALID_SEM2,0,5,International,bin,False
+INVALID_SEM2,0,6,Mother's qualification,nom,False
+INVALID_SEM2,0,7,Father's qualification,nom,False
+INVALID_SEM2,0,8,Mother's occupation,nom,False
+INVALID_SEM2,0,9,Father's occupation,nom,False
+INVALID_SEM2,0,10,Educational special needs,bin,False
+INVALID_SEM2,0,11,Application mode,nom,False
+INVALID_SEM2,0,12,Application order,num,False
+INVALID_SEM2,0,13,Course,nom,False
+INVALID_SEM2,0,14,Daytime/evening attendance,bin,False
+INVALID_SEM2,0,15,Previous qualification,nom,False
+INVALID_SEM2,0,16,Previous qualification (grade),num,False
+INVALID_SEM2,0,17,Admission grade,num,False
+INVALID_SEM2,0,18,Curricular units 1st sem (credited),num,False
+INVALID_SEM2,0,19,Curricular units 1st sem (enrolled),num,False
+INVALID_SEM2,0,20,Curricular units 1st sem (evaluations),num,False
+INVALID_SEM2,0,21,Curricular units 1st sem (approved),num,False
+INVALID_SEM2,0,22,Curricular units 1st sem (grade),num,False
+INVALID_SEM2,0,23,Curricular units 1st sem (without evaluations),num,False
+INVALID_SEM2,0,24,Curricular units 2nd sem (credited),num,True
+INVALID_SEM2,0,25,Curricular units 2nd sem (enrolled),num,True
+INVALID_SEM2,0,26,Curricular units 2nd sem (evaluations),num,True
+INVALID_SEM2,0,27,Curricular units 2nd sem (approved),num,True
+INVALID_SEM2,0,28,Curricular units 2nd sem (grade),num,True
+INVALID_SEM2,0,29,Curricular units 2nd sem (without evaluations),num,True
+INVALID_SEM2,1,0,Marital status,nom,False
+INVALID_SEM2,1,1,Nacionality,nom,False
+INVALID_SEM2,1,2,Displaced,bin,False
+INVALID_SEM2,1,3,Gender,bin,False
+INVALID_SEM2,1,4,Age at enrollment,num,False
+INVALID_SEM2,1,5,International,bin,False
+INVALID_SEM2,1,6,Mother's qualification,nom,False
+INVALID_SEM2,1,7,Father's qualification,nom,False
+INVALID_SEM2,1,8,Mother's occupation,nom,False
+INVALID_SEM2,1,9,Father's occupation,nom,False
+INVALID_SEM2,1,10,Educational special needs,bin,False
+INVALID_SEM2,1,11,Application mode,nom,False
+INVALID_SEM2,1,12,Application order,num,False
+INVALID_SEM2,1,13,Course,nom,False
+INVALID_SEM2,1,14,Daytime/evening attendance,bin,False
+INVALID_SEM2,1,15,Previous qualification,nom,False
+INVALID_SEM2,1,16,Previous qualification (grade),num,False
+INVALID_SEM2,1,17,Admission grade,num,False
+INVALID_SEM2,1,18,Curricular units 1st sem (credited),num,False
+INVALID_SEM2,1,19,Curricular units 1st sem (enrolled),num,False
+INVALID_SEM2,1,20,Curricular units 1st sem (evaluations),num,False
+INVALID_SEM2,1,21,Curricular units 1st sem (approved),num,False
+INVALID_SEM2,1,22,Curricular units 1st sem (grade),num,False
+INVALID_SEM2,1,23,Curricular units 1st sem (without evaluations),num,False
+INVALID_SEM2,1,24,Curricular units 2nd sem (credited),num,True
+INVALID_SEM2,1,25,Curricular units 2nd sem (enrolled),num,True
+INVALID_SEM2,1,26,Curricular units 2nd sem (evaluations),num,True
+INVALID_SEM2,1,27,Curricular units 2nd sem (approved),num,True
+INVALID_SEM2,1,28,Curricular units 2nd sem (grade),num,True
+INVALID_SEM2,1,29,Curricular units 2nd sem (without evaluations),num,True
+INVALID_SEM2,2,0,Marital status,nom,False
+INVALID_SEM2,2,1,Nacionality,nom,False
+INVALID_SEM2,2,2,Displaced,bin,False
+INVALID_SEM2,2,3,Gender,bin,False
+INVALID_SEM2,2,4,Age at enrollment,num,False
+INVALID_SEM2,2,5,International,bin,False
+INVALID_SEM2,2,6,Mother's qualification,nom,False
+INVALID_SEM2,2,7,Father's qualification,nom,False
+INVALID_SEM2,2,8,Mother's occupation,nom,False
+INVALID_SEM2,2,9,Father's occupation,nom,False
+INVALID_SEM2,2,10,Educational special needs,bin,False
+INVALID_SEM2,2,11,Application mode,nom,False
+INVALID_SEM2,2,12,Application order,num,False
+INVALID_SEM2,2,13,Course,nom,False
+INVALID_SEM2,2,14,Daytime/evening attendance,bin,False
+INVALID_SEM2,2,15,Previous qualification,nom,False
+INVALID_SEM2,2,16,Previous qualification (grade),num,False
+INVALID_SEM2,2,17,Admission grade,num,False
+INVALID_SEM2,2,18,Curricular units 1st sem (credited),num,False
+INVALID_SEM2,2,19,Curricular units 1st sem (enrolled),num,False
+INVALID_SEM2,2,20,Curricular units 1st sem (evaluations),num,False
+INVALID_SEM2,2,21,Curricular units 1st sem (approved),num,False
+INVALID_SEM2,2,22,Curricular units 1st sem (grade),num,False
+INVALID_SEM2,2,23,Curricular units 1st sem (without evaluations),num,False
+INVALID_SEM2,2,24,Curricular units 2nd sem (credited),num,True
+INVALID_SEM2,2,25,Curricular units 2nd sem (enrolled),num,True
+INVALID_SEM2,2,26,Curricular units 2nd sem (evaluations),num,True
+INVALID_SEM2,2,27,Curricular units 2nd sem (approved),num,True
+INVALID_SEM2,2,28,Curricular units 2nd sem (grade),num,True
+INVALID_SEM2,2,29,Curricular units 2nd sem (without evaluations),num,True
+INVALID_SEM2,3,0,Marital status,nom,False
+INVALID_SEM2,3,1,Nacionality,nom,False
+INVALID_SEM2,3,2,Displaced,bin,False
+INVALID_SEM2,3,3,Gender,bin,False
+INVALID_SEM2,3,4,Age at enrollment,num,False
+INVALID_SEM2,3,5,International,bin,False
+INVALID_SEM2,3,6,Mother's qualification,nom,False
+INVALID_SEM2,3,7,Father's qualification,nom,False
+INVALID_SEM2,3,8,Mother's occupation,nom,False
+INVALID_SEM2,3,9,Father's occupation,nom,False
+INVALID_SEM2,3,10,Educational special needs,bin,False
+INVALID_SEM2,3,11,Application mode,nom,False
+INVALID_SEM2,3,12,Application order,num,False
+INVALID_SEM2,3,13,Course,nom,False
+INVALID_SEM2,3,14,Daytime/evening attendance,bin,False
+INVALID_SEM2,3,15,Previous qualification,nom,False
+INVALID_SEM2,3,16,Previous qualification (grade),num,False
+INVALID_SEM2,3,17,Admission grade,num,False
+INVALID_SEM2,3,18,Curricular units 1st sem (credited),num,False
+INVALID_SEM2,3,19,Curricular units 1st sem (enrolled),num,False
+INVALID_SEM2,3,20,Curricular units 1st sem (evaluations),num,False
+INVALID_SEM2,3,21,Curricular units 1st sem (approved),num,False
+INVALID_SEM2,3,22,Curricular units 1st sem (grade),num,False
+INVALID_SEM2,3,23,Curricular units 1st sem (without evaluations),num,False
+INVALID_SEM2,3,24,Curricular units 2nd sem (credited),num,True
+INVALID_SEM2,3,25,Curricular units 2nd sem (enrolled),num,True
+INVALID_SEM2,3,26,Curricular units 2nd sem (evaluations),num,True
+INVALID_SEM2,3,27,Curricular units 2nd sem (approved),num,True
+INVALID_SEM2,3,28,Curricular units 2nd sem (grade),num,True
+INVALID_SEM2,3,29,Curricular units 2nd sem (without evaluations),num,True
+INVALID_SEM2,4,0,Marital status,nom,False
+INVALID_SEM2,4,1,Nacionality,nom,False
+INVALID_SEM2,4,2,Displaced,bin,False
+INVALID_SEM2,4,3,Gender,bin,False
+INVALID_SEM2,4,4,Age at enrollment,num,False
+INVALID_SEM2,4,5,International,bin,False
+INVALID_SEM2,4,6,Mother's qualification,nom,False
+INVALID_SEM2,4,7,Father's qualification,nom,False
+INVALID_SEM2,4,8,Mother's occupation,nom,False
+INVALID_SEM2,4,9,Father's occupation,nom,False
+INVALID_SEM2,4,10,Educational special needs,bin,False
+INVALID_SEM2,4,11,Application mode,nom,False
+INVALID_SEM2,4,12,Application order,num,False
+INVALID_SEM2,4,13,Course,nom,False
+INVALID_SEM2,4,14,Daytime/evening attendance,bin,False
+INVALID_SEM2,4,15,Previous qualification,nom,False
+INVALID_SEM2,4,16,Previous qualification (grade),num,False
+INVALID_SEM2,4,17,Admission grade,num,False
+INVALID_SEM2,4,18,Curricular units 1st sem (credited),num,False
+INVALID_SEM2,4,19,Curricular units 1st sem (enrolled),num,False
+INVALID_SEM2,4,20,Curricular units 1st sem (evaluations),num,False
+INVALID_SEM2,4,21,Curricular units 1st sem (approved),num,False
+INVALID_SEM2,4,22,Curricular units 1st sem (grade),num,False
+INVALID_SEM2,4,23,Curricular units 1st sem (without evaluations),num,False
+INVALID_SEM2,4,24,Curricular units 2nd sem (credited),num,True
+INVALID_SEM2,4,25,Curricular units 2nd sem (enrolled),num,True
+INVALID_SEM2,4,26,Curricular units 2nd sem (evaluations),num,True
+INVALID_SEM2,4,27,Curricular units 2nd sem (approved),num,True
+INVALID_SEM2,4,28,Curricular units 2nd sem (grade),num,True
+INVALID_SEM2,4,29,Curricular units 2nd sem (without evaluations),num,True

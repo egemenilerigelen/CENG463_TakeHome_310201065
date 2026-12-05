@@ -1,0 +1,156 @@
+{
+  "question": "Q3(e) validation evaluation of the five frozen regressors and residual analysis",
+  "rows_used": "fit: 618 train rows; evaluation: 206 validation rows; test partition not selected",
+  "frozen_settings": [
+    {
+      "model": "dummy_mean",
+      "setting": "strategy=mean",
+      "alpha": null,
+      "max_depth": null,
+      "setting_source": "fixed (Q3(b))",
+      "cv_source": "outputs/q3b/q3b_summary.csv [dummy_mean]",
+      "cv_rmse_mean": 16.727335483328133,
+      "cv_rmse_sd_sample": 1.48721268317686,
+      "cv_rank": 5
+    },
+    {
+      "model": "ols",
+      "setting": "no penalty",
+      "alpha": null,
+      "max_depth": null,
+      "setting_source": "fixed (Q3(b))",
+      "cv_source": "outputs/q3b/q3b_summary.csv [ols]",
+      "cv_rmse_mean": 10.483595637878903,
+      "cv_rmse_sd_sample": 0.8345839971161145,
+      "cv_rank": 4
+    },
+    {
+      "model": "ridge",
+      "setting": "alpha=3.1622776601683795",
+      "alpha": 3.1622776601683795,
+      "max_depth": null,
+      "setting_source": "outputs/q3d/q3d_selection.json [ridge.selected_alpha]",
+      "cv_source": "outputs/q3d/q3d_summary.csv [ridge_a3.16228]",
+      "cv_rmse_mean": 10.477607726336378,
+      "cv_rmse_sd_sample": 0.8444478643908861,
+      "cv_rank": 3
+    },
+    {
+      "model": "lasso",
+      "setting": "alpha=0.03162277660168379",
+      "alpha": 0.03162277660168379,
+      "max_depth": null,
+      "setting_source": "outputs/q3d/q3d_selection.json [lasso.selected_alpha]",
+      "cv_source": "outputs/q3d/q3d_summary.csv [lasso_a0.0316228]",
+      "cv_rmse_mean": 10.460229685834108,
+      "cv_rmse_sd_sample": 0.8295155372784931,
+      "cv_rank": 2
+    },
+    {
+      "model": "tree",
+      "setting": "max_depth=12, random_state=463",
+      "alpha": null,
+      "max_depth": 12.0,
+      "setting_source": "outputs/q3c/q3c_selection.json [selected_max_depth]",
+      "cv_source": "outputs/q3c/q3c_summary.csv [max_depth=12]",
+      "cv_rmse_mean": 8.92006360459271,
+      "cv_rmse_sd_sample": 1.6875675612096148,
+      "cv_rank": 1
+    }
+  ],
+  "cv_leader": {
+    "model": "tree",
+    "cv_rmse_mean": 8.92006360459271
+  },
+  "validation_target": {
+    "n": 206,
+    "mean_mpa": 36.07173091638835,
+    "sd_mpa": 16.971189096451635,
+    "min_mpa": 2.331807832,
+    "max_mpa": 80.19984832
+  },
+  "validation_metrics": [
+    {
+      "model": "dummy_mean",
+      "val_mae_mpa": 13.979583751064334,
+      "val_rmse_mpa": 16.93179700781441,
+      "val_r2": -0.0002185867779593842,
+      "val_mean_residual_mpa": 0.25030385426019,
+      "cv_rmse_mean_mpa": 16.727335483328133,
+      "val_rmse_rank_descriptive": 5,
+      "cv_rank": 5
+    },
+    {
+      "model": "ols",
+      "val_mae_mpa": 8.576980614381622,
+      "val_rmse_mpa": 10.956107922115763,
+      "val_r2": 0.581205067969495,
+      "val_mean_residual_mpa": -0.17044560312480214,
+      "cv_rmse_mean_mpa": 10.483595637878903,
+      "val_rmse_rank_descriptive": 3,
+      "cv_rank": 4
+    },
+    {
+      "model": "ridge",
+      "val_mae_mpa": 8.614623047226926,
+      "val_rmse_mpa": 10.973561193253339,
+      "val_r2": 0.579869709919709,
+      "val_mean_residual_mpa": -0.23299147298405443,
+      "cv_rmse_mean_mpa": 10.477607726336378,
+      "val_rmse_rank_descriptive": 4,
+      "cv_rank": 3
+    },
+    {
+      "model": "lasso",
+      "val_mae_mpa": 8.580837720556048,
+      "val_rmse_mpa": 10.951693530059678,
+      "val_r2": 0.581542478406432,
+      "val_mean_residual_mpa": -0.16960920442536107,
+      "cv_rmse_mean_mpa": 10.460229685834108,
+      "val_rmse_rank_descriptive": 2,
+      "cv_rank": 2
+    },
+    {
+      "model": "tree",
+      "val_mae_mpa": 7.025091985920803,
+      "val_rmse_mpa": 9.213155042584939,
+      "val_r2": 0.7038542027412302,
+      "val_mean_residual_mpa": -1.253015927094452,
+      "cv_rmse_mean_mpa": 8.92006360459271,
+      "val_rmse_rank_descriptive": 1,
+      "cv_rank": 1
+    }
+  ],
+  "top5_tree_row_ids": [
+    394,
+    383,
+    296,
+    859,
+    1016
+  ],
+  "warnings_total": {
+    "convergence_warnings": 0,
+    "fit_runtime_warnings": 3,
+    "predict_runtime_warnings": 9
+  },
+  "n_checks": 18,
+  "n_failed": 0,
+  "inputs_sha256": {
+    "uci165_concrete.zip": "dad85d14de8aee4e07479daa774e6b569a313715b71a3b92c95a07cf91c2c9a7",
+    "concrete_splits.csv": "7a5fbe0595d7d87d6bfcef2174eae139d8712d52e4dc86b1e996a4c92915f0cc",
+    "q3b_summary.csv": "9f56840b8eafac35e5f9f21dd28305a3c7c84e22913f3558d1d63cdeb02dc242",
+    "q3c_selection.json": "45ca34f552d44eacc00f52d766ffebdca77b452b88917c15783418d43404c1cc",
+    "q3c_summary.csv": "6e688e2a18f8f7e7a43334acf7bd6e0064169487f4c31b68bfcc2725eabf040f",
+    "q3d_selection.json": "9e8a7dc360772e6a2666992b5783be9273e9b6e2a0e382fa270787d4a08f6053",
+    "q3d_summary.csv": "2d4601162c5797eb87207ca57466dafdab190f04800f14509df7be02776f756a",
+    "q3d_coefficients_standardised.csv": "15dd584eefdc8de5ebad4540af9dffee453f3ec0fa6db104ab3dff00744ab4cc"
+  },
+  "environment": {
+    "python": "3.9.6",
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "sklearn": "1.6.1",
+    "matplotlib": "3.9.4"
+  }
+}

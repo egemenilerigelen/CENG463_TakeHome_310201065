@@ -1,0 +1,123 @@
+{
+  "question": "Q3(b) five baseline regressors, fixed settings, 5 saved group folds of the 618 train rows",
+  "models": {
+    "dummy_mean": "DummyRegressor()",
+    "ols": "Pipeline(steps=[('scale',\n                 ColumnTransformer(transformers=[('scale', StandardScaler(),\n                                                  ['cement', 'slag', 'fly_ash',\n                                                   'water', 'superplasticizer',\n                                                   'coarse_agg', 'fine_agg',\n                                                   'age_days'])],\n                                   verbose_feature_names_out=False)),\n                ('model', LinearRegression())])",
+    "ridge_a1": "Pipeline(steps=[('scale',\n                 ColumnTransformer(transformers=[('scale', StandardScaler(),\n                                                  ['cement', 'slag', 'fly_ash',\n                                                   'water', 'superplasticizer',\n                                                   'coarse_agg', 'fine_agg',\n                                                   'age_days'])],\n                                   verbose_feature_names_out=False)),\n                ('model', Ridge())])",
+    "lasso_a0.1": "Pipeline(steps=[('scale',\n                 ColumnTransformer(transformers=[('scale', StandardScaler(),\n                                                  ['cement', 'slag', 'fly_ash',\n                                                   'water', 'superplasticizer',\n                                                   'coarse_agg', 'fine_agg',\n                                                   'age_days'])],\n                                   verbose_feature_names_out=False)),\n                ('model', Lasso(alpha=0.1, max_iter=100000, tol=1e-05))])",
+    "tree_d4": "DecisionTreeRegressor(max_depth=4, random_state=463)"
+  },
+  "target": "strength_mpa (MPa)",
+  "inputs": [
+    "cement",
+    "slag",
+    "fly_ash",
+    "water",
+    "superplasticizer",
+    "coarse_agg",
+    "fine_agg",
+    "age_days"
+  ],
+  "metrics": "per-fold MAE, RMSE (MPa) and R^2 (sklearn, R^2 relative to the CV-fold mean); summary = unweighted mean and sample SD (ddof=1) over 5 folds",
+  "rows_used": "618 train rows; validation and test not used",
+  "summary": [
+    {
+      "model": "dummy_mean",
+      "n_folds": 5,
+      "mae_mean": 13.319137196550745,
+      "mae_sd_sample": 0.849931721213569,
+      "mae_min": 12.58935065842698,
+      "mae_max": 14.739791394046248,
+      "rmse_mean": 16.727335483328133,
+      "rmse_sd_sample": 1.48721268317686,
+      "rmse_min": 15.81915363449243,
+      "rmse_max": 19.30146183213181,
+      "r2_mean": -0.05201272499157468,
+      "r2_sd_sample": 0.07396970482379774,
+      "r2_min": -0.18235569603137725,
+      "r2_max": -0.00773067203110811,
+      "rank_rmse_mean": 5
+    },
+    {
+      "model": "ols",
+      "n_folds": 5,
+      "mae_mean": 8.410282931500152,
+      "mae_sd_sample": 0.8720879846199369,
+      "mae_min": 7.033860229354177,
+      "mae_max": 9.30950452780846,
+      "rmse_mean": 10.483595637878903,
+      "rmse_sd_sample": 0.8345839971161145,
+      "rmse_min": 9.196302589361274,
+      "rmse_max": 11.303390281162264,
+      "r2_mean": 0.583571004441082,
+      "r2_sd_sample": 0.06263640424253096,
+      "r2_min": 0.49005912951324826,
+      "r2_max": 0.6609440720332092,
+      "rank_rmse_mean": 3
+    },
+    {
+      "model": "ridge_a1",
+      "n_folds": 5,
+      "mae_mean": 8.412298541253246,
+      "mae_sd_sample": 0.8708695224049474,
+      "mae_min": 7.048159715084622,
+      "mae_max": 9.317187915611044,
+      "rmse_mean": 10.479980354698025,
+      "rmse_sd_sample": 0.8392245400981773,
+      "rmse_min": 9.192076713418684,
+      "rmse_max": 11.29886198134589,
+      "r2_mean": 0.5839459043038333,
+      "r2_sd_sample": 0.062146190009350205,
+      "r2_min": 0.49046762688447343,
+      "r2_max": 0.6598706985023208,
+      "rank_rmse_mean": 2
+    },
+    {
+      "model": "lasso_a0.1",
+      "n_folds": 5,
+      "mae_mean": 8.404327654387558,
+      "mae_sd_sample": 0.8407677242944647,
+      "mae_min": 7.091064100433764,
+      "mae_max": 9.24503512467407,
+      "rmse_mean": 10.460267951143512,
+      "rmse_sd_sample": 0.8118789139723457,
+      "rmse_min": 9.216867783890443,
+      "rmse_max": 11.187470751258155,
+      "r2_mean": 0.5859062218244718,
+      "r2_sd_sample": 0.0569945686316778,
+      "r2_min": 0.5017507080640196,
+      "r2_max": 0.6560142679620881,
+      "rank_rmse_mean": 1
+    },
+    {
+      "model": "tree_d4",
+      "n_folds": 5,
+      "mae_mean": 8.129298727233863,
+      "mae_sd_sample": 1.2152257662837436,
+      "mae_min": 6.754915279739298,
+      "mae_max": 9.979595076827946,
+      "rmse_mean": 10.80881875696972,
+      "rmse_sd_sample": 2.0927639883247577,
+      "rmse_min": 8.368594404047457,
+      "rmse_max": 13.974464411948007,
+      "r2_mean": 0.5566296039794558,
+      "r2_sd_sample": 0.11587939011779187,
+      "r2_min": 0.46328102759482026,
+      "r2_max": 0.7479252386995539,
+      "rank_rmse_mean": 4
+    }
+  ],
+  "n_checks": 13,
+  "n_failed": 0,
+  "inputs_sha256": {
+    "uci165_concrete.zip": "dad85d14de8aee4e07479daa774e6b569a313715b71a3b92c95a07cf91c2c9a7",
+    "concrete_splits.csv": "7a5fbe0595d7d87d6bfcef2174eae139d8712d52e4dc86b1e996a4c92915f0cc"
+  },
+  "environment": {
+    "python": "3.9.6",
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "sklearn": "1.6.1"
+  }
+}

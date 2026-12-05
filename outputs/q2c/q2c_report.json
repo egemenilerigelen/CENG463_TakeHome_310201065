@@ -1,0 +1,79 @@
+{
+  "question": "Q2(c) validation evaluation of frozen Q2(b) settings + Majority Dummy",
+  "fit_rows": "train split (2,654 rows), one fit per model",
+  "evaluation_rows": "validation split (885 rows), transform + predict only",
+  "final_test": "not used (reserved for Q5)",
+  "settings": {
+    "logreg": {
+      "candidate_id": "lr_C0.1_cwbalanced",
+      "C": 0.1,
+      "class_weight": "balanced"
+    },
+    "gnb": {
+      "candidate_id": "gnb_vs1e-03_raw",
+      "var_smoothing": 0.001,
+      "representation": "raw"
+    },
+    "knn": {
+      "candidate_id": "knn_k9_uniform_b0.5",
+      "n_neighbors": 9,
+      "weights": "uniform",
+      "block_weight": 0.5
+    },
+    "majority_dummy": {
+      "strategy": "most_frequent"
+    }
+  },
+  "class_order": [
+    "Dropout",
+    "Enrolled",
+    "Graduate"
+  ],
+  "roc_auc": "per-class one-vs-rest from predict_proba (aligned to class order), unweighted mean of the three",
+  "metrics": [
+    {
+      "model": "majority_dummy",
+      "setting": "most_frequent",
+      "accuracy": 0.4994350282485876,
+      "macro_f1": 0.22205476011052497,
+      "macro_ovr_roc_auc": 0.5,
+      "n_validation": 885
+    },
+    {
+      "model": "logreg",
+      "setting": "lr_C0.1_cwbalanced",
+      "accuracy": 0.6790960451977401,
+      "macro_f1": 0.6375276261949828,
+      "macro_ovr_roc_auc": 0.8319578156628502,
+      "n_validation": 885
+    },
+    {
+      "model": "gnb",
+      "setting": "gnb_vs1e-03_raw",
+      "accuracy": 0.6192090395480226,
+      "macro_f1": 0.5508813946578914,
+      "macro_ovr_roc_auc": 0.7460897543707811,
+      "n_validation": 885
+    },
+    {
+      "model": "knn",
+      "setting": "knn_k9_uniform_b0.5",
+      "accuracy": 0.6745762711864407,
+      "macro_f1": 0.5663886569600385,
+      "macro_ovr_roc_auc": 0.772799981807136,
+      "n_validation": 885
+    }
+  ],
+  "n_checks": 19,
+  "n_failed": 0,
+  "inputs_sha256": {
+    "student_splits.csv": "b6333eae2973a0357b610db97cc4ba7a1f6fb415e714694150e005ece4e38032",
+    "q2b_selected.json": "58f3a2a5b2c81e559fba96cbf913b97bcb67b8a3ee50b221e592700b3c64d4e0"
+  },
+  "environment": {
+    "python": "3.9.6",
+    "sklearn": "1.6.1",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3"
+  }
+}

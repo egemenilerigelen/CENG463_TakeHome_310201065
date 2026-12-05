@@ -1,0 +1,8 @@
+model,candidate_id,n_fit_rows,fit_row_ids_equal_train,n_features_in,prep_learned_from_train,profile,params,n_warnings_fit,n_warnings_predict_all_levels,warning_kinds,level0_max_abs_proba_diff_vs_saved
+logreg,lr_C0.1_cwbalanced,2654,True,24,True,scaled,"{""C"": 0.1, ""class_weight"": ""balanced""}",312,24,RuntimeWarning: divide by zero encountered in matmul; RuntimeWarning: invalid value encountered in matmul; RuntimeWarning: overflow encountered in matmul,2.220446049250313e-16
+gnb,gnb_vs1e-03_raw,2654,True,24,True,gnb,"{""var_smoothing"": 0.001, ""representation"": ""raw""}",0,0,,2.220446049250313e-16
+knn,knn_k9_uniform_b0.5,2654,True,24,True,scaled,"{""n_neighbors"": 9, ""weights"": ""uniform"", ""block_weight"": 0.5}",0,0,,1.1102230246251565e-16
+decision_tree,dt_gini_d12_leaf15_ccp0.0005,2654,True,24,True,tree,"{""criterion"": ""gini"", ""max_depth"": 12, ""min_samples_leaf"": 15, ""ccp_alpha"": 0.0005}",0,0,,2.220446049250313e-16
+random_forest,rf_n100_d12_mf1.0,2654,True,24,True,tree,"{""n_estimators"": 100, ""max_depth"": 12, ""max_features"": 1.0}",0,0,,2.220446049250313e-16
+adaboost,ada_n200_lr1,2654,True,24,True,tree,"{""n_estimators"": 200, ""learning_rate"": 1.0}",0,0,,1.1102230246251565e-16
+gradient_boosting,gb_n200_lr0.1,2654,True,24,True,tree,"{""n_estimators"": 200, ""learning_rate"": 0.1}",0,0,,2.220446049250313e-16

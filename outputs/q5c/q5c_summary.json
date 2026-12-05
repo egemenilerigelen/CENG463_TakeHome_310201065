@@ -1,0 +1,47 @@
+{
+  "pair": {
+    "model_a": "lr_C0.1_cwbalanced",
+    "model_b": "gb_n200_lr0.1",
+    "difference": "Macro-F1(LR) - Macro-F1(GB)",
+    "rule": "best Q2 candidate and best ensemble by Q5(a) training-CV Macro-F1, fixed before resampling"
+  },
+  "n_validation": 885,
+  "sampling_unit": "student (validation row), resampled with replacement",
+  "n_resamples": 5000,
+  "seed": 463,
+  "rng": "numpy.random.default_rng(463); rng.integers(0, 885, size=885) per replicate",
+  "indices_sha256": "d22d9148d904d5d12ab0664bbac88c9049258dc3b7ca21028bfd205611baddd6",
+  "observed": {
+    "macro_f1_lr": 0.6375276261949828,
+    "macro_f1_gb": 0.6104642957756351,
+    "diff_lr_minus_gb": 0.02706333041934772,
+    "accuracy_lr": 0.6790960451977401,
+    "accuracy_gb": 0.7073446327683616
+  },
+  "bootstrap": {
+    "diff_mean": 0.02682352516440044,
+    "diff_sd": 0.01700817352621438,
+    "ci95_diff": [
+      -0.006039543786059303,
+      0.060009627699368046
+    ],
+    "ci95_includes_zero": true,
+    "ci95_macro_f1_lr": [
+      0.6042393176441249,
+      0.6706688812171896
+    ],
+    "ci95_macro_f1_gb": [
+      0.5755399728958419,
+      0.6440751812654677
+    ],
+    "ci_method": "percentile, numpy.percentile linear interpolation, [2.5, 97.5]"
+  },
+  "agreement_counts": {
+    "both_correct": 531,
+    "lr_only_correct": 70,
+    "gb_only_correct": 95,
+    "both_wrong": 189,
+    "same_prediction": 692
+  },
+  "scope": "frozen models, this 885-student validation sample; does not cover variability from re-running training or the hyperparameter search"
+}

@@ -1,0 +1,10 @@
+column,n_missing,n_zero,n_unique,count,mean,std,min,1%,25%,50%,75%,99%,max,unit,original_name
+cement,0,0,280,1030.0,281.1656,104.5071,102.0,116.0,192.375,272.9,350.0,531.3,540.0,kg/m3,Cement (component 1)(kg in a m^3 mixture)
+slag,0,466,187,1030.0,73.8955,86.2791,0.0,0.0,0.0,22.0,142.95,290.2,359.4,kg/m3,Blast Furnace Slag (component 2)(kg in a m^3 mixture)
+fly_ash,0,566,163,1030.0,54.1871,63.9965,0.0,0.0,0.0,0.0,118.27,185.213,200.1,kg/m3,Fly Ash (component 3)(kg in a m^3 mixture)
+water,0,0,205,1030.0,181.5664,21.3556,121.75,127.087,164.9,185.0,192.0,228.0,247.0,kg/m3,Water  (component 4)(kg in a m^3 mixture)
+superplasticizer,0,379,155,1030.0,6.2031,5.9735,0.0,0.0,0.0,6.35,10.16,23.4,32.2,kg/m3,Superplasticizer (component 5)(kg in a m^3 mixture)
+coarse_agg,0,0,284,1030.0,972.9186,77.7538,801.0,817.929,932.0,968.0,1029.4,1125.0,1145.0,kg/m3,Coarse Aggregate  (component 6)(kg in a m^3 mixture)
+fine_agg,0,0,304,1030.0,773.5789,80.1754,594.0,594.0,730.95,779.51,824.0,943.1,992.6,kg/m3,Fine Aggregate (component 7)(kg in a m^3 mixture)
+age_days,0,0,14,1030.0,45.6621,63.1699,1.0,3.0,7.0,28.0,56.0,365.0,365.0,day,Age (day)
+strength_mpa,0,0,938,1030.0,35.8178,16.7057,2.3318,6.8891,23.7071,34.4428,46.1363,77.2972,82.5992,MPa,"Concrete compressive strength(MPa, megapascals) "

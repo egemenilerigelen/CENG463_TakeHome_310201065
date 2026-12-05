@@ -1,0 +1,22 @@
+{
+  "student": {
+    "doi": "10.24432/C5MC89",
+    "zip_url": "https://archive.ics.uci.edu/static/public/697/predict+students+dropout+and+academic+success.zip",
+    "zip_file": "uci697_student_dropout.zip",
+    "zip_sha256": "e90e55fd65ec462ae283ebeb2cca409319e3460ed898d8754f62fb35cc83a65d",
+    "metadata_url": "https://archive.ics.uci.edu/api/dataset?id=697",
+    "metadata_file": "uci697_metadata.json",
+    "metadata_sha256": "c48a8f6303ccf2a5ade930fe6e85c53df209c2933f39910344c56a53a8641d5e",
+    "license": "CC BY 4.0"
+  },
+  "concrete": {
+    "doi": "10.24432/C5PK67",
+    "zip_url": "https://archive.ics.uci.edu/static/public/165/concrete+compressive+strength.zip",
+    "zip_file": "uci165_concrete.zip",
+    "zip_sha256": "dad85d14de8aee4e07479daa774e6b569a313715b71a3b92c95a07cf91c2c9a7",
+    "metadata_url": "https://archive.ics.uci.edu/api/dataset?id=165",
+    "metadata_file": "uci165_metadata.json",
+    "metadata_sha256": "e6bf60c33164024edd612f205e429b48cf66a08b639184567e24536c5e3f8e03",
+    "license": "CC BY 4.0"
+  }
+}

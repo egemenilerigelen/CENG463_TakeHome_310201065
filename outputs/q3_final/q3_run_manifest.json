@@ -1,0 +1,76 @@
+{
+  "mode": "final",
+  "synthetic": false,
+  "status": "passed",
+  "data_scope": "real concrete workbook: fit train+val, evaluate test once",
+  "command": [
+    "python",
+    "scripts/q3_final.py",
+    "--mode",
+    "final",
+    "--confirm-final-test"
+  ],
+  "freeze_manifest_path": "outputs/q3/q3_frozen_manifest.json",
+  "freeze_manifest_sha256": "a3ad5dc2325e183f4e3a49abdf484edadb0bb888de1dc786e943d86c84eb6089",
+  "script_sha256": "b3d7299c7b8f7400f616ee6cf45513d5f1179281b72bc47189794db460e18b51",
+  "selected_model": "tree",
+  "selection_rule": "lowest mean saved train GroupKFold RMSE among the five frozen candidates",
+  "source_hashes_verified": [
+    "ceng463/config.py",
+    "ceng463/data.py",
+    "ceng463/preprocess.py",
+    "outputs/q3b/q3b_summary.csv",
+    "outputs/q3c/q3c_selection.json",
+    "outputs/q3c/q3c_summary.csv",
+    "outputs/q3d/q3d_selection.json",
+    "outputs/q3d/q3d_summary.csv",
+    "outputs/q3e/q3e_frozen_candidates.csv",
+    "outputs/q3e/q3e_report.json",
+    "scripts/q3e_validation.py",
+    "data/raw/uci165_concrete.zip",
+    "outputs/splits/concrete_splits.csv"
+  ],
+  "real_workbook_load_started": true,
+  "canonical_final_plan_from_metadata": {
+    "fit_ids": 824,
+    "evaluation_ids": 206,
+    "fit_ids_sha256": "99a5d6c9ea10398b910e06a3aa65999b2c416f77da3f85121f0dc1d0ba02603e",
+    "evaluation_ids_sha256": "cc77eba87bf3e445247ef1c12119dca947edabcff5ca432e9a9a20cf723213a4",
+    "real_membership_fields_read": [
+      "row_id",
+      "mix_group",
+      "split_group",
+      "split",
+      "cv_fold"
+    ]
+  },
+  "units": {
+    "mae_mpa": "MPa",
+    "rmse_mpa": "MPa",
+    "r2": "unitless"
+  },
+  "residual_definition": "y_true_mpa - y_pred_mpa",
+  "environment": {
+    "python": "3.9.6",
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "sklearn": "1.6.1",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3"
+  },
+  "n_fit": 824,
+  "n_evaluate": 206,
+  "n_predictions": 1030,
+  "fit_ids_sha256": "99a5d6c9ea10398b910e06a3aa65999b2c416f77da3f85121f0dc1d0ba02603e",
+  "evaluation_ids_sha256": "cc77eba87bf3e445247ef1c12119dca947edabcff5ca432e9a9a20cf723213a4",
+  "n_warnings": 12,
+  "output_sha256": {
+    "q3_reservation.json": "53d30dd9b9be0dfe1e78d8e07172d493584305831846826349ce9b160d2844cc",
+    "q3_fit_membership.csv": "b92b24faca43a23cc6026665c91ae47be3f6f75356d9e302f6ac70790431ecea",
+    "q3_predictions.csv": "af46cf8cac9f628b56b7147b41f945720cb537f2dc9b29f56b58d808b188a518",
+    "q3_metrics.csv": "14130aabab74660c26b939da4d0a1d04eea8ac8922aeb239a827433624cfe6ce",
+    "q3_fit_log.csv": "1288fbf02e1cfb4381ad875eb84ffb181e242060bfee95c06ecdcfd5b338b833",
+    "q3_warnings.csv": "e1a82279bc8bee90e1ca3534eeab27aa8120a1457907cb3b5e36a1ec2e3a47f9"
+  },
+  "n_checks": 25,
+  "n_failed": 0
+}

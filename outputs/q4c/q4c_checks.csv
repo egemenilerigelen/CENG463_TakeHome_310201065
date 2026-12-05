@@ -1,0 +1,26 @@
+check,pass,detail
+"raw archive hash pinned; one line per record (4,424 + header)",True,lines=4425
+"grid frame = the 2,654 train rows only; columns = 24 inputs + Target (+ row_id, cv_fold)",True,
+raw train labels == membership-file train labels (only train lines parsed),True,
+"no excluded field (2nd semester, ambiguous-time, row_id, split, cv_fold, Target) is a model input",True,
+"5 folds: sizes 531/531/531/531/530, every train row held out once, fit/eval disjoint",True,
+36 candidates x 5 folds = 180 fits; every candidate uses the same 5 evaluation sets,True,
+"every fit: fit/eval disjoint, 0 rows outside train",True,
+every pipeline saw exactly the 24 raw inputs in fixed order,True,
+imputation statistics and one-hot categories learned from each fit's rows (180/180),True,
+"realised max_features columns == rule on the one-hot width, identical in every tree",True,"{'1.0': np.int64(193), 'log2': np.int64(7), 'sqrt': np.int64(13)}"
+tree count == n_estimators; realised tree depth <= max_depth,True,
+classes cover CLASS_ORDER; prediction == argmax of re-ordered probabilities; no warnings,True,
+100/None/sqrt reproduces Q4(a) random-forest OOF classes and probabilities exactly,True,
+100/None/sqrt fold Macro-F1 / Accuracy == Q4(a) random-forest fold scores (exact),True,
+selection: best mean CV Macro-F1 with the documented tie order,True,rf_n100_d12_mf1.0 mean=0.607869 ties=1 gap_to_next=0.000699
+"axis comparisons: every level paired on all (other two settings, fold) cells (60/45/60); reference diffs are 0",True,
+"baseline + selected: 2,654 unique OOF rows; fold scores and mean/SD recomputed from the saved OOF file",True,
+grid summary mean / sample SD reproduce from the fold table (36 candidates),True,
+validation frame = the 885 validation rows only; columns = 24 inputs + Target; raw labels == membership,True,
+starting model validation classes and probabilities == Q4(a) random forest (exact),True,
+starting model validation Macro-F1 / Accuracy == Q4(a) (exact),True,0.588706 / 0.703955
+"validation fits: 2,654 train rows fit, 885 validation rows predicted only; prep from train rows; scores recomputed from saved predictions",True,
+selection file unchanged after validation,True,
+diversity fits: tree class indices map to forest classes; mean tree proba == forest proba; repeated settings reproduce stage-2 predictions,True,
+final-test lines never parsed; only train and val split lines parsed,True,

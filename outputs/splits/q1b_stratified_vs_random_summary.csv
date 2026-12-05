@@ -1,0 +1,7 @@
+method,split,mean,std,median,max,enrolled_mean_abs_dev_pp,enrolled_max_abs_dev_pp
+ordinary_random,test,1.548,0.898,1.3559,3.9847,0.7658,1.8265
+ordinary_random,train,0.506,0.3748,0.374,1.3263,0.2579,0.8413
+ordinary_random,val,1.5552,0.657,1.4633,2.8362,1.0156,2.6174
+stratified,test,0.0299,0.0,0.0299,0.0299,0.0185,0.0185
+stratified,train,0.0199,0.0,0.0199,0.0199,0.0124,0.0124
+stratified,val,0.0299,0.0,0.0299,0.0299,0.0185,0.0185

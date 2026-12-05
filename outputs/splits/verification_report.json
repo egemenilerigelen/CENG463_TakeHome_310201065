@@ -1,0 +1,146 @@
+{
+  "n_checks": 28,
+  "n_failed": 0,
+  "checks": [
+    {
+      "check": "student: one row per raw row",
+      "pass": true,
+      "detail": "n=4424"
+    },
+    {
+      "check": "student: split labels valid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "student: splits pairwise disjoint (rows)",
+      "pass": true,
+      "detail": "{'train&val': 0, 'train&test': 0, 'val&test': 0}"
+    },
+    {
+      "check": "student: every train row in exactly one fold",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "student: non-train rows have cv_fold == -1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "student: stored Target matches raw",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "student: sizes 2654/885/885",
+      "pass": true,
+      "detail": "{'train': 2654, 'val': 885, 'test': 885}"
+    },
+    {
+      "check": "student: class share within 0.25 pp of full data in every split/fold",
+      "pass": true,
+      "detail": "max dev=0.1315 pp"
+    },
+    {
+      "check": "student: no identical feature vector appears in two splits",
+      "pass": true,
+      "detail": "n=0"
+    },
+    {
+      "check": "student: 2nd-semester columns excluded from main set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "student: ambiguous-time columns excluded from main set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "concrete: one row per raw row",
+      "pass": true,
+      "detail": "n=1030"
+    },
+    {
+      "check": "concrete: split labels valid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "concrete: splits pairwise disjoint (rows)",
+      "pass": true,
+      "detail": "{'train&val': 0, 'train&test': 0, 'val&test': 0}"
+    },
+    {
+      "check": "concrete: every train row in exactly one fold",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "concrete: non-train rows have cv_fold == -1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "concrete: each mix_group in exactly one split",
+      "pass": true,
+      "detail": "groups crossing splits=0"
+    },
+    {
+      "check": "concrete: each mix_group in exactly one train fold",
+      "pass": true,
+      "detail": "groups crossing folds=0"
+    },
+    {
+      "check": "concrete: each split_group in exactly one split",
+      "pass": true,
+      "detail": "groups crossing splits=0"
+    },
+    {
+      "check": "concrete: each split_group in exactly one train fold",
+      "pass": true,
+      "detail": "groups crossing folds=0"
+    },
+    {
+      "check": "concrete: stored mix_group matches recomputed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "concrete: identical mixes never cross splits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "concrete: identical mixes never cross train folds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "concrete: near-identical row pairs never cross splits",
+      "pass": true,
+      "detail": "pairs=1919, crossing=0"
+    },
+    {
+      "check": "concrete: near-identical row pairs never cross train folds",
+      "pass": true,
+      "detail": "crossing=0"
+    },
+    {
+      "check": "concrete: realised row shares within 1 pp of 60/20/20",
+      "pass": true,
+      "detail": "{'train': 60.0, 'test': 20.0, 'val': 20.0}"
+    },
+    {
+      "check": "student: rerun reproduces saved split",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "concrete: rerun reproduces saved split",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

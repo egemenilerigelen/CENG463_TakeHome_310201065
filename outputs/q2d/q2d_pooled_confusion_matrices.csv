@@ -1,0 +1,7 @@
+scope,condition,true_class,pred_Dropout,pred_Enrolled,pred_Graduate,row_total
+pooled_oof_2654,cw_None,Dropout,597,82,174,853
+pooled_oof_2654,cw_None,Enrolled,142,115,219,476
+pooled_oof_2654,cw_None,Graduate,92,59,1174,1325
+pooled_oof_2654,cw_balanced,Dropout,541,195,117,853
+pooled_oof_2654,cw_balanced,Enrolled,99,241,136,476
+pooled_oof_2654,cw_balanced,Graduate,89,215,1021,1325

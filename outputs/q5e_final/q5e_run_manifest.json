@@ -1,0 +1,47 @@
+{
+  "question": "Q5(e) student final evaluation script (task 25 + fix)",
+  "mode": "final",
+  "label": "FINAL single pass on the held-out test split (fit = train + validation).",
+  "command": "python scripts/q5e_final.py --mode final --confirm-final-test",
+  "frozen_manifest": {
+    "path": "outputs/q5e/q5e_frozen_manifest.json",
+    "sha256": "58301195c3aea56cd589b1d5593d69c50ed85171f6e03423d8e47c94e22f6f5c",
+    "approved_sha256": "58301195c3aea56cd589b1d5593d69c50ed85171f6e03423d8e47c94e22f6f5c",
+    "approved_canonical": true
+  },
+  "script_sha256": {
+    "scripts/q5e_final.py": "94357631d95d2df20d1c86308de49fc165b2bc1948aa100ca0232057ee979a9e"
+  },
+  "n_freeze_hashes_verified": 26,
+  "parsed_splits": [
+    "train",
+    "val",
+    "test"
+  ],
+  "test_split": "parsed and evaluated once",
+  "fit_rows": 3539,
+  "eval_rows": 885,
+  "n_predictions": 6195,
+  "outputs": [
+    "q5e_predictions.csv",
+    "q5e_metrics.csv",
+    "q5e_per_class.csv",
+    "q5e_confusion_matrices.csv",
+    "q5e_fit_log.csv",
+    "q5e_fit_membership.csv",
+    "q5e_summary.json",
+    "q5e_checks.csv",
+    "q5e_run_manifest.json",
+    "q5e_final_reservation.json"
+  ],
+  "environment": {
+    "python": "3.9.6",
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "cpu": "Apple M5",
+    "sklearn": "1.6.1",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3"
+  },
+  "n_checks": 98,
+  "n_failed": 0
+}

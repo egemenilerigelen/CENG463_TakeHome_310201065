@@ -1,0 +1,14 @@
+check,pass,detail
+"OOF file: 2,654 unique row_ids == train split, no missing prediction in either condition",True,
+every row has the saved split's fold (cv_fold) and true class (Target),True,
+both conditions predict only CLASS_ORDER labels,True,
+balanced weights n_fit / (3 * fit count) == Q2(b) fit log (logged to 6 decimals),True,max diff=4.7e-07
+fold eval rows from student_train_folds == OOF fold membership,True,
+per-fold Macro-F1/Accuracy and paired differences == q2b_lr_C1_class_weight_paired.csv,True,max |diff|=9.4e-17
+fold means == Q2(b) grid summary means for both conditions,True,
+"pooled confusion matrices total 2,654; row totals == class support",True,
+"pooled Accuracy == trace / 2,654 and == sum of fold correct counts",True,
+"transition table covers 2,654 rows; net change in correct == pooled difference",True,
+per-fold per-class counts sum to the pooled counts,True,
+risk summary: confusion-matrix counts == row-level recount from the OOF file,True,
+"risk summary: captured + missed == Dropout + Enrolled support; false alerts + correct Graduate == Graduate support; risk + Graduate == 2,654",True,

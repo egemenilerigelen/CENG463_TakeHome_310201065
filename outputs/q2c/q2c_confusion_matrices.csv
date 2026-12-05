@@ -1,0 +1,13 @@
+model,true_class,pred_Dropout,pred_Enrolled,pred_Graduate,row_total
+majority_dummy,Dropout,0,0,284,284
+majority_dummy,Enrolled,0,0,159,159
+majority_dummy,Graduate,0,0,442,442
+logreg,Dropout,177,68,39,284
+logreg,Enrolled,28,88,43,159
+logreg,Graduate,39,67,336,442
+gnb,Dropout,139,78,67,284
+gnb,Enrolled,24,57,78,159
+gnb,Graduate,37,53,352,442
+knn,Dropout,172,21,91,284
+knn,Enrolled,44,31,84,159
+knn,Graduate,33,15,394,442

@@ -1,0 +1,16 @@
+node_id,depth,is_leaf,parent,side,left_child,right_child,feature_transformed,threshold,left_condition_raw,right_condition_raw,n_samples,n_rows_counted,n_Dropout,n_Enrolled,n_Graduate,gini,predicted
+0,0,False,,,1.0,8.0,num__Curricular units 1st sem (approved),4.5,Curricular units 1st sem (approved) <= 4,Curricular units 1st sem (approved) >= 5,2654,2654,853,476,1325,0.6152868741442727,Graduate
+1,1,False,0.0,left,2.0,5.0,num__Curricular units 1st sem (approved),2.5,Curricular units 1st sem (approved) <= 2,Curricular units 1st sem (approved) >= 3,1015,1015,635,223,157,0.5364090368608799,Dropout
+2,2,False,1.0,left,3.0,4.0,num__Curricular units 1st sem (enrolled),0.5,Curricular units 1st sem (enrolled) <= 0,Curricular units 1st sem (enrolled) >= 1,604,604,468,86,50,0.3725055918600061,Dropout
+3,3,True,2.0,left,,,,,,,108,108,45,18,45,0.625,Dropout
+4,3,True,2.0,right,,,,,,,496,496,423,68,5,0.2537965010405827,Dropout
+5,2,False,1.0,right,6.0,7.0,num__Curricular units 1st sem (enrolled),5.5,Curricular units 1st sem (enrolled) <= 5,Curricular units 1st sem (enrolled) >= 6,411,411,167,137,107,0.6560107979469694,Dropout
+6,3,True,5.0,left,,,,,,,211,211,57,82,72,0.6595539183755981,Enrolled
+7,3,True,5.0,right,,,,,,,200,200,110,55,35,0.59125,Dropout
+8,1,False,0.0,right,9.0,12.0,num__Curricular units 1st sem (approved),5.5,Curricular units 1st sem (approved) <= 5,Curricular units 1st sem (approved) >= 6,1639,1639,218,253,1168,0.45064011337438825,Graduate
+9,2,False,8.0,left,10.0,11.0,num__Curricular units 1st sem (enrolled),5.5,Curricular units 1st sem (enrolled) <= 5,Curricular units 1st sem (enrolled) >= 6,440,440,93,119,228,0.6136673553719008,Graduate
+10,3,True,9.0,left,,,,,,,181,181,18,36,127,0.4582277708250664,Graduate
+11,3,True,9.0,right,,,,,,,259,259,75,83,101,0.6613795262443911,Graduate
+12,2,False,8.0,right,13.0,14.0,num__Age at enrollment,22.5,Age at enrollment <= 22,Age at enrollment >= 23,1199,1199,125,134,940,0.3620058695006473,Graduate
+13,3,True,12.0,left,,,,,,,916,916,69,87,760,0.29691224423637996,Graduate
+14,3,True,12.0,right,,,,,,,283,283,56,47,180,0.5287118081134737,Graduate

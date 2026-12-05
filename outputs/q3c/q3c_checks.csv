@@ -1,0 +1,14 @@
+check,pass,detail
+"analysis frame = 618 train rows, finite inputs and target",True,
+all grid trees share the Q3(b) tree settings except max_depth (seed 463),True,
+8 depths x 5 folds fitted; fit + CV-validation = 618 rows; fold sizes 129/124/115/115/135,True,
+"every fit: split_group and row intersection fit vs CV-validation = 0, rows from train only",True,
+every tree uses exactly the 8 raw inputs,True,
+realised depth <= max_depth for every limited tree,True,
+OOF coverage 618/618 per depth; cv_fold and split_group match membership,True,
+saved OOF predictions round-trip exactly,True,
+CV-validation RMSE recomputed from the saved OOF file == fold table,True,max |diff|=3.6e-15
+"max_depth=4 OOF predictions == Q3(b) tree_d4 (618 rows, exact)",True,max |diff|=0.0e+00
+max_depth=4 fold CV RMSE == Q3(b) tree_d4 fold RMSE,True,max |diff|=0.0e+00
+summary mean and sample SD of CV RMSE recomputed from the saved OOF file,True,
+exactly one depth selected by lowest mean CV RMSE (tie -> shallower),True,"selected=12, tied=1"

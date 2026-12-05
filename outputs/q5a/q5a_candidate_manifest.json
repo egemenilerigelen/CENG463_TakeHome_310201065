@@ -1,0 +1,389 @@
+{
+  "question": "Q5(a) frozen finalists on the common 5-fold training CV (task 21)",
+  "command": "python scripts/q5a_finalists.py",
+  "interpretation": "descriptive: the same folds were used for tuning/selection in Q2(b) and Q4(b-d)",
+  "seed": 463,
+  "class_order": [
+    "Dropout",
+    "Enrolled",
+    "Graduate"
+  ],
+  "raw_input_pool": {
+    "n": 24,
+    "columns": [
+      "Marital status",
+      "Nacionality",
+      "Displaced",
+      "Gender",
+      "Age at enrollment",
+      "International",
+      "Mother's qualification",
+      "Father's qualification",
+      "Mother's occupation",
+      "Father's occupation",
+      "Educational special needs",
+      "Application mode",
+      "Application order",
+      "Course",
+      "Daytime/evening attendance",
+      "Previous qualification",
+      "Previous qualification (grade)",
+      "Admission grade",
+      "Curricular units 1st sem (credited)",
+      "Curricular units 1st sem (enrolled)",
+      "Curricular units 1st sem (evaluations)",
+      "Curricular units 1st sem (approved)",
+      "Curricular units 1st sem (grade)",
+      "Curricular units 1st sem (without evaluations)"
+    ]
+  },
+  "folds": {
+    "n_folds": 5,
+    "source": "outputs/splits/student_splits.csv",
+    "sha256": "b6333eae2973a0357b610db97cc4ba7a1f6fb415e714694150e005ece4e38032",
+    "sha256_scope": "byte-level integrity digest of the whole membership file; hashing does not parse any field",
+    "n_train_rows": 2654,
+    "eval_rows_per_fold": [
+      531,
+      531,
+      531,
+      531,
+      530
+    ],
+    "fields_read": "stage 1: row_id, split, cv_fold for all rows (Target remainder not split); row_id uniqueness checked before merging; stage 2: Target parsed only on train-row lines, attached one-to-one by row_id"
+  },
+  "not_read": [
+    "data/raw archives",
+    "validation/test inputs, labels, predictions and scores"
+  ],
+  "metric_definitions": {
+    "macro_f1": "f1_score(labels=class_order, average='macro', zero_division=0) per fold",
+    "accuracy": "accuracy_score per fold",
+    "mean": "unweighted mean over 5 folds",
+    "sd": "sample SD over 5 folds (ddof=1)",
+    "tolerance_abs": 1e-12
+  },
+  "candidates": [
+    {
+      "model": "logreg",
+      "label": "Logistic Regression",
+      "family_type": "linear",
+      "candidate_id": "lr_C0.1_cwbalanced",
+      "frozen_in": "Q2(b)",
+      "params": {
+        "C": 0.1,
+        "class_weight": "balanced"
+      },
+      "preprocessing": {
+        "profile": "scaled",
+        "description": "scaled profile: numeric+ordinal median impute -> StandardScaler; nominal most-frequent impute -> one-hot (unknown -> all zeros); binary most-frequent impute kept 0/1; fitted on fit rows only",
+        "fixed_estimator": "LogisticRegression(solver='lbfgs', max_iter=2000, random_state=463)"
+      },
+      "selection_rule": "per family, highest unrounded mean CV Macro-F1; exact tie -> first in grid order",
+      "sources": {
+        "selection": {
+          "path": "outputs/q2b/q2b_selected.json",
+          "sha256": "58f3a2a5b2c81e559fba96cbf913b97bcb67b8a3ee50b221e592700b3c64d4e0",
+          "key": "selected/logreg"
+        },
+        "oof_predictions": {
+          "path": "outputs/q2b/q2b_oof_predictions.csv",
+          "sha256": "238bf6f390670d97f94dafc95f2d25d970f79e7fa292ad725904038d96f34d04",
+          "format": "wide"
+        },
+        "fold_scores": {
+          "path": "outputs/q2b/q2b_grid_fold_scores.csv",
+          "sha256": "9d77071c6cfd2afcb3c40366391eef158d6d658f6432562d97e5f3da615101df",
+          "metric_columns": [
+            "macro_f1",
+            "accuracy"
+          ]
+        }
+      },
+      "validation_predictions_for_later": {
+        "path": "outputs/q4e/q4e_validation_predictions.csv",
+        "exists": true,
+        "read_in_this_run": false
+      }
+    },
+    {
+      "model": "gnb",
+      "label": "Gaussian Naive Bayes",
+      "family_type": "probabilistic",
+      "candidate_id": "gnb_vs1e-03_raw",
+      "frozen_in": "Q2(b)",
+      "params": {
+        "var_smoothing": 0.001,
+        "representation": "raw"
+      },
+      "preprocessing": {
+        "profile": "gnb",
+        "description": "gnb profile: only the 10 numeric+ordinal inputs, median impute, nothing else (representation 'raw' = no log1p step); fitted on fit rows only",
+        "input_columns": [
+          "Age at enrollment",
+          "Application order",
+          "Previous qualification (grade)",
+          "Admission grade",
+          "Curricular units 1st sem (credited)",
+          "Curricular units 1st sem (enrolled)",
+          "Curricular units 1st sem (evaluations)",
+          "Curricular units 1st sem (approved)",
+          "Curricular units 1st sem (grade)",
+          "Curricular units 1st sem (without evaluations)"
+        ],
+        "fixed_estimator": "GaussianNB"
+      },
+      "selection_rule": "per family, highest unrounded mean CV Macro-F1; exact tie -> first in grid order",
+      "sources": {
+        "selection": {
+          "path": "outputs/q2b/q2b_selected.json",
+          "sha256": "58f3a2a5b2c81e559fba96cbf913b97bcb67b8a3ee50b221e592700b3c64d4e0",
+          "key": "selected/gnb"
+        },
+        "oof_predictions": {
+          "path": "outputs/q2b/q2b_oof_predictions.csv",
+          "sha256": "238bf6f390670d97f94dafc95f2d25d970f79e7fa292ad725904038d96f34d04",
+          "format": "wide"
+        },
+        "fold_scores": {
+          "path": "outputs/q2b/q2b_grid_fold_scores.csv",
+          "sha256": "9d77071c6cfd2afcb3c40366391eef158d6d658f6432562d97e5f3da615101df",
+          "metric_columns": [
+            "macro_f1",
+            "accuracy"
+          ]
+        }
+      },
+      "validation_predictions_for_later": {
+        "path": "outputs/q2c/q2c_predictions_gnb.csv",
+        "exists": true,
+        "read_in_this_run": false
+      }
+    },
+    {
+      "model": "knn",
+      "label": "k-NN",
+      "family_type": "instance-based",
+      "candidate_id": "knn_k9_uniform_b0.5",
+      "frozen_in": "Q2(b)",
+      "params": {
+        "n_neighbors": 9,
+        "weights": "uniform",
+        "block_weight": 0.5
+      },
+      "preprocessing": {
+        "profile": "scaled",
+        "description": "scaled profile: numeric+ordinal median impute -> StandardScaler; nominal most-frequent impute -> one-hot (unknown -> all zeros); binary most-frequent impute kept 0/1; fitted on fit rows only; then the transformed nominal+binary columns are multiplied by sqrt(block_weight) so block_weight scales their share of the squared Euclidean distance (numeric block unchanged)",
+        "block_weight_nominal_binary": 0.5,
+        "block_scale_factor_sqrt": 0.7071067811865476,
+        "fixed_estimator": "KNeighborsClassifier(metric='euclidean')"
+      },
+      "selection_rule": "per family, highest unrounded mean CV Macro-F1; exact tie -> first in grid order",
+      "sources": {
+        "selection": {
+          "path": "outputs/q2b/q2b_selected.json",
+          "sha256": "58f3a2a5b2c81e559fba96cbf913b97bcb67b8a3ee50b221e592700b3c64d4e0",
+          "key": "selected/knn"
+        },
+        "oof_predictions": {
+          "path": "outputs/q2b/q2b_oof_predictions.csv",
+          "sha256": "238bf6f390670d97f94dafc95f2d25d970f79e7fa292ad725904038d96f34d04",
+          "format": "wide"
+        },
+        "fold_scores": {
+          "path": "outputs/q2b/q2b_grid_fold_scores.csv",
+          "sha256": "9d77071c6cfd2afcb3c40366391eef158d6d658f6432562d97e5f3da615101df",
+          "metric_columns": [
+            "macro_f1",
+            "accuracy"
+          ]
+        }
+      },
+      "validation_predictions_for_later": {
+        "path": "outputs/q2c/q2c_predictions_knn.csv",
+        "exists": true,
+        "read_in_this_run": false
+      }
+    },
+    {
+      "model": "decision_tree",
+      "label": "Decision Tree",
+      "family_type": "tree",
+      "candidate_id": "dt_gini_d12_leaf15_ccp0.0005",
+      "frozen_in": "Q4(b)",
+      "params": {
+        "criterion": "gini",
+        "max_depth": 12,
+        "min_samples_leaf": 15,
+        "ccp_alpha": 0.0005
+      },
+      "preprocessing": {
+        "profile": "tree",
+        "description": "tree profile: numeric+ordinal median impute (no scaling); nominal most-frequent impute -> one-hot (unknown -> all zeros); binary most-frequent impute kept 0/1; fitted on fit rows only",
+        "fixed_estimator": "DecisionTreeClassifier(class_weight=None, random_state=463), other defaults"
+      },
+      "selection_rule": "highest mean CV Macro-F1; within 1e-12 of the best: fewer mean leaves, smaller max_depth (None last), larger min_samples_leaf, larger ccp_alpha, then gini",
+      "sources": {
+        "selection": {
+          "path": "outputs/q4b/q4b_selection.json",
+          "sha256": "d0c57bc4e15188eeb2ab02e64aad56531bcee0179d904cabce9a96bdf37eb37a",
+          "key": "selected"
+        },
+        "oof_predictions": {
+          "path": "outputs/q4b/q4b_oof_predictions.csv",
+          "sha256": "f229dc8c24e8c6eda36401eadc35dbed41b56d22a6e5e927f834d31e12a7e9cc",
+          "format": "long"
+        },
+        "fold_scores": {
+          "path": "outputs/q4b/q4b_fold_scores.csv",
+          "sha256": "d2621d4d3b5b079fa519c2869543272e29dd89edac5d4019e2bef2749189804f",
+          "metric_columns": [
+            "cv_macro_f1",
+            "cv_accuracy"
+          ]
+        }
+      },
+      "validation_predictions_for_later": {
+        "path": "outputs/q4e/q4e_validation_predictions.csv",
+        "exists": true,
+        "read_in_this_run": false
+      }
+    },
+    {
+      "model": "random_forest",
+      "label": "Random Forest",
+      "family_type": "ensemble (bagging)",
+      "candidate_id": "rf_n100_d12_mf1.0",
+      "frozen_in": "Q4(c)",
+      "params": {
+        "n_estimators": 100,
+        "max_depth": 12,
+        "max_features": 1.0
+      },
+      "preprocessing": {
+        "profile": "tree",
+        "description": "tree profile: numeric+ordinal median impute (no scaling); nominal most-frequent impute -> one-hot (unknown -> all zeros); binary most-frequent impute kept 0/1; fitted on fit rows only",
+        "fixed_estimator": "RandomForestClassifier(bootstrap=True, max_samples=None, class_weight=None, n_jobs=1, random_state=463), other defaults"
+      },
+      "selection_rule": "highest mean CV Macro-F1; within 1e-12 of the best: fewer trees, shallower max_depth (None last), fewer columns (log2, sqrt, 1.0)",
+      "sources": {
+        "selection": {
+          "path": "outputs/q4c/q4c_selection_frozen.json",
+          "sha256": "efd50df49942f9fbf2074f8eea94670e141c292125b2a965bb68233e33366979",
+          "key": "selected"
+        },
+        "oof_predictions": {
+          "path": "outputs/q4c/q4c_oof_predictions.csv",
+          "sha256": "0b5c91ff637e0ca8fcdf2a95ced840b44500179f9aa88d27edb88951890975bc",
+          "format": "long"
+        },
+        "fold_scores": {
+          "path": "outputs/q4c/q4c_fold_scores.csv",
+          "sha256": "0e1b56ebdbdcbf134e715f57fbfb45f61df2f2621e81ae1b878b9de10e95c5b7",
+          "metric_columns": [
+            "cv_macro_f1",
+            "cv_accuracy"
+          ]
+        }
+      },
+      "validation_predictions_for_later": {
+        "path": "outputs/q4e/q4e_validation_predictions.csv",
+        "exists": true,
+        "read_in_this_run": false
+      }
+    },
+    {
+      "model": "adaboost",
+      "label": "AdaBoost",
+      "family_type": "ensemble (boosting)",
+      "candidate_id": "ada_n200_lr1",
+      "frozen_in": "Q4(d)",
+      "params": {
+        "n_estimators": 200,
+        "learning_rate": 1.0
+      },
+      "preprocessing": {
+        "profile": "tree",
+        "description": "tree profile: numeric+ordinal median impute (no scaling); nominal most-frequent impute -> one-hot (unknown -> all zeros); binary most-frequent impute kept 0/1; fitted on fit rows only",
+        "fixed_estimator": "AdaBoostClassifier(random_state=463) defaults: depth-1 stump, algorithm='deprecated' (= SAMME in sklearn 1.6)"
+      },
+      "selection_rule": "per family: highest mean CV Macro-F1; within 1e-12 of the best: fewer n_estimators, then smaller learning_rate",
+      "sources": {
+        "selection": {
+          "path": "outputs/q4d/q4d_selection_frozen.json",
+          "sha256": "7a8a13db9b93f4eba8c488cb7747bc5aa7bc3470aa008832eecb610251356331",
+          "key": "selected/adaboost"
+        },
+        "oof_predictions": {
+          "path": "outputs/q4d/q4d_oof_predictions.csv",
+          "sha256": "8b8240eba10ed6c39bedcdb4e28523d6a04d62c697f07b356ae53b84f8b2db05",
+          "format": "long"
+        },
+        "fold_scores": {
+          "path": "outputs/q4d/q4d_fold_scores.csv",
+          "sha256": "f7728e38dbbcbdca9cf4c9019b6d77b2c40e9122d600f96bde0930817bee6ba5",
+          "metric_columns": [
+            "cv_macro_f1",
+            "cv_accuracy"
+          ]
+        }
+      },
+      "validation_predictions_for_later": {
+        "path": "outputs/q4e/q4e_validation_predictions.csv",
+        "exists": true,
+        "read_in_this_run": false
+      }
+    },
+    {
+      "model": "gradient_boosting",
+      "label": "Gradient Boosting",
+      "family_type": "ensemble (boosting)",
+      "candidate_id": "gb_n200_lr0.1",
+      "frozen_in": "Q4(d)",
+      "params": {
+        "n_estimators": 200,
+        "learning_rate": 0.1
+      },
+      "preprocessing": {
+        "profile": "tree",
+        "description": "tree profile: numeric+ordinal median impute (no scaling); nominal most-frequent impute -> one-hot (unknown -> all zeros); binary most-frequent impute kept 0/1; fitted on fit rows only",
+        "fixed_estimator": "GradientBoostingClassifier(random_state=463) defaults: loss='log_loss', max_depth=3, subsample=1.0"
+      },
+      "selection_rule": "per family: highest mean CV Macro-F1; within 1e-12 of the best: fewer n_estimators, then smaller learning_rate",
+      "sources": {
+        "selection": {
+          "path": "outputs/q4d/q4d_selection_frozen.json",
+          "sha256": "7a8a13db9b93f4eba8c488cb7747bc5aa7bc3470aa008832eecb610251356331",
+          "key": "selected/gradient_boosting"
+        },
+        "oof_predictions": {
+          "path": "outputs/q4d/q4d_oof_predictions.csv",
+          "sha256": "8b8240eba10ed6c39bedcdb4e28523d6a04d62c697f07b356ae53b84f8b2db05",
+          "format": "long"
+        },
+        "fold_scores": {
+          "path": "outputs/q4d/q4d_fold_scores.csv",
+          "sha256": "f7728e38dbbcbdca9cf4c9019b6d77b2c40e9122d600f96bde0930817bee6ba5",
+          "metric_columns": [
+            "cv_macro_f1",
+            "cv_accuracy"
+          ]
+        }
+      },
+      "validation_predictions_for_later": {
+        "path": "outputs/q4e/q4e_validation_predictions.csv",
+        "exists": true,
+        "read_in_this_run": false
+      }
+    }
+  ],
+  "n_checks": 176,
+  "n_failed": 0,
+  "environment": {
+    "python": "3.9.6",
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "sklearn": "1.6.1",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3"
+  }
+}

@@ -1,0 +1,13 @@
+row_id,pair,top3_zero_baseline,top3_mean_baseline,n_top3_shared,mean_baseline_top1_value
+4263,Dropout->Enrolled,"Previous qualification, Curricular units 1st sem (enrolled), Mother's qualification","Curricular units 1st sem (enrolled), Previous qualification, Daytime/evening attendance",2,0.347
+4091,Dropout->Enrolled,"Application mode, Curricular units 1st sem (evaluations), Previous qualification","Application mode, Curricular units 1st sem (evaluations), Curricular units 1st sem (enrolled)",2,0.789
+2918,Dropout->Graduate,"Curricular units 1st sem (approved), Application mode, Nacionality","Curricular units 1st sem (approved), Daytime/evening attendance, Application mode",2,8.918
+856,Dropout->Graduate,"Curricular units 1st sem (approved), Course, Curricular units 1st sem (evaluations)","Curricular units 1st sem (approved), Course, Curricular units 1st sem (evaluations)",3,1.231
+1727,Enrolled->Dropout,"Course, Father's occupation, Curricular units 1st sem (approved)","Course, Curricular units 1st sem (approved), Previous qualification",2,0.87
+3335,Enrolled->Dropout,"Curricular units 1st sem (approved), Curricular units 1st sem (grade), Course","Curricular units 1st sem (approved), Curricular units 1st sem (grade), Course",3,1.64
+3098,Enrolled->Graduate,"Course, Application mode, Curricular units 1st sem (approved)","Course, Curricular units 1st sem (approved), Application mode",3,0.66
+1633,Enrolled->Graduate,"Curricular units 1st sem (approved), Course, Curricular units 1st sem (grade)","Curricular units 1st sem (approved), Course, Mother's qualification",2,5.079
+3275,Graduate->Dropout,"Curricular units 1st sem (enrolled), Curricular units 1st sem (credited), Curricular units 1st sem (evaluations)","Curricular units 1st sem (enrolled), Curricular units 1st sem (credited), Curricular units 1st sem (evaluations)",3,4.353
+684,Graduate->Dropout,"Curricular units 1st sem (enrolled), Age at enrollment, Curricular units 1st sem (evaluations)","Curricular units 1st sem (enrolled), Age at enrollment, Curricular units 1st sem (evaluations)",3,2.857
+1185,Graduate->Enrolled,"Curricular units 1st sem (evaluations), Daytime/evening attendance, Mother's qualification","Curricular units 1st sem (evaluations), Mother's qualification, Father's occupation",2,0.582
+2280,Graduate->Enrolled,"Curricular units 1st sem (evaluations), Curricular units 1st sem (enrolled), Father's qualification","Curricular units 1st sem (evaluations), Curricular units 1st sem (enrolled), Father's qualification",3,5.879

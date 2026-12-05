@@ -1,0 +1,145 @@
+{
+  "question": "Q2(b) hyperparameter and representation grid (5 saved train folds)",
+  "selection_rule": "per family, highest unrounded mean CV Macro-F1; exact tie -> first in grid order",
+  "grid": {
+    "logreg": {
+      "C": [
+        0.01,
+        0.1,
+        1,
+        10,
+        100
+      ],
+      "class_weight": [
+        "None",
+        "balanced"
+      ],
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 463
+    },
+    "gnb": {
+      "var_smoothing": [
+        1e-11,
+        1e-09,
+        1e-07,
+        1e-05,
+        0.001,
+        0.1
+      ],
+      "representation": [
+        "raw",
+        "log1p"
+      ],
+      "log1p_columns": [
+        "Curricular units 1st sem (credited)",
+        "Curricular units 1st sem (enrolled)",
+        "Curricular units 1st sem (evaluations)",
+        "Curricular units 1st sem (approved)",
+        "Curricular units 1st sem (without evaluations)"
+      ]
+    },
+    "knn": {
+      "n_neighbors": [
+        3,
+        5,
+        9,
+        15,
+        25,
+        41,
+        65
+      ],
+      "weights": [
+        "uniform",
+        "distance"
+      ],
+      "block_weight_nominal_binary": [
+        0.5,
+        1,
+        2
+      ],
+      "metric": "euclidean"
+    }
+  },
+  "n_candidates": 64,
+  "n_fits": 320,
+  "rows_used": "train split only (2,654 rows), 5 saved folds; validation and final test not used",
+  "selected": {
+    "logreg": {
+      "candidate_id": "lr_C0.1_cwbalanced",
+      "family": "logreg",
+      "C": 0.1,
+      "class_weight": "balanced",
+      "grid_order": 3,
+      "macro_f1_mean": 0.636575871814202,
+      "macro_f1_sd_sample": 0.023791850984675546,
+      "accuracy_mean": 0.68123156735245,
+      "accuracy_sd_sample": 0.019451167046490143
+    },
+    "gnb": {
+      "candidate_id": "gnb_vs1e-03_raw",
+      "family": "gnb",
+      "grid_order": 18,
+      "var_smoothing": 0.001,
+      "representation": "raw",
+      "macro_f1_mean": 0.5645474789422795,
+      "macro_f1_sd_sample": 0.034847774706979154,
+      "accuracy_mean": 0.631880041218065,
+      "accuracy_sd_sample": 0.01382068908784266
+    },
+    "knn": {
+      "candidate_id": "knn_k9_uniform_b0.5",
+      "family": "knn",
+      "grid_order": 34,
+      "n_neighbors": 9.0,
+      "weights": "uniform",
+      "block_weight": 0.5,
+      "macro_f1_mean": 0.5629056547626299,
+      "macro_f1_sd_sample": 0.02169640980142652,
+      "accuracy_mean": 0.6782176740219593,
+      "accuracy_sd_sample": 0.015709584631515453
+    }
+  },
+  "ties": {
+    "gnb": {
+      "n_exact_ties_at_best": 1,
+      "gap_to_second": 0.0012824394220156687
+    },
+    "knn": {
+      "n_exact_ties_at_best": 1,
+      "gap_to_second": 0.0013909601095264401
+    },
+    "logreg": {
+      "n_exact_ties_at_best": 1,
+      "gap_to_second": 0.004506039737437351
+    }
+  },
+  "majority_dummy_reference_q2a": {
+    "macro_f1": {
+      "mean": 0.2219988833054159,
+      "sd_sample": 0.0001248502499999
+    },
+    "accuracy": {
+      "mean": 0.4992467043314501,
+      "sd_sample": 0.0004211050805084
+    }
+  },
+  "knn_reference_check": {
+    "n_pred": 111468,
+    "n_mismatch": 0,
+    "n_mismatch_unexplained": 0
+  },
+  "n_checks": 26,
+  "n_failed": 0,
+  "inputs_sha256": {
+    "student_splits.csv": "b6333eae2973a0357b610db97cc4ba7a1f6fb415e714694150e005ece4e38032",
+    "q2a_fold_scores.csv": "ce3d0759b40e61f2bbe02c9b1c881d3fdc19f8e8e4ba273dee314dcdcfb15a60",
+    "q2a_oof_predictions.csv": "cda4ebe501ae78449d28c92e73bf26e05aa78dc13dfaacb979ba8b2c532834da"
+  },
+  "environment": {
+    "python": "3.9.6",
+    "sklearn": "1.6.1",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3"
+  }
+}

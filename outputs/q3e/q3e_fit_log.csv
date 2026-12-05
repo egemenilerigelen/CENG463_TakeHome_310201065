@@ -1,0 +1,6 @@
+model,n_fit,n_validation,convergence_warnings,fit_runtime_warnings,predict_runtime_warnings,predictions_finite,train_rmse_in_sample,max_abs_diff_vs_einsum_prediction,scaler_rows_seen,scaler_mean_matches_train,inputs_ok,ridge_max_abs_coef_diff_vs_normal_eq,ridge_abs_intercept_diff_vs_normal_eq,lasso_n_iter,tree_realised_depth,tree_n_leaves,max_abs_diff_vs_leaf_value
+dummy_mean,618,206,0,0,0,True,16.73268758036068,,,,,,,,,,
+ols,618,206,0,0,3,True,10.2705795441698,7.105427357601002e-15,618.0,True,True,,,,,,
+ridge,618,206,0,3,3,True,10.273803895570842,7.105427357601002e-15,618.0,True,True,1.127986593019159e-13,0.0,,,,
+lasso,618,206,0,0,3,True,10.27122747517672,7.105427357601002e-15,618.0,True,True,,,134.0,,,
+tree,618,206,0,0,0,True,1.676205380848745,,,,,,,,12.0,430.0,0.0

@@ -1,0 +1,6 @@
+fold,n_fit,n_cv_val,n_split_groups_fit,n_split_groups_cv_val,split_group_intersection,mix_group_intersection,row_intersection,fit_rows_all_train,cv_rows_all_train,scaler_n_samples_seen,n_samples_seen_match,max_abs_mean_diff,max_rel_var_diff,max_abs_transform_diff_cv_val,scaler_inputs_eq_8_features,output_shape_cv_val
+0,489,129,150,38,0,0,0,True,True,489,True,0.0,0.0,0.0,True,129x8
+1,494,124,150,38,0,0,0,True,True,494,True,0.0,0.0,0.0,True,124x8
+2,503,115,150,38,0,0,0,True,True,503,True,0.0,0.0,0.0,True,115x8
+3,503,115,151,37,0,0,0,True,True,503,True,0.0,0.0,0.0,True,115x8
+4,483,135,151,37,0,0,0,True,True,483,True,0.0,0.0,0.0,True,135x8

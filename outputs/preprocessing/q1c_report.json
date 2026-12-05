@@ -1,0 +1,126 @@
+{
+  "question": "Q1(c) leakage-safe preprocessing",
+  "n_checks": 264,
+  "n_failed": 0,
+  "profiles": {
+    "scaled": {
+      "models": "Logistic Regression, k-NN",
+      "n_out_cols_min": 193,
+      "n_out_cols_max": 205
+    },
+    "tree": {
+      "models": "Decision tree, random forest, gradient boosting",
+      "n_out_cols_min": 193,
+      "n_out_cols_max": 205
+    },
+    "gnb": {
+      "models": "Gaussian Naive Bayes",
+      "n_out_cols_min": 10,
+      "n_out_cols_max": 10
+    }
+  },
+  "blocks": {
+    "numeric": [
+      "Age at enrollment",
+      "Application order",
+      "Previous qualification (grade)",
+      "Admission grade",
+      "Curricular units 1st sem (credited)",
+      "Curricular units 1st sem (enrolled)",
+      "Curricular units 1st sem (evaluations)",
+      "Curricular units 1st sem (approved)",
+      "Curricular units 1st sem (grade)",
+      "Curricular units 1st sem (without evaluations)"
+    ],
+    "nominal": [
+      "Marital status",
+      "Nacionality",
+      "Mother's qualification",
+      "Father's qualification",
+      "Mother's occupation",
+      "Father's occupation",
+      "Application mode",
+      "Course",
+      "Previous qualification"
+    ],
+    "binary": [
+      "Displaced",
+      "Gender",
+      "International",
+      "Educational special needs",
+      "Daytime/evening attendance"
+    ]
+  },
+  "stress": {
+    "A": "first-semester block NaN + every nominal column set to code 99999 (unseen)",
+    "B": "every binary flag NaN"
+  },
+  "rows_used": "train split only for feature checks and preprocessing (5 saved folds)",
+  "inputs_sha256": {
+    "student_splits.csv": "b6333eae2973a0357b610db97cc4ba7a1f6fb415e714694150e005ece4e38032",
+    "uci697_student_dropout.zip": "e90e55fd65ec462ae283ebeb2cca409319e3460ed898d8754f62fb35cc83a65d"
+  },
+  "data_access": {
+    "raw_archive": {
+      "path": "data/raw/uci697_student_dropout.zip",
+      "sha256": "e90e55fd65ec462ae283ebeb2cca409319e3460ed898d8754f62fb35cc83a65d",
+      "pinned_sha256_matched": true
+    },
+    "membership": {
+      "path": "outputs/splits/student_splits.csv",
+      "sha256": "b6333eae2973a0357b610db97cc4ba7a1f6fb415e714694150e005ece4e38032",
+      "approved_sha256_matched": true
+    },
+    "approval_rule": "raw archive sha256 == pinned and membership sha256 == approved",
+    "sha256_scope": "whole-file byte digests for integrity, taken before parsing; no field is parsed by hashing; parsing uses the same bytes",
+    "membership_fields_read_all_rows": [
+      "row_id",
+      "split",
+      "cv_fold"
+    ],
+    "membership_target_read": "train lines only (2654 rows), compared with raw Target",
+    "raw_lines_parsed": "train rows only (2654 of 4424 records); val/test lines skipped",
+    "raw_columns_parsed": [
+      "Marital status",
+      "Nacionality",
+      "Displaced",
+      "Gender",
+      "Age at enrollment",
+      "International",
+      "Mother's qualification",
+      "Father's qualification",
+      "Mother's occupation",
+      "Father's occupation",
+      "Educational special needs",
+      "Application mode",
+      "Application order",
+      "Course",
+      "Daytime/evening attendance",
+      "Previous qualification",
+      "Previous qualification (grade)",
+      "Admission grade",
+      "Curricular units 1st sem (credited)",
+      "Curricular units 1st sem (enrolled)",
+      "Curricular units 1st sem (evaluations)",
+      "Curricular units 1st sem (approved)",
+      "Curricular units 1st sem (grade)",
+      "Curricular units 1st sem (without evaluations)",
+      "Target"
+    ],
+    "splits_parsed": [
+      "train"
+    ],
+    "n_records_metadata": {
+      "train": 2654,
+      "val": 885,
+      "test": 885
+    }
+  },
+  "synthetic_inputs": false,
+  "environment": {
+    "python": "3.9.6",
+    "sklearn": "1.6.1",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "question": "Q5(c) paired bootstrap CI, clean validation Macro-F1, LR - GB (task 23)",
+  "command": "python scripts/q5c_bootstrap.py",
+  "class_order": [
+    "Dropout",
+    "Enrolled",
+    "Graduate"
+  ],
+  "seed": 463,
+  "n_resamples": 5000,
+  "inputs_sha256": {
+    "q5a_manifest": {
+      "path": "outputs/q5a/q5a_candidate_manifest.json",
+      "sha256": "4a1ebb1730309d259d5b8efb8aec4b66105fee008daea3a79524676e55bd6b6b"
+    },
+    "q5a_summary": {
+      "path": "outputs/q5a/q5a_cv_summary.csv",
+      "sha256": "7e42c19c60454c2631ffddbd6b3533f23c3826f14901075ae0a00635de22d0e1"
+    },
+    "q4e_frozen": {
+      "path": "outputs/q4e/q4e_frozen_settings.csv",
+      "sha256": "312af6632c321bd5a737c8b91f8327ad645c80b070bf565f8fe976d1cae3c9a5"
+    },
+    "q4e_pred": {
+      "path": "outputs/q4e/q4e_validation_predictions.csv",
+      "sha256": "d59ea3a118c1a70e207b9b8be5b354ea6ed6ca84a1a281aaa9b0faf647761c41"
+    },
+    "q4e_scores": {
+      "path": "outputs/q4e/q4e_validation_scores.csv",
+      "sha256": "bcf7b714e233b5c62e8534b40879ea2164142d7814e7b5974af2aa66937812fc"
+    },
+    "q5b_scores": {
+      "path": "outputs/q5b/q5b_scores.csv",
+      "sha256": "5d4a67b6aeea9021af47f613c6d23f207b3a409da7d20f054c03a90f588ccae6"
+    },
+    "splits": {
+      "path": "outputs/splits/student_splits.csv",
+      "sha256": "b6333eae2973a0357b610db97cc4ba7a1f6fb415e714694150e005ece4e38032"
+    }
+  },
+  "fields_read": {
+    "splits/student_splits.csv": "row_id and split only (text before the third comma); SHA-256 is a byte-level integrity digest of the whole file",
+    "q4e_validation_predictions.csv": "model, row_id, y_true, y_pred of logreg and gradient_boosting"
+  },
+  "not_read": [
+    "raw data archives",
+    "test inputs and labels",
+    "Q2(c) prediction files"
+  ],
+  "outputs": [
+    "q5c_paired_predictions.csv",
+    "q5c_bootstrap_replicates.csv",
+    "q5c_summary.json",
+    "q5c_checks.csv",
+    "q5c_manifest.json"
+  ],
+  "n_checks": 22,
+  "n_failed": 0,
+  "environment": {
+    "python": "3.9.6",
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "sklearn": "1.6.1",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3"
+  }
+}

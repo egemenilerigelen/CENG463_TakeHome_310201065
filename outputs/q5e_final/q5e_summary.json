@@ -1,0 +1,89 @@
+{
+  "mode": "final",
+  "label": "FINAL single pass on the held-out test split (fit = train + validation).",
+  "selected_candidate_id": "lr_C0.1_cwbalanced",
+  "selected_basis": "pretest freeze (Q5(d) baseline rule)",
+  "fit": {
+    "splits": [
+      "train",
+      "val"
+    ],
+    "rows": 3539
+  },
+  "evaluate": {
+    "split": "test",
+    "rows": 885
+  },
+  "table": [
+    {
+      "candidate_id": "lr_C0.1_cwbalanced",
+      "model": "logreg",
+      "n_eval": 885,
+      "macro_f1": 0.6607513209986002,
+      "accuracy": 0.7005649717514124,
+      "macro_ovr_roc_auc": 0.8555665181463015,
+      "q5d_baseline_rank": 1,
+      "selected_by_pretest_freeze": true
+    },
+    {
+      "candidate_id": "dt_gini_d12_leaf15_ccp0.0005",
+      "model": "decision_tree",
+      "n_eval": 885,
+      "macro_f1": 0.611787942466091,
+      "accuracy": 0.6949152542372882,
+      "macro_ovr_roc_auc": 0.8138732260022462,
+      "q5d_baseline_rank": 2,
+      "selected_by_pretest_freeze": false
+    },
+    {
+      "candidate_id": "gb_n200_lr0.1",
+      "model": "gradient_boosting",
+      "n_eval": 885,
+      "macro_f1": 0.6538277367209421,
+      "accuracy": 0.7423728813559322,
+      "macro_ovr_roc_auc": 0.859595648181768,
+      "q5d_baseline_rank": 3,
+      "selected_by_pretest_freeze": false
+    },
+    {
+      "candidate_id": "rf_n100_d12_mf1.0",
+      "model": "random_forest",
+      "n_eval": 885,
+      "macro_f1": 0.6361410585117716,
+      "accuracy": 0.7412429378531074,
+      "macro_ovr_roc_auc": 0.8460802990745998,
+      "q5d_baseline_rank": 4,
+      "selected_by_pretest_freeze": false
+    },
+    {
+      "candidate_id": "ada_n200_lr1",
+      "model": "adaboost",
+      "n_eval": 885,
+      "macro_f1": 0.6178524041262483,
+      "accuracy": 0.7231638418079096,
+      "macro_ovr_roc_auc": 0.834134582001483,
+      "q5d_baseline_rank": 5,
+      "selected_by_pretest_freeze": false
+    },
+    {
+      "candidate_id": "gnb_vs1e-03_raw",
+      "model": "gnb",
+      "n_eval": 885,
+      "macro_f1": 0.5519428642991969,
+      "accuracy": 0.6259887005649718,
+      "macro_ovr_roc_auc": 0.7385856990910141,
+      "q5d_baseline_rank": 6,
+      "selected_by_pretest_freeze": false
+    },
+    {
+      "candidate_id": "knn_k9_uniform_b0.5",
+      "model": "knn",
+      "n_eval": 885,
+      "macro_f1": 0.5604306651571337,
+      "accuracy": 0.6757062146892655,
+      "macro_ovr_roc_auc": 0.7757078587856653,
+      "q5d_baseline_rank": 7,
+      "selected_by_pretest_freeze": false
+    }
+  ]
+}

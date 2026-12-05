@@ -1,0 +1,36 @@
+check,n_rows,percent,note
+Application order == 0,1,0.023,"UCI text says 0=first choice, but 3026 rows use 1; 0 looks anomalous"
+Application order == 9,1,0.023,single extreme value
+"Previous qualification (grade) outside [0,200]",0,0.0,
+"Admission grade outside [0,200]",0,0.0,
+Admission grade < 95,0,0.0,95 is the usual national minimum; informational
+Age at enrollment < 17,0,0.0,
+Age at enrollment >= 50,59,1.334,plausible but rare
+Nacionality==1 (Portuguese) & International==1,0,0.0,
+Nacionality!=1 & International==0,0,0.0,
+Evening course code (8014/9991) & daytime attendance==1,0,0.0,
+Daytime-only course code & evening attendance==0,0,0.0,
+"1st: grade outside [0,20]",0,0.0,
+1st: enrolled == 0,180,4.069,no curricular units enrolled
+1st: enrolled == 0 & credited > 0,0,0.0,only credited units
+1st: enrolled == 0 & credited == 0,180,4.069,empty academic record for the semester
+1st: approved > enrolled,0,0.0,
+1st: without evaluations > enrolled,0,0.0,
+1st: enrolled > 0 & evaluations == 0,169,3.82,
+1st: approved == 0 & grade > 0,0,0.0,
+1st: approved > 0 & grade == 0,0,0.0,
+1st: grade == 0 (structural zero: no approved unit),718,16.23,"0 encodes 'no grade', not a real 0/20 average"
+1st: 0 < grade < 10 & approved > 0,1,0.023,average below pass mark despite approved units
+"2nd: grade outside [0,20]",0,0.0,
+2nd: enrolled == 0,180,4.069,no curricular units enrolled
+2nd: enrolled == 0 & credited > 0,0,0.0,only credited units
+2nd: enrolled == 0 & credited == 0,180,4.069,empty academic record for the semester
+2nd: approved > enrolled,0,0.0,
+2nd: without evaluations > enrolled,3,0.068,
+2nd: enrolled > 0 & evaluations == 0,221,4.995,
+2nd: approved == 0 & grade > 0,0,0.0,
+2nd: approved > 0 & grade == 0,0,0.0,
+2nd: grade == 0 (structural zero: no approved unit),870,19.665,"0 encodes 'no grade', not a real 0/20 average"
+2nd: 0 < grade < 10 & approved > 0,0,0.0,average below pass mark despite approved units
+1st & 2nd semester records both empty,180,4.069,
+1st empty record & Course==171,180,4.069,180 of 215 students of this course (83.7%)

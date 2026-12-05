@@ -1,0 +1,22 @@
+check,pass,detail
+"raw archive hash pinned; one line per record (4,424 + header)",True,lines=4425
+"analysis frame = the 2,654 train rows only; columns = 24 inputs + Target (+ row_id, cv_fold)",True,
+raw train labels == membership-file train labels (only train lines parsed),True,
+"no excluded field (2nd semester, ambiguous-time, row_id, split, cv_fold, Target) is a model input",True,
+"5 folds: sizes 531/531/531/531/530, every train row held out once, fit/eval disjoint",True,
+2 families x 16 candidates x 5 folds = 160 fits; every candidate uses the same 5 evaluation sets,True,
+"every fit: fit/eval disjoint, 0 rows outside train; 24 raw inputs in fixed order",True,
+imputation statistics and one-hot categories learned from each fit's rows (160/160),True,
+"AdaBoost: depth-1 stumps (max tree depth 1), Q4(a) default algorithm param ('deprecated' = SAMME), 1 tree per stage; total trees == realised stages",True,
+"Gradient Boosting: log_loss, depth <= 3, 3 trees per stage, all stages realised, init prior from fit labels",True,
+AdaBoost early stops recorded (stages_realized < requested),True,0 of 80 AdaBoost fits stopped early {}
+classes cover CLASS_ORDER; probabilities sum to 1; prediction == argmax probability; no warnings,True,
+adaboost 50/1 reproduces Q4(a) OOF classes and probabilities exactly,True,
+adaboost default fold Macro-F1 / Accuracy == Q4(a) fold scores (exact),True,
+gradient_boosting 100/0.1 reproduces Q4(a) OOF classes and probabilities exactly,True,
+gradient_boosting default fold Macro-F1 / Accuracy == Q4(a) fold scores (exact),True,
+"selection per family: best mean CV Macro-F1, ties -> fewer n_estimators then smaller learning_rate",True,"{'adaboost': 'ada_n200_lr1 ties=1 gap=0.003795', 'gradient_boosting': 'gb_n200_lr0.1 ties=1 gap=0.006338'}"
+staged predictions of the 200-stage fits at stages 25/50/100 == separate fits (n_estimators is a stage axis),True,120/120 equal
+one-axis comparisons: 4 fixed levels x 5 folds = 20 pairs per level; reference diffs are 0,True,
+"default + selected OOF files: 2,654 unique rows each; fold scores and mean/SD recomputed",True,4 candidates saved
+grid summary and figure source table reproduce from the fold table (32 candidates),True,

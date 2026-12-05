@@ -1,0 +1,27 @@
+check,pass,detail
+"VALID inputs == FEATURES_MAIN (24), no 2nd-semester/ambiguous field",True,
+INVALID_SEM2 minus VALID == exactly the six FEATURES_LEAKAGE_ONLY fields,True,"['Curricular units 2nd sem (approved)', 'Curricular units 2nd sem (credited)', 'Curricular units 2nd sem (enrolled)', 'Curricular units 2nd sem (evaluations)', 'Curricular units 2nd sem (grade)', 'Curricular units 2nd sem (without evaluations)']"
+no ambiguous-time / id / label column in INVALID_SEM2,True,
+fold 0: fit and eval row_ids identical across conditions,True,
+fold 0: fit/eval disjoint and from train split only,True,
+fold 1: fit and eval row_ids identical across conditions,True,
+fold 1: fit/eval disjoint and from train split only,True,
+fold 2: fit and eval row_ids identical across conditions,True,
+fold 2: fit/eval disjoint and from train split only,True,
+fold 3: fit and eval row_ids identical across conditions,True,
+fold 3: fit/eval disjoint and from train split only,True,
+fold 4: fit and eval row_ids identical across conditions,True,
+fold 4: fit/eval disjoint and from train split only,True,
+every pipeline fitted on exactly its fit rows (scaler n_samples_seen == n_fit),True,
+model class order == CLASS_ORDER,True,
+"raw inputs per condition: VALID 24, INVALID_SEM2 30",True,
+fitted transformers: INVALID_SEM2 adds only the six 2nd-semester columns in every fold,True,
+2nd-semester columns enter the numeric (scaled) block,True,
+one-hot width identical across conditions within each fold (same fit rows),True,
+VALID: every train row predicted exactly once out-of-fold,True,2654
+INVALID_SEM2: every train row predicted exactly once out-of-fold,True,2654
+coefficients/inputs finite; decision values and predictions match BLAS-free einsum,True,"spurious BLAS RuntimeWarnings=6444, max|coef|=2.19"
+no convergence warning,True,max n_iter=107 / 2000
+"written OOF file read back: columns, row_id, fold, y_true, pred_VALID, pred_INVALID_SEM2 identical to the in-memory record",True,"rows=2654, differing cells={'row_id': 0, 'fold': 0, 'y_true': 0, 'pred_VALID': 0, 'pred_INVALID_SEM2': 0}"
+"fold Macro-F1/Accuracy of both conditions recomputed from the written OOF file (atol=1e-12, rtol=0)",True,max|diff|=0
+"summary records are strict JSON (no NaN/Infinity); n_folds_positive null for the four condition rows, integer count of positive folds for the two paired-difference rows",True,"[None, None, 5, None, None, 5]"

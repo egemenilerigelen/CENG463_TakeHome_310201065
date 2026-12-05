@@ -1,0 +1,22 @@
+check,pass,detail
+analysis frame holds only train + validation rows (test rows dropped after load),True,train=2654 val=885 test_ids_excluded=885
+"split sizes 2,654 train / 885 validation, disjoint",True,
+"model inputs = the 24 fixed raw inputs (FEATURES_MAIN, 18 enrollment + 6 first-semester)",True,
+"no excluded column (2nd semester, ambiguous-time, Target, row_id, split, cv_fold) is a model input",True,[]
+"LR reference = frozen Q2(b) selection C=0.1, class_weight='balanced'",True,"{'candidate_id': 'lr_C0.1_cwbalanced', 'family': 'logreg', 'C': 0.1, 'class_weight': 'balanced'}"
+"every fit: fit/eval rows disjoint, CV rows from train only, validation fit=train eval=val, 0 test rows",True,30 fits
+fold sizes 531/531/531/531/530; each train row is held out in exactly one fold,True,
+"every pipeline received exactly the 24 raw inputs, in the fixed order",True,
+transformed columns come only from the 24 inputs; estimator width == transformed width,True,"{'cv_fold0': np.int64(193), 'cv_fold1': np.int64(203), 'cv_fold2': np.int64(199), 'cv_fold3': np.int64(200), 'cv_fold4': np.int64(205), 'validation': np.int64(211)}"
+imputation (median / most frequent) and one-hot categories learned from each fit's rows,True,
+"LR scaler: n_samples_seen, mean and variance from each fit's rows; tree pipelines have no scaler",True,
+decision tree root saw all fit rows; gradient boosting prior == fit-label frequencies,True,
+LR: no convergence warning in any fit,True,max n_iter=51
+model.classes_ cover CLASS_ORDER; probabilities re-ordered; rows sum to 1; argmax == prediction,True,
+"OOF file: 2,654 unique train rows per model, cv_fold and y_true match the split file",True,
+"validation file: the same 885 validation rows per model, y_true matches the split file",True,
+no final-test row_id in any prediction or membership role,True,
+fold and validation scores reproduce from the saved prediction files,True,
+summary mean / sample SD (ddof=1) reproduce from the fold table,True,
+LR reference OOF predictions == saved Q2(b) OOF predictions of lr_C0.1_cwbalanced,True,
+LR reference validation predictions/probabilities == saved Q2(c) logreg predictions,True,max |dp|=0.00e+00

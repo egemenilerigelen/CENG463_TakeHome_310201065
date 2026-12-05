@@ -1,0 +1,291 @@
+model,fold,raw_input_column,block
+logreg,0,Marital status,nom
+logreg,0,Nacionality,nom
+logreg,0,Displaced,bin
+logreg,0,Gender,bin
+logreg,0,Age at enrollment,num
+logreg,0,International,bin
+logreg,0,Mother's qualification,nom
+logreg,0,Father's qualification,nom
+logreg,0,Mother's occupation,nom
+logreg,0,Father's occupation,nom
+logreg,0,Educational special needs,bin
+logreg,0,Application mode,nom
+logreg,0,Application order,num
+logreg,0,Course,nom
+logreg,0,Daytime/evening attendance,bin
+logreg,0,Previous qualification,nom
+logreg,0,Previous qualification (grade),num
+logreg,0,Admission grade,num
+logreg,0,Curricular units 1st sem (credited),num
+logreg,0,Curricular units 1st sem (enrolled),num
+logreg,0,Curricular units 1st sem (evaluations),num
+logreg,0,Curricular units 1st sem (approved),num
+logreg,0,Curricular units 1st sem (grade),num
+logreg,0,Curricular units 1st sem (without evaluations),num
+logreg,1,Marital status,nom
+logreg,1,Nacionality,nom
+logreg,1,Displaced,bin
+logreg,1,Gender,bin
+logreg,1,Age at enrollment,num
+logreg,1,International,bin
+logreg,1,Mother's qualification,nom
+logreg,1,Father's qualification,nom
+logreg,1,Mother's occupation,nom
+logreg,1,Father's occupation,nom
+logreg,1,Educational special needs,bin
+logreg,1,Application mode,nom
+logreg,1,Application order,num
+logreg,1,Course,nom
+logreg,1,Daytime/evening attendance,bin
+logreg,1,Previous qualification,nom
+logreg,1,Previous qualification (grade),num
+logreg,1,Admission grade,num
+logreg,1,Curricular units 1st sem (credited),num
+logreg,1,Curricular units 1st sem (enrolled),num
+logreg,1,Curricular units 1st sem (evaluations),num
+logreg,1,Curricular units 1st sem (approved),num
+logreg,1,Curricular units 1st sem (grade),num
+logreg,1,Curricular units 1st sem (without evaluations),num
+logreg,2,Marital status,nom
+logreg,2,Nacionality,nom
+logreg,2,Displaced,bin
+logreg,2,Gender,bin
+logreg,2,Age at enrollment,num
+logreg,2,International,bin
+logreg,2,Mother's qualification,nom
+logreg,2,Father's qualification,nom
+logreg,2,Mother's occupation,nom
+logreg,2,Father's occupation,nom
+logreg,2,Educational special needs,bin
+logreg,2,Application mode,nom
+logreg,2,Application order,num
+logreg,2,Course,nom
+logreg,2,Daytime/evening attendance,bin
+logreg,2,Previous qualification,nom
+logreg,2,Previous qualification (grade),num
+logreg,2,Admission grade,num
+logreg,2,Curricular units 1st sem (credited),num
+logreg,2,Curricular units 1st sem (enrolled),num
+logreg,2,Curricular units 1st sem (evaluations),num
+logreg,2,Curricular units 1st sem (approved),num
+logreg,2,Curricular units 1st sem (grade),num
+logreg,2,Curricular units 1st sem (without evaluations),num
+logreg,3,Marital status,nom
+logreg,3,Nacionality,nom
+logreg,3,Displaced,bin
+logreg,3,Gender,bin
+logreg,3,Age at enrollment,num
+logreg,3,International,bin
+logreg,3,Mother's qualification,nom
+logreg,3,Father's qualification,nom
+logreg,3,Mother's occupation,nom
+logreg,3,Father's occupation,nom
+logreg,3,Educational special needs,bin
+logreg,3,Application mode,nom
+logreg,3,Application order,num
+logreg,3,Course,nom
+logreg,3,Daytime/evening attendance,bin
+logreg,3,Previous qualification,nom
+logreg,3,Previous qualification (grade),num
+logreg,3,Admission grade,num
+logreg,3,Curricular units 1st sem (credited),num
+logreg,3,Curricular units 1st sem (enrolled),num
+logreg,3,Curricular units 1st sem (evaluations),num
+logreg,3,Curricular units 1st sem (approved),num
+logreg,3,Curricular units 1st sem (grade),num
+logreg,3,Curricular units 1st sem (without evaluations),num
+logreg,4,Marital status,nom
+logreg,4,Nacionality,nom
+logreg,4,Displaced,bin
+logreg,4,Gender,bin
+logreg,4,Age at enrollment,num
+logreg,4,International,bin
+logreg,4,Mother's qualification,nom
+logreg,4,Father's qualification,nom
+logreg,4,Mother's occupation,nom
+logreg,4,Father's occupation,nom
+logreg,4,Educational special needs,bin
+logreg,4,Application mode,nom
+logreg,4,Application order,num
+logreg,4,Course,nom
+logreg,4,Daytime/evening attendance,bin
+logreg,4,Previous qualification,nom
+logreg,4,Previous qualification (grade),num
+logreg,4,Admission grade,num
+logreg,4,Curricular units 1st sem (credited),num
+logreg,4,Curricular units 1st sem (enrolled),num
+logreg,4,Curricular units 1st sem (evaluations),num
+logreg,4,Curricular units 1st sem (approved),num
+logreg,4,Curricular units 1st sem (grade),num
+logreg,4,Curricular units 1st sem (without evaluations),num
+gnb,0,Age at enrollment,num
+gnb,0,Application order,num
+gnb,0,Previous qualification (grade),num
+gnb,0,Admission grade,num
+gnb,0,Curricular units 1st sem (credited),num
+gnb,0,Curricular units 1st sem (enrolled),num
+gnb,0,Curricular units 1st sem (evaluations),num
+gnb,0,Curricular units 1st sem (approved),num
+gnb,0,Curricular units 1st sem (grade),num
+gnb,0,Curricular units 1st sem (without evaluations),num
+gnb,1,Age at enrollment,num
+gnb,1,Application order,num
+gnb,1,Previous qualification (grade),num
+gnb,1,Admission grade,num
+gnb,1,Curricular units 1st sem (credited),num
+gnb,1,Curricular units 1st sem (enrolled),num
+gnb,1,Curricular units 1st sem (evaluations),num
+gnb,1,Curricular units 1st sem (approved),num
+gnb,1,Curricular units 1st sem (grade),num
+gnb,1,Curricular units 1st sem (without evaluations),num
+gnb,2,Age at enrollment,num
+gnb,2,Application order,num
+gnb,2,Previous qualification (grade),num
+gnb,2,Admission grade,num
+gnb,2,Curricular units 1st sem (credited),num
+gnb,2,Curricular units 1st sem (enrolled),num
+gnb,2,Curricular units 1st sem (evaluations),num
+gnb,2,Curricular units 1st sem (approved),num
+gnb,2,Curricular units 1st sem (grade),num
+gnb,2,Curricular units 1st sem (without evaluations),num
+gnb,3,Age at enrollment,num
+gnb,3,Application order,num
+gnb,3,Previous qualification (grade),num
+gnb,3,Admission grade,num
+gnb,3,Curricular units 1st sem (credited),num
+gnb,3,Curricular units 1st sem (enrolled),num
+gnb,3,Curricular units 1st sem (evaluations),num
+gnb,3,Curricular units 1st sem (approved),num
+gnb,3,Curricular units 1st sem (grade),num
+gnb,3,Curricular units 1st sem (without evaluations),num
+gnb,4,Age at enrollment,num
+gnb,4,Application order,num
+gnb,4,Previous qualification (grade),num
+gnb,4,Admission grade,num
+gnb,4,Curricular units 1st sem (credited),num
+gnb,4,Curricular units 1st sem (enrolled),num
+gnb,4,Curricular units 1st sem (evaluations),num
+gnb,4,Curricular units 1st sem (approved),num
+gnb,4,Curricular units 1st sem (grade),num
+gnb,4,Curricular units 1st sem (without evaluations),num
+knn,0,Marital status,nom
+knn,0,Nacionality,nom
+knn,0,Displaced,bin
+knn,0,Gender,bin
+knn,0,Age at enrollment,num
+knn,0,International,bin
+knn,0,Mother's qualification,nom
+knn,0,Father's qualification,nom
+knn,0,Mother's occupation,nom
+knn,0,Father's occupation,nom
+knn,0,Educational special needs,bin
+knn,0,Application mode,nom
+knn,0,Application order,num
+knn,0,Course,nom
+knn,0,Daytime/evening attendance,bin
+knn,0,Previous qualification,nom
+knn,0,Previous qualification (grade),num
+knn,0,Admission grade,num
+knn,0,Curricular units 1st sem (credited),num
+knn,0,Curricular units 1st sem (enrolled),num
+knn,0,Curricular units 1st sem (evaluations),num
+knn,0,Curricular units 1st sem (approved),num
+knn,0,Curricular units 1st sem (grade),num
+knn,0,Curricular units 1st sem (without evaluations),num
+knn,1,Marital status,nom
+knn,1,Nacionality,nom
+knn,1,Displaced,bin
+knn,1,Gender,bin
+knn,1,Age at enrollment,num
+knn,1,International,bin
+knn,1,Mother's qualification,nom
+knn,1,Father's qualification,nom
+knn,1,Mother's occupation,nom
+knn,1,Father's occupation,nom
+knn,1,Educational special needs,bin
+knn,1,Application mode,nom
+knn,1,Application order,num
+knn,1,Course,nom
+knn,1,Daytime/evening attendance,bin
+knn,1,Previous qualification,nom
+knn,1,Previous qualification (grade),num
+knn,1,Admission grade,num
+knn,1,Curricular units 1st sem (credited),num
+knn,1,Curricular units 1st sem (enrolled),num
+knn,1,Curricular units 1st sem (evaluations),num
+knn,1,Curricular units 1st sem (approved),num
+knn,1,Curricular units 1st sem (grade),num
+knn,1,Curricular units 1st sem (without evaluations),num
+knn,2,Marital status,nom
+knn,2,Nacionality,nom
+knn,2,Displaced,bin
+knn,2,Gender,bin
+knn,2,Age at enrollment,num
+knn,2,International,bin
+knn,2,Mother's qualification,nom
+knn,2,Father's qualification,nom
+knn,2,Mother's occupation,nom
+knn,2,Father's occupation,nom
+knn,2,Educational special needs,bin
+knn,2,Application mode,nom
+knn,2,Application order,num
+knn,2,Course,nom
+knn,2,Daytime/evening attendance,bin
+knn,2,Previous qualification,nom
+knn,2,Previous qualification (grade),num
+knn,2,Admission grade,num
+knn,2,Curricular units 1st sem (credited),num
+knn,2,Curricular units 1st sem (enrolled),num
+knn,2,Curricular units 1st sem (evaluations),num
+knn,2,Curricular units 1st sem (approved),num
+knn,2,Curricular units 1st sem (grade),num
+knn,2,Curricular units 1st sem (without evaluations),num
+knn,3,Marital status,nom
+knn,3,Nacionality,nom
+knn,3,Displaced,bin
+knn,3,Gender,bin
+knn,3,Age at enrollment,num
+knn,3,International,bin
+knn,3,Mother's qualification,nom
+knn,3,Father's qualification,nom
+knn,3,Mother's occupation,nom
+knn,3,Father's occupation,nom
+knn,3,Educational special needs,bin
+knn,3,Application mode,nom
+knn,3,Application order,num
+knn,3,Course,nom
+knn,3,Daytime/evening attendance,bin
+knn,3,Previous qualification,nom
+knn,3,Previous qualification (grade),num
+knn,3,Admission grade,num
+knn,3,Curricular units 1st sem (credited),num
+knn,3,Curricular units 1st sem (enrolled),num
+knn,3,Curricular units 1st sem (evaluations),num
+knn,3,Curricular units 1st sem (approved),num
+knn,3,Curricular units 1st sem (grade),num
+knn,3,Curricular units 1st sem (without evaluations),num
+knn,4,Marital status,nom
+knn,4,Nacionality,nom
+knn,4,Displaced,bin
+knn,4,Gender,bin
+knn,4,Age at enrollment,num
+knn,4,International,bin
+knn,4,Mother's qualification,nom
+knn,4,Father's qualification,nom
+knn,4,Mother's occupation,nom
+knn,4,Father's occupation,nom
+knn,4,Educational special needs,bin
+knn,4,Application mode,nom
+knn,4,Application order,num
+knn,4,Course,nom
+knn,4,Daytime/evening attendance,bin
+knn,4,Previous qualification,nom
+knn,4,Previous qualification (grade),num
+knn,4,Admission grade,num
+knn,4,Curricular units 1st sem (credited),num
+knn,4,Curricular units 1st sem (enrolled),num
+knn,4,Curricular units 1st sem (evaluations),num
+knn,4,Curricular units 1st sem (approved),num
+knn,4,Curricular units 1st sem (grade),num
+knn,4,Curricular units 1st sem (without evaluations),num

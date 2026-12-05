@@ -1,0 +1,300 @@
+{
+  "question": "Q5(d) multi-criteria selection and weight sensitivity of the seven frozen finalists (task 24)",
+  "command": "python scripts/q5d_selection.py",
+  "mode": "full_run",
+  "candidates": {
+    "logreg": {
+      "candidate_id": "lr_C0.1_cwbalanced",
+      "params": {
+        "C": 0.1,
+        "class_weight": "balanced"
+      },
+      "preprocessing_profile": "scaled"
+    },
+    "gnb": {
+      "candidate_id": "gnb_vs1e-03_raw",
+      "params": {
+        "var_smoothing": 0.001,
+        "representation": "raw"
+      },
+      "preprocessing_profile": "gnb"
+    },
+    "knn": {
+      "candidate_id": "knn_k9_uniform_b0.5",
+      "params": {
+        "n_neighbors": 9,
+        "weights": "uniform",
+        "block_weight": 0.5
+      },
+      "preprocessing_profile": "scaled"
+    },
+    "decision_tree": {
+      "candidate_id": "dt_gini_d12_leaf15_ccp0.0005",
+      "params": {
+        "criterion": "gini",
+        "max_depth": 12,
+        "min_samples_leaf": 15,
+        "ccp_alpha": 0.0005
+      },
+      "preprocessing_profile": "tree"
+    },
+    "random_forest": {
+      "candidate_id": "rf_n100_d12_mf1.0",
+      "params": {
+        "n_estimators": 100,
+        "max_depth": 12,
+        "max_features": 1.0
+      },
+      "preprocessing_profile": "tree"
+    },
+    "adaboost": {
+      "candidate_id": "ada_n200_lr1",
+      "params": {
+        "n_estimators": 200,
+        "learning_rate": 1.0
+      },
+      "preprocessing_profile": "tree"
+    },
+    "gradient_boosting": {
+      "candidate_id": "gb_n200_lr0.1",
+      "params": {
+        "n_estimators": 200,
+        "learning_rate": 0.1
+      },
+      "preprocessing_profile": "tree"
+    }
+  },
+  "criteria": {
+    "clean": {
+      "raw": "Q5(b) level-0 validation Macro-F1",
+      "direction": "higher is better",
+      "normalisation": "min-max over the 7 candidates",
+      "note": "Q5(c) LR - GB +0.0271, 95% CI [-0.0060, +0.0600]; pair-specific, not weighted"
+    },
+    "robustness": {
+      "raw": "mean of Q5(b) 10/25/50 % validation Macro-F1 (equal weights)",
+      "direction": "higher is better",
+      "normalisation": "min-max over the 7 candidates"
+    },
+    "interpretability": {
+      "raw": "ordinal rubric",
+      "values": {
+        "logreg": 1.0,
+        "decision_tree": 1.0,
+        "gnb": 0.75,
+        "knn": 0.5,
+        "random_forest": 0.25,
+        "adaboost": 0.25,
+        "gradient_boosting": 0.25
+      },
+      "normalisation": "used directly"
+    },
+    "cost": {
+      "raw": "median fit seconds (5 fits) and median predict seconds (30 calls, 885 rows)",
+      "direction": "lower time is better",
+      "normalisation": "log(median), inverse min-max per component; cost = mean of the two"
+    },
+    "complexity": {
+      "raw": "1 - 0.5*custom_transform - 0.5*stores_training_samples",
+      "direction": "higher = easier",
+      "normalisation": "used directly",
+      "indicators": "read from the fitted pipelines (FunctionTransformer step; KNeighborsClassifier._fit_X)"
+    },
+    "constant_column_rule": "all seven values equal -> 0.5 for every candidate"
+  },
+  "weights": {
+    "baseline": {
+      "clean": 0.4,
+      "robustness": 0.25,
+      "interpretability": 0.15,
+      "cost": 0.1,
+      "complexity": 0.1
+    },
+    "performance_priority": {
+      "clean": 0.6,
+      "robustness": 0.15,
+      "interpretability": 0.1,
+      "cost": 0.1,
+      "complexity": 0.05
+    },
+    "robustness_priority": {
+      "clean": 0.25,
+      "robustness": 0.45,
+      "interpretability": 0.1,
+      "cost": 0.1,
+      "complexity": 0.1
+    },
+    "cost_priority": {
+      "clean": 0.25,
+      "robustness": 0.2,
+      "interpretability": 0.1,
+      "cost": 0.35,
+      "complexity": 0.1
+    },
+    "interpretability_priority": {
+      "clean": 0.25,
+      "robustness": 0.2,
+      "interpretability": 0.35,
+      "cost": 0.1,
+      "complexity": 0.1
+    },
+    "baseline_clean_plus10": {
+      "clean": 0.5,
+      "robustness": 0.20833333333333334,
+      "interpretability": 0.125,
+      "cost": 0.08333333333333334,
+      "complexity": 0.08333333333333334
+    },
+    "baseline_clean_minus10": {
+      "clean": 0.30000000000000004,
+      "robustness": 0.2916666666666667,
+      "interpretability": 0.175,
+      "cost": 0.11666666666666665,
+      "complexity": 0.11666666666666665
+    },
+    "baseline_robustness_plus10": {
+      "clean": 0.3466666666666667,
+      "robustness": 0.35,
+      "interpretability": 0.13,
+      "cost": 0.08666666666666667,
+      "complexity": 0.08666666666666667
+    },
+    "baseline_robustness_minus10": {
+      "clean": 0.45333333333333337,
+      "robustness": 0.15,
+      "interpretability": 0.17,
+      "cost": 0.11333333333333334,
+      "complexity": 0.11333333333333334
+    },
+    "baseline_interpretability_plus10": {
+      "clean": 0.3529411764705883,
+      "robustness": 0.22058823529411764,
+      "interpretability": 0.25,
+      "cost": 0.08823529411764708,
+      "complexity": 0.08823529411764708
+    },
+    "baseline_interpretability_minus10": {
+      "clean": 0.4470588235294118,
+      "robustness": 0.27941176470588236,
+      "interpretability": 0.04999999999999999,
+      "cost": 0.11176470588235295,
+      "complexity": 0.11176470588235295
+    },
+    "baseline_cost_plus10": {
+      "clean": 0.3555555555555556,
+      "robustness": 0.22222222222222224,
+      "interpretability": 0.13333333333333333,
+      "cost": 0.2,
+      "complexity": 0.0888888888888889
+    },
+    "baseline_cost_minus10": {
+      "clean": 0.4444444444444445,
+      "robustness": 0.2777777777777778,
+      "interpretability": 0.16666666666666666,
+      "cost": 0.0,
+      "complexity": 0.11111111111111112
+    },
+    "baseline_complexity_plus10": {
+      "clean": 0.3555555555555556,
+      "robustness": 0.22222222222222224,
+      "interpretability": 0.13333333333333333,
+      "cost": 0.0888888888888889,
+      "complexity": 0.2
+    },
+    "baseline_complexity_minus10": {
+      "clean": 0.4444444444444445,
+      "robustness": 0.2777777777777778,
+      "interpretability": 0.16666666666666666,
+      "cost": 0.11111111111111112,
+      "complexity": 0.0
+    }
+  },
+  "one_axis_rule": "baseline weight of one criterion +-0.10; the other four rescaled in proportion to sum to 1",
+  "tie_rule": "totals within 1e-12 -> higher clean Macro-F1, then lower median predict time, then alphabetical candidate_id",
+  "baseline_selected": "lr_C0.1_cwbalanced",
+  "timing_protocol": {
+    "threadpool_limits": 1,
+    "fit_reps": 5,
+    "predict_warmup": 5,
+    "predict_reps": 30,
+    "fit_rows": 2654,
+    "predict_rows": 885,
+    "clock": "time.perf_counter",
+    "order": "model order rotated by one position per repetition",
+    "excluded": "data loading, pipeline construction, metric computation",
+    "included": "preprocessing fit and transform inside Pipeline.fit / Pipeline.predict",
+    "predict_with": "the 5th (last) fitted pipeline of each model",
+    "gc": "gc.collect() before, gc.disable() during each timed call"
+  },
+  "rows": {
+    "parsed_splits": [
+      "train",
+      "val"
+    ],
+    "final_test": "inputs and labels not parsed; test row_ids only for the disjointness check"
+  },
+  "inputs_sha256": {
+    "raw_zip": {
+      "path": "data/raw/uci697_student_dropout.zip",
+      "sha256": "e90e55fd65ec462ae283ebeb2cca409319e3460ed898d8754f62fb35cc83a65d"
+    },
+    "student_splits.csv": {
+      "path": "outputs/splits/student_splits.csv",
+      "sha256": "b6333eae2973a0357b610db97cc4ba7a1f6fb415e714694150e005ece4e38032",
+      "note": "byte-level integrity digest; row_id/split/cv_fold for all rows, Target only on train/val lines"
+    },
+    "q5a_manifest": {
+      "path": "outputs/q5a/q5a_candidate_manifest.json",
+      "sha256": "4a1ebb1730309d259d5b8efb8aec4b66105fee008daea3a79524676e55bd6b6b"
+    },
+    "q5b_scores": {
+      "path": "outputs/q5b/q5b_scores.csv",
+      "sha256": "5d4a67b6aeea9021af47f613c6d23f207b3a409da7d20f054c03a90f588ccae6"
+    },
+    "q5b_predictions": {
+      "path": "outputs/q5b/q5b_predictions.csv",
+      "sha256": "9ba4a7f5d6197444b5418ca899f7f981d4645d23b3888a1bfb0300727142defc"
+    },
+    "q5c_summary": {
+      "path": "outputs/q5c/q5c_summary.json",
+      "sha256": "88b6c34f2f80672cdc2431bdcecf4317898f7f6ec93b7a49d30c1ed52d9f2cc0"
+    },
+    "selection_files": {
+      "outputs/q2b/q2b_selected.json": "58f3a2a5b2c81e559fba96cbf913b97bcb67b8a3ee50b221e592700b3c64d4e0",
+      "outputs/q4b/q4b_selection.json": "d0c57bc4e15188eeb2ab02e64aad56531bcee0179d904cabce9a96bdf37eb37a",
+      "outputs/q4c/q4c_selection_frozen.json": "efd50df49942f9fbf2074f8eea94670e141c292125b2a965bb68233e33366979",
+      "outputs/q4d/q4d_selection_frozen.json": "7a8a13db9b93f4eba8c488cb7747bc5aa7bc3470aa008832eecb610251356331"
+    },
+    "code_reused": {
+      "scripts/q2b_tuning.py": "e0f39bbd9d48f5415b93a78c0aad9cb5d3b89902f35a41ffda949aac45731f83",
+      "scripts/q4e_validation_importance.py": "d46feda9f31f42317da7dba7f36881eaebe907379ee97a6055f4e34c14cadcd4",
+      "scripts/q5b_robustness.py": "abaa1b69e6110a496a51d2b58a058fb07ac197eb7567fbaf1b2fcf14d1b2e23f",
+      "ceng463/preprocess.py": "a2ef086a4f6aafaced8bd3b1a04a5ec6579bdcf5e7a53f411d9ab887ed30dfc2"
+    }
+  },
+  "environment": {
+    "python": "3.9.6",
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "cpu": "Apple M5",
+    "machine": "arm64",
+    "sklearn": "1.6.1",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "threadpools_inside_timing": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "version": "0.3.27"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "version": null
+      }
+    ]
+  },
+  "n_checks": 103,
+  "n_failed": 0
+}

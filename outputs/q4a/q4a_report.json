@@ -1,0 +1,126 @@
+{
+  "question": "Q4(a) tree/ensemble classifiers at starting settings + Q2 reference LR",
+  "command": "python scripts/q4a_baselines.py",
+  "models": {
+    "decision_tree": {
+      "profile": "tree",
+      "estimator": "DecisionTreeClassifier"
+    },
+    "random_forest": {
+      "profile": "tree",
+      "estimator": "RandomForestClassifier"
+    },
+    "adaboost": {
+      "profile": "tree",
+      "estimator": "AdaBoostClassifier"
+    },
+    "gradient_boosting": {
+      "profile": "tree",
+      "estimator": "GradientBoostingClassifier"
+    },
+    "logreg_ref": {
+      "profile": "scaled",
+      "estimator": "LogisticRegression"
+    }
+  },
+  "inputs": [
+    "Marital status",
+    "Nacionality",
+    "Displaced",
+    "Gender",
+    "Age at enrollment",
+    "International",
+    "Mother's qualification",
+    "Father's qualification",
+    "Mother's occupation",
+    "Father's occupation",
+    "Educational special needs",
+    "Application mode",
+    "Application order",
+    "Course",
+    "Daytime/evening attendance",
+    "Previous qualification",
+    "Previous qualification (grade)",
+    "Admission grade",
+    "Curricular units 1st sem (credited)",
+    "Curricular units 1st sem (enrolled)",
+    "Curricular units 1st sem (evaluations)",
+    "Curricular units 1st sem (approved)",
+    "Curricular units 1st sem (grade)",
+    "Curricular units 1st sem (without evaluations)"
+  ],
+  "cv": "5 saved stratified folds of the 2,654 train rows; fresh pipeline per fold and model",
+  "validation": "pipeline fit on the 2,654 train rows; 885 validation rows transform + predict only",
+  "final_test": "test rows dropped after loading; not used (reserved for Q5)",
+  "metrics": "Macro-F1, Accuracy (CLASS_ORDER, zero_division=0); fold mean and sample SD (ddof=1)",
+  "summary": [
+    {
+      "model": "decision_tree",
+      "profile": "tree",
+      "cv_macro_f1_mean": 0.5629297429921882,
+      "cv_macro_f1_sd": 0.011098150614853313,
+      "cv_accuracy_mean": 0.6277347830721671,
+      "cv_accuracy_sd": 0.011059757801903356,
+      "val_macro_f1": 0.5346506108839539,
+      "val_accuracy": 0.6056497175141243,
+      "cv_macro_f1_rank": 4
+    },
+    {
+      "model": "random_forest",
+      "profile": "tree",
+      "cv_macro_f1_mean": 0.5975727333542956,
+      "cv_macro_f1_sd": 0.020422446147434433,
+      "cv_accuracy_mean": 0.7177770671214867,
+      "cv_accuracy_sd": 0.01589724383318822,
+      "val_macro_f1": 0.5887055774906242,
+      "val_accuracy": 0.703954802259887,
+      "cv_macro_f1_rank": 3
+    },
+    {
+      "model": "adaboost",
+      "profile": "tree",
+      "cv_macro_f1_mean": 0.5580540897770042,
+      "cv_macro_f1_sd": 0.030894847633937166,
+      "cv_accuracy_mean": 0.6944163735209465,
+      "cv_accuracy_sd": 0.015903199638092013,
+      "val_macro_f1": 0.5714897101047117,
+      "val_accuracy": 0.711864406779661,
+      "cv_macro_f1_rank": 5
+    },
+    {
+      "model": "gradient_boosting",
+      "profile": "tree",
+      "cv_macro_f1_mean": 0.6248416568512558,
+      "cv_macro_f1_sd": 0.02842981729424673,
+      "cv_accuracy_mean": 0.7223011050705326,
+      "cv_accuracy_sd": 0.01899886437125345,
+      "val_macro_f1": 0.6068112844809065,
+      "val_accuracy": 0.7129943502824859,
+      "cv_macro_f1_rank": 2
+    },
+    {
+      "model": "logreg_ref",
+      "profile": "scaled",
+      "cv_macro_f1_mean": 0.636575871814202,
+      "cv_macro_f1_sd": 0.023791850984675546,
+      "cv_accuracy_mean": 0.68123156735245,
+      "cv_accuracy_sd": 0.019451167046490143,
+      "val_macro_f1": 0.6375276261949828,
+      "val_accuracy": 0.6790960451977401,
+      "cv_macro_f1_rank": 1
+    }
+  ],
+  "n_checks": 21,
+  "n_failed": 0,
+  "inputs_sha256": {
+    "student_splits.csv": "b6333eae2973a0357b610db97cc4ba7a1f6fb415e714694150e005ece4e38032",
+    "q2b_selected.json": "58f3a2a5b2c81e559fba96cbf913b97bcb67b8a3ee50b221e592700b3c64d4e0"
+  },
+  "environment": {
+    "python": "3.9.6",
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "sklearn": "1.6.1",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3"
+  }
+}

@@ -1,0 +1,6 @@
+fold,fit_majority,dummy_prediction,fit_count_Dropout,fit_count_Enrolled,fit_count_Graduate
+0,Graduate,Graduate,682,381,1060
+1,Graduate,Graduate,682,381,1060
+2,Graduate,Graduate,682,381,1060
+3,Graduate,Graduate,683,380,1060
+4,Graduate,Graduate,683,381,1060

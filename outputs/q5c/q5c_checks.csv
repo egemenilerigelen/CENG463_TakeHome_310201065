@@ -1,0 +1,23 @@
+candidate_id,check,pass,source,detail
+lr_C0.1_cwbalanced,candidate id == Q5(a) manifest,True,outputs/q5a/q5a_candidate_manifest.json,lr_C0.1_cwbalanced
+lr_C0.1_cwbalanced,candidate id == Q4(e) frozen-settings record,True,outputs/q4e/q4e_frozen_settings.csv,lr_C0.1_cwbalanced
+gb_n200_lr0.1,candidate id == Q5(a) manifest,True,outputs/q5a/q5a_candidate_manifest.json,gb_n200_lr0.1
+gb_n200_lr0.1,candidate id == Q4(e) frozen-settings record,True,outputs/q4e/q4e_frozen_settings.csv,gb_n200_lr0.1
+lr_C0.1_cwbalanced|gb_n200_lr0.1,pair rule: best Q2 candidate and best ensemble by Q5(a) training-CV Macro-F1,True,outputs/q5a/q5a_cv_summary.csv,Q2 best=lr_C0.1_cwbalanced ensemble best=gb_n200_lr0.1
+membership,membership: header,True,outputs/splits/student_splits.csv,"row_id,split,cv_fold,Target"
+membership,membership: row_id unique,True,outputs/splits/student_splits.csv,0
+membership,membership: 885 validation row_ids,True,outputs/splits/student_splits.csv,885
+lr_C0.1_cwbalanced|gb_n200_lr0.1,predictions: required columns,True,outputs/q4e/q4e_validation_predictions.csv,[]
+lr_C0.1_cwbalanced,"predictions: 885 rows, row_id unique",True,outputs/q4e/q4e_validation_predictions.csv,rows=885 unique=885
+lr_C0.1_cwbalanced,"predictions: row_ids == validation membership, zero overlap with train/test",True,outputs/q4e/q4e_validation_predictions.csv,missing=0 extra=0 train/test=0
+lr_C0.1_cwbalanced,predictions: y_true and y_pred inside class order,True,outputs/q4e/q4e_validation_predictions.csv,"['Dropout', 'Enrolled', 'Graduate']"
+gb_n200_lr0.1,"predictions: 885 rows, row_id unique",True,outputs/q4e/q4e_validation_predictions.csv,rows=885 unique=885
+gb_n200_lr0.1,"predictions: row_ids == validation membership, zero overlap with train/test",True,outputs/q4e/q4e_validation_predictions.csv,missing=0 extra=0 train/test=0
+gb_n200_lr0.1,predictions: y_true and y_pred inside class order,True,outputs/q4e/q4e_validation_predictions.csv,"['Dropout', 'Enrolled', 'Graduate']"
+lr_C0.1_cwbalanced|gb_n200_lr0.1,pair: same 885 row_ids in the same sorted order,True,outputs/q4e/q4e_validation_predictions.csv,symmetric difference=0
+lr_C0.1_cwbalanced|gb_n200_lr0.1,pair: y_true identical row by row,True,outputs/q4e/q4e_validation_predictions.csv,mismatches=0
+lr_C0.1_cwbalanced,observed Macro-F1 == Q4(e) validation score,True,outputs/q4e/q4e_validation_scores.csv,|d|=0.0e+00
+lr_C0.1_cwbalanced,observed Macro-F1 == Q5(b) level-0 score,True,outputs/q5b/q5b_scores.csv,|d|=0.0e+00
+gb_n200_lr0.1,observed Macro-F1 == Q4(e) validation score,True,outputs/q4e/q4e_validation_scores.csv,|d|=0.0e+00
+gb_n200_lr0.1,observed Macro-F1 == Q5(b) level-0 score,True,outputs/q5b/q5b_scores.csv,|d|=0.0e+00
+lr_C0.1_cwbalanced|gb_n200_lr0.1,"bootstrap: 5,000 finite replicates",True,,5000

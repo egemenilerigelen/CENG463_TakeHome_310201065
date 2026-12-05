@@ -1,0 +1,4 @@
+scope,set_a,set_b,n_rows_a,n_rows_b,n_split_groups_a,n_split_groups_b,split_group_intersection,mix_group_intersection
+partition,train,val,618,206,188,64,0,0
+partition,train,test,618,206,188,63,0,0
+partition,val,test,206,206,64,63,0,0

@@ -1,0 +1,1317 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[hmargin=25mm,vmargin=22mm]{geometry}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.10}
+\renewcommand{\floatpagefraction}{0.76}
+\setlength{\intextsep}{17pt plus 3pt minus 3pt}
+\setlength{\textfloatsep}{23pt plus 4pt minus 4pt}
+\setlength{\floatsep}{18pt plus 4pt minus 3pt}
+\AddToHook{env/table/begin}{%
+  \setlength{\abovecaptionskip}{0pt}%
+  \setlength{\belowcaptionskip}{6pt}%
+  \renewcommand{\arraystretch}{1.10}%
+}
+\renewcommand{\labelitemi}{\(\bullet\)}
+\DeclareFontFamily{OMS}{cmsy}{\skewchar\font'60}
+\DeclareFontShape{OMS}{cmsy}{m}{n}{<->cmsy10}{}
+\usepackage[hidelinks]{hyperref}
+
+\title{CENG 463 Machine Learning Take-Home Midterm}
+\author{\normalsize Egemen \.{I}lerigelen}
+\date{}
+
+\input{report_assets/results_tables.tex}
+\makeatletter
+\newcommand{\FloatBarrier}{\ifx\@deferlist\@empty\else\clearpage\fi}
+\setlength{\@fptop}{0pt}
+\makeatother
+\newcommand{\reportfigure}[4]{%
+  \begin{figure}[htbp]
+    \centering
+    \includegraphics[width=#2\linewidth]{#1}
+    \caption{#3}
+    \label{#4}
+  \end{figure}}
+\newcommand{\ClassHeader}{%
+  \begin{tabular}{@{}llrrrrrrr@{}}
+  \toprule
+  & & \multicolumn{4}{c}{Class metrics} & \multicolumn{3}{c}{Predicted count} \\
+  \cmidrule(lr){3-6}\cmidrule(l){7-9}
+  Model & Actual & Precision & Recall & F1 & Support & D & E & G \\
+  \midrule}
+\newcommand{\ClassFooter}{\bottomrule\end{tabular}}
+\newcommand{\disclosuretext}[1]{{\raggedright #1\par}}
+
+\begin{document}
+\maketitle
+\vspace{-2em}
+
+\section{Introduction, research questions, and datasets}
+
+\paragraph{Student outcome classification.}
+Given the information available by the end of the first semester, can a
+classifier predict a student's status at the end of the nominal program
+duration? Questions 1, 2, 4, and 5 use the UCI Predict Students' Dropout and
+Academic Success dataset, which represents 4,424 students at a Portuguese
+higher education institution \cite{uci-student,student-paper}. The three
+outcomes are \emph{Dropout}, \emph{Enrolled}, and \emph{Graduate}. The source
+definition of dropout includes students who change field or institution
+\cite{student-paper}. Among the 36 raw predictors, nine are nominal, eight are
+binary, one is ordinal, and 18 are numeric. Table~\ref{tab:partition-counts}
+gives the overall class distribution and the counts in each partition.
+
+\paragraph{Concrete strength regression.}
+Can mixture composition and curing age predict compressive strength for
+unseen mixtures, and how do model complexity and regularization affect
+that prediction? Q3 uses the UCI Concrete Compressive Strength dataset
+with 1,030 measurements \cite{uci-concrete,yeh}. Inputs are seven
+mixture components in \(\mathrm{kg/m^3}\) and age in days. The target
+is measured compressive strength in MPa.
+
+\paragraph{Research questions.}
+We test whether post-cutoff information inflates apparent classification
+performance, how representation and decision rules affect class-specific
+errors, how tree complexity and ensembling trade prediction quality
+against interpretability and runtime, and whether the preferred student
+pipeline changes under missing records or different selection priorities.
+
+\section{Data audit, preprocessing, and leakage controls}
+
+\subsection{Q1(a) Raw data audit}
+
+The UCI release contained no empty cells, exact duplicate rows, or duplicate
+predictor vectors in the 24-feature main set. \emph{Enrolled} was the smallest
+class (794 students, 17.95\%). Rare categories remained present in the raw
+data. For example, 32 of the 46 codes for father's occupation occurred fewer
+than ten times. The application-order values 0 and 9 each occurred once. Both
+are within the documented UCI range and were retained \cite{uci-student}.
+
+Four parental-background fields use explicit codes for unavailable information.
+Qualification code 34 (unknown) occurs in 130 maternal and 112 paternal
+records. Occupation code 99 (blank) occurs in 17 maternal and 19 paternal
+records. These 278 cells span 148 students. The pipeline preserves each
+code as a category within its own field \cite{uci-student}.
+
+All first- and second-semester academic fields were zero for 180 of the 215
+students in program code 171. The released data leave open whether this
+pattern reflects program structure or recording practices.
+A first-semester grade average of zero occurred for 718 students, all
+of whom had zero approved course units. Of these students, 369 had at least
+one recorded evaluation. One other record had an average of 9.8 and
+at least one approved unit. The rows and their recorded values were retained.
+A flag using both semesters would include information from after the
+prediction cutoff and is excluded from the main experiments.
+
+\paragraph{Feature availability.}
+The main feature set contains 18 enrollment-time fields and six
+first-semester academic fields. We treat parental background as reported
+at entry and assign prior-qualification and admission grades to enrollment
+based on their meanings. Financial status can change during enrollment.
+The recorded reference dates of the three
+financial-status and three macroeconomic fields could not be established
+with sufficient confidence, so those six fields were excluded. The six
+second-semester academic fields are reserved for the deliberately invalid
+comparison in Q1(d). The target, row identifier, partition membership, and
+fold identifier are excluded from model inputs.
+
+\subsection{Q1(b) Partitioning and stratification}
+
+We used two stratified splits with seed 463. First, 20\% of student records
+were assigned to the test set. Next, 25\% of the remaining records were
+assigned to validation, producing an approximately 60/20/20 partition.
+Hyperparameter tuning uses five shuffled stratified folds within the
+training set. Five folds give each held-out fold 530--531 students,
+including 95--96 \emph{Enrolled} students. A ten-fold split would leave
+only 47--48 examples of this smallest class per fold and double the
+number of fits per candidate. We use the same five folds for all
+classification comparisons. The separate validation set supports error
+analysis, robustness evaluation, and model selection. Test membership is
+fixed and the test set is reserved for final model evaluation.
+
+\begin{table}[htbp]
+\centering
+\caption{Student counts by class and partition. Overall class proportions
+are shown in parentheses.}
+\label{tab:partition-counts}
+\begin{tabular}{lrrrr}
+\toprule
+Partition & Total & Dropout & Enrolled & Graduate \\
+\midrule
+Training   & 2,654 & 853 & 476 & 1,325 \\
+Validation &   885 & 284 & 159 &   442 \\
+Test       &   885 & 284 & 159 &   442 \\
+\midrule
+Full dataset & 4,424 & 1,421 (32.12\%) & 794 (17.95\%) & 2,209 (49.93\%) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+We compared ordinary random sampling and stratified sampling at the same
+partition ratios for 30 seeds (463--492). For a partition \(s\), we used the
+largest absolute difference between a partition class share and its
+full-dataset share. With shares expressed as fractions, the statistic in
+percentage points is
+\[
+  D_s = 100 \max_{c} \left| \widehat{p}_{s,c} -
+                            \widehat{p}_{\mathrm{all},c} \right| .
+\]
+Table~\ref{tab:split-comparison} summarizes \(D_s\) across seeds.
+Stratification kept the composition of the two holdouts close to the
+full-dataset distribution. The average absolute deviation for the
+\emph{Enrolled} class in validation was approximately 1.016 percentage points with
+ordinary sampling and 0.0185 with stratification. These results quantify
+composition differences. Predictive performance is evaluated in later
+experiments.
+
+\begin{table}[htbp]
+\centering
+\caption{Class-share deviations across 30 seeds, in percentage points.
+Each entry summarizes the maximum absolute class-share deviation within
+one partition and seed.}
+\label{tab:split-comparison}
+\begin{tabular}{lrrrr}
+\toprule
+ & \multicolumn{2}{c}{Ordinary random} &
+   \multicolumn{2}{c}{Stratified} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Partition & Mean & Maximum & Mean & Maximum \\
+\midrule
+Training   & 0.5060 & 1.3263 & 0.0199 & 0.0199 \\
+Validation & 1.5552 & 2.8362 & 0.0299 & 0.0299 \\
+Test       & 1.5480 & 3.9847 & 0.0299 & 0.0299 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Ordinary random sampling can leave a small holdout with too few examples
+of a rare class, making its error estimates unstable. Stratification
+preserves class proportions but can still place related records in
+different partitions and can be infeasible when a class has too few records
+for the requested folds. A grouped or chronological evaluation would be
+more appropriate for a claim about transfer to unseen institutions or
+future cohorts. Our stratified split supports an evaluation within the
+supplied single-institution sample.
+
+\subsection{Q1(c) Fold-local preprocessing}
+
+The main input list contains nine numeric, one ordinal, nine nominal, and
+five binary variables. A \texttt{ColumnTransformer} selects the columns
+specified for each model family and drops all remaining columns. The
+dataset has no text predictors, so tokenization is inapplicable. We treat
+\emph{Application order} as ordinal and impute missing numeric or ordinal
+values with the corresponding training-fold median. Only missing values
+are imputed. The zero-grade and all-zero academic records discussed in
+Q1(a) retain their recorded values. We impute each nominal and binary
+field with its training-fold mode. We use \texttt{OneHotEncoder} with
+\texttt{handle\_unknown='ignore'} and keep rare categories separate. An
+unseen code maps to all zeros within its field's one-hot block. Binary
+fields retain their \(0/1\) encoding.
+
+Logistic regression and \(k\)-nearest neighbors use \texttt{StandardScaler}
+on the numeric and ordinal inputs. Scaling makes the regularization penalty less
+sensitive to units and reduces the dominance of large-scale variables
+in distance calculations. The one-hot and binary blocks stay unscaled.
+The tree and ensemble profile uses the same imputation and encoding,
+with numeric and ordinal values on their original scales because tree
+thresholds depend on their ordering. The Gaussian naive Bayes profile
+uses the ten median-imputed numeric and ordinal predictors. This avoids
+applying Gaussian likelihoods to binary indicators and one-hot columns.
+
+\paragraph{Fit boundary.}
+Partitions and fold memberships were fixed before preprocessing was
+fitted. Each cross-validation fit, including those in hyperparameter
+search, uses a fresh pipeline on raw inputs. Its imputation values,
+category vocabulary, and scaling statistics come from the fit rows.
+The held-out rows receive only \texttt{transform}.
+
+\paragraph{Prediction-time boundary.}
+The clean input list in Q1(a) excludes second-semester and ambiguously
+dated fields, the target, and row, partition, and fold identifiers.
+Derived features must obey the first-semester cutoff. The cutoff relies
+on the documented meaning of each field because the release lacks
+row-level timestamps for administrative corrections.
+
+\paragraph{Verification.}
+All 264 checks across the three profiles and five fixed training folds
+passed. The input list excluded all prohibited columns, and the
+disjoint fit and held-out rows within each fold all came from the
+training partition. Independently recomputed fit-row medians, modes,
+category vocabularies, and scaling statistics matched the applicable
+fitted parameters. Held-out transforms left this state unchanged.
+Fitting deliberately on the union of fit and held-out rows triggered
+the leakage check in all 15 profile--fold pairs.
+
+On copies of held-out rows, simulated missing first-semester values
+mapped to the fit medians, with standardization where applicable.
+Missing binary flags mapped to the fit modes and unseen nominal codes
+activated no indicators for their field. These transforms produced
+finite outputs and preserved the column count within each fold. The
+one-hot profiles produced 193--205 columns across folds because their
+fit vocabularies differed. Gaussian naive Bayes produced ten in each
+fold. Run \path{.venv/bin/python} \path{scripts/check_preprocessing.py} to
+reproduce the preprocessing checks.
+
+\subsection{Q1(d) Controlled demonstration of temporal leakage}
+
+How much would a first-semester evaluation overstate performance if the
+classifier could see second-semester academic records? We compared the
+24 valid predictors with a deliberately invalid condition
+(\texttt{INVALID\_SEM2}) that added all six second-semester fields.
+Both conditions used the same fit and held-out students in each of the
+five training folds. Each fit started with a fresh pipeline comprising
+the scaled preprocessing profile from Q1(c) and L2 logistic regression
+with \(C=1\), the L-BFGS solver, uniform class weights, and a limit of
+2,000 iterations. We fixed these settings before the comparison. Each
+training student received one out-of-fold prediction per condition.
+
+\begin{table}[htbp]
+\centering
+\caption{Effect of access to second-semester records on five-fold training
+CV. Entries are means \(\pm\) sample standard deviations across folds.
+The last column summarizes the within-fold differences (invalid minus valid).}
+\label{tab:temporal-leakage}
+\begin{tabular}{lccc}
+\toprule
+Metric & Valid (24 inputs) & Invalid (30 inputs) & Paired difference \\
+\midrule
+Macro-F1 & \(0.6116 \pm 0.0174\) & \(0.6637 \pm 0.0051\) & \(+0.0520 \pm 0.0206\) \\
+Accuracy & \(0.7106 \pm 0.0149\) & \(0.7491 \pm 0.0051\) & \(+0.0384 \pm 0.0158\) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Both scores rose in every fold (Table~\ref{tab:temporal-leakage}).
+The Macro-F1 gain ranged from 0.0377 to 0.0860. The largest class-wise
+gain was for \emph{Enrolled}, whose mean F1 rose from 0.3137 to 0.3963.
+The standard deviations describe variation across these five folds,
+whose training sets overlap. Second-semester grades and course outcomes
+are recorded after the prediction cutoff. Access to those records
+therefore inflated the estimated Macro-F1 of this fixed pipeline by
+0.0520 on average. We reserve the invalid condition solely for this
+demonstration. Only the first-semester feature set is eligible for
+model selection and final evaluation on the student task.
+
+\subsection{Q1(e) Audit decisions and experimental protocol}
+
+Table~\ref{tab:q1e-audit} connects the raw-data findings to the decisions
+used in the student experiments. Figure~\ref{fig:q1e-protocol} follows
+one held-out fold through prediction and shows where the invalid
+second-semester comparison ends.
+
+\input{report_assets/q1e_audit_table.tex}
+\input{report_assets/q1e_protocol_figure.tex}
+
+\paragraph{How the evaluation could fail.}
+\begin{enumerate}
+\item \textbf{Using information from after the prediction date.}
+A flag for a student whose academic fields are zero in both semesters
+would require second-semester records. Even perfect separation of rows
+would allow later information into a first-semester prediction. We
+retained the raw zeros and limited the main predictors to the 24 fields
+in Q1(a). The six later fields entered only the Q1(d) demonstration.
+\item \textbf{Fitting preprocessing before creating the CV pipelines.}
+An encoder fitted once on all 2,654 training students would learn
+categories from the held-out fold. A scaler fitted at that point would
+also use its values. The fold scores would then describe a procedure
+with advance access to the evaluation inputs. We fitted a fresh
+transformer on each fold's fit rows and verified its learned state.
+\item \textbf{Selecting a model from final test scores.}
+Choosing the classifier or its settings by the highest Macro-F1 on the
+885 test students would favor configurations that happen to suit those
+students and bias the reported score upward. The descriptive audit covered
+all 4,424 students, including test class counts and unseen-code counts.
+Model fitting and scoring in Q1(d)
+used only training folds. The protocol reserves test scoring for one
+evaluation of the candidates after selection rules and settings are frozen.
+\end{enumerate}
+
+
+\FloatBarrier
+\subsection{Q3(a) Concrete audit and group-based protocol}
+On the 618 training records the mean, median, and sample standard
+deviation of strength were 35.82, 35.23, and 16.75 MPa. The range was
+3.32--82.60 MPa. Figure~\ref{fig:histogram} shows the distribution.
+There were zero missing or nonfinite training cells. The largest
+absolute input correlation was water versus superplasticizer
+(\(r=-0.668\)). A 1.5-IQR rule flagged 66 distinct observations
+across the audited fields. The training data included 15 extra
+copies of exact full rows and one repeated mixture-age cell with
+different strength measurements spanning 33.00 MPa. We retained
+these measurements and kept related mixtures together.
+
+We grouped exact matches on the seven mixture components, ignoring
+age, and joined groups linked by a componentwise tolerance of
+\(1.0\,\mathrm{kg/m^3}\) in every component. The connected components
+formed 315 split groups. We shuffled these groups with seed 463
+and allocated whole groups to target 618 training, 206 validation,
+and 206 test rows (188, 64, and 63 groups).
+Five shuffled GroupKFold folds within training hold out
+129, 124, 115, 115, and 135 rows with no cross-fold group overlap.
+Neither age nor the response determines grouping. The linear
+pipelines standardize the eight inputs using fit-row statistics.
+The dummy and tree use raw values. Row and group identifiers are
+used to enforce the split and are excluded from the feature matrix.
+
+\reportfigure{outputs/q3a/q3a_target_histogram.pdf}{0.73}{Q3(a) compressive strength distribution on the 618 concrete training records.}{fig:histogram}
+\FloatBarrier
+
+\section{Methods and experimental design}
+
+\paragraph{Q1: Evaluation design.}
+Q1(b)--(e) establish fixed partitions, compare sampling strategies, and
+test a single change in information availability in paired training folds.
+We reuse the eligible classifier inputs and fold assignments in Q2, Q4,
+and Q5. The invalid Q1(d) condition ends with the leakage demonstration.
+
+\paragraph{Q2: Classification, representation, and decisions.}
+The fixed baselines are a most-frequent dummy, \(L_2\) logistic regression
+(LR, \(C=1\), uniform class weights), Gaussian naive Bayes (GNB,
+\texttt{var\_smoothing} \(=10^{-9}\)), and Euclidean \(k\)-nearest
+neighbors (\(k=5\), uniform voting). The GNB profile approximates each
+numeric or ordinal feature's class-conditional distribution as Gaussian
+and factors the likelihood across features. Counts with point masses at
+zero and related first-semester outcomes challenge both assumptions.
+For \(k\)-NN we scale the numeric block and multiply the one-hot and binary
+block by \(\sqrt{w}\) before distance computation, so its contribution
+to squared distance has coefficient \(w\). Table~\ref{tab:grids}
+specifies the tuning interventions. The GNB \(\log(1+x)\) option applies
+to the five first-semester count fields.
+LR uses L-BFGS, tolerance \(10^{-4}\), and at most 2,000 iterations.
+Q2(d) changes only LR class weighting at \(C=1\). The balanced loss
+uses \(n_{\rm fit}/(3n_c)\) for class \(c\) in each fit fold.
+Q2(e) examines the tuned LR's validation mistakes.
+
+\paragraph{Q3: Concrete strength regression.}
+We compare the fit mean, ordinary least squares (OLS), Ridge
+(\(\alpha=1\) initially), Lasso (\(\alpha=0.1\) initially), and a
+squared-error regression tree (depth 4 initially). Tree depth controls
+the number of successive splits. Ridge penalizes the squared
+coefficient norm, distributing shrinkage across correlated inputs.
+Lasso penalizes absolute magnitudes and can set coefficients to zero.
+Lasso uses tolerance \(10^{-5}\) and at most 100,000 iterations.
+The selected models are diagnosed on a separate validation partition.
+
+\paragraph{Q4: Tree induction and ensembles.}
+We compare a Gini decision tree (DT), a bootstrap Random Forest (RF),
+AdaBoost and Gradient Boosting (GB) with the tuned Q2 LR reference.
+Initial settings use an unrestricted DT, a 100-tree RF with square-root
+feature sampling, 50 AdaBoost stumps at rate 1, and 100 GB stages at rate
+0.1. Gini impurity is \(1-\sum_c p_c^2\). Entropy uses
+\(-\sum_c p_c\log_2 p_c\). Both favor purer child nodes, while their
+numerical scales affect the strength of a given pruning penalty.
+RF varies the eligible features at each split. AdaBoost uses SAMME.
+GB fits depth-three trees to the negative log-loss gradients, one tree
+per class at each stage.
+Learning rate scales the contribution of each successive stage.
+Trees in these comparisons use uniform sample weights at the start.
+The small explanatory tree is an additional training-only fit.
+
+\paragraph{Q5: Finalist comparison and selection.}
+We compare seven tuned classifiers on their common training folds
+and on shared validation perturbations. A paired student bootstrap
+estimates uncertainty for LR and GB, the strongest Q2 model and the
+strongest ensemble by training-CV Macro-F1. The pre-test selection
+combines clean Macro-F1, corrupted Macro-F1, interpretability, timing,
+and implementation requirements.
+
+\section{Validation, tuning grids, seeds, and environment}\label{sec:scheme}
+
+Classification uses the fixed five stratified training folds. Concrete
+uses the five fixed group folds described in Q3(a). Within a family,
+the primary selection criterion is unweighted mean fold Macro-F1 for
+classification and unweighted mean fold RMSE for regression.
+Exact ties in Q2 go to the earlier grid entry. For concrete, exact ties
+favor shallower trees and stronger penalties. Q4 ties within \(10^{-12}\)
+favor fewer mean leaves for DT, then shallower depth, larger minimum leaf
+support, stronger pruning and Gini. RF favors fewer trees, shallower
+depth and fewer candidate features. Boosting favors fewer stages and
+then a lower learning rate. Final settings are recorded in
+Table~\ref{tab:frozen}. Fold standard deviations use the sample formula.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Search spaces on the training folds. Values on each row for a family were crossed.}
+\label{tab:grids}
+\begin{tabular}{@{}lp{0.72\linewidth}@{}}
+\toprule
+Family & Grid \\
+\midrule
+LR (10) & \(C\in\{0.01,0.1,1,10,100\}\), weights uniform or balanced \\
+GNB (12) & Smoothing \(10^{-11},10^{-9},10^{-7},10^{-5},10^{-3},10^{-1}\), counts raw or \(\log(1+x)\) \\
+\(k\)-NN (42) & \(k\in\{3,5,9,15,25,41,65\}\), uniform or inverse-distance voting, \(w\in\{0.5,1,2\}\) \\
+Regression tree (8) & Depth \(1,2,3,4,6,8,12,\) unlimited \\
+Ridge (17), Lasso (13) & \(\alpha=10^j\), \(j=-4,-3.5,\dots,4\) for Ridge and \(-4,-3.5,\dots,2\) for Lasso \\
+DT (192) & Gini or entropy, depth \(2,3,5,8,12,\) unlimited, minimum leaf size \(1,5,15,30\), pruning \(\alpha=0,0.0005,0.002,0.005\) \\
+RF (36) & \(50,100,200\) trees, depth \(6,12,20,\) unlimited, eligible features \(\log_2 p,\sqrt p,p\) (integer counts) \\
+AdaBoost, GB (16 each) & \(25,50,100,200\) stages and learning rate \(0.025,0.1,0.5,1\) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Frozen settings selected by training CV. The regression candidate set also contains OLS and the fit-mean dummy.}
+\label{tab:frozen}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Candidate & Settings \\
+\midrule
+LR & \(C=0.1\), balanced class weights \\
+GNB & \texttt{var\_smoothing} \(=10^{-3}\), raw counts \\
+\(k\)-NN & \(k=9\), uniform voting, \(w=0.5\) \\
+DT & Gini, depth 12, leaf size 15, pruning \(\alpha=0.0005\) \\
+RF & 100 trees, depth 12, all features eligible at each split \\
+AdaBoost & 200 stages, learning rate 1 \\
+GB & 200 stages, learning rate 0.1 \\
+Ridge & \(\alpha=10^{0.5}\) \\
+Lasso & \(\alpha=10^{-1.5}\) \\
+Regression tree & Depth 12 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The primary seed is 463 for splits, randomized fits, shared
+permutations, robustness masks, and bootstrap resampling.
+The Q1 sampling comparison uses seeds 463--492. Runs used macOS
+arm64 on an Apple M5 with 16 GB memory, Python 3.9.6, NumPy 2.0.2,
+pandas 2.3.3, scikit-learn 1.6.1 \cite{scikit-learn}, SciPy 1.13.1,
+joblib 1.5.3, xlrd 2.0.2, matplotlib 3.9.4, and threadpoolctl 3.7.0.
+
+\FloatBarrier
+\section{Results and interpretation}
+
+\subsection{Q2(a--c) Classification baselines, tuning, and validation}
+The fixed and tuned five-fold results appear in
+Table~\ref{tab:q2cv}. With fixed settings, GNB outscored \(k\)-NN in
+Macro-F1 while \(k\)-NN achieved higher Accuracy. GNB's mean
+\emph{Enrolled} F1 was 0.3400 versus 0.2557. The difference reflects
+both the classifiers' assumptions and the use of 10 versus 24 raw
+predictors. GNB smoothing and raw counts performed best in its grid.
+At smoothing \(10^{-9}\), logging the counts reduced mean
+\emph{Enrolled} F1 from 0.3400 to 0.1493, while more
+\emph{Graduate} cases were classified correctly. In the \(k\)-NN grid,
+\(w=0.5\) was best for 13 of 14 fixed combinations of neighborhood
+size and voting rule. It was the lowest tested weight.
+The family winners' margins over their runners-up were
+0.0013--0.0045, compared with fold standard deviations of
+0.0217--0.0348. These comparisons describe the search folds.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Q2(a--b) student training CV. Mean \(\pm\) sample SD over five folds.}
+\label{tab:q2cv}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Model & Macro-F1 & Accuracy \\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Fixed baselines}} \\
+\StudentBaselines
+\midrule
+\multicolumn{3}{@{}l}{\emph{Selected within each family}} \\
+\StudentSelected
+\bottomrule
+\end{tabular}
+\end{table}
+
+The tuned pipelines were fitted on 2,654 students and scored on 885
+validation students. Macro-F1 is the most useful primary metric for
+these three-class decisions because it gives each class's F1 equal
+weight. This matters for \emph{Enrolled}, with 159 of 885 students.
+LR scored 0.0045 higher than \(k\)-NN in Accuracy and 0.0711 higher
+in Macro-F1. LR correctly identified 88 of 159 \emph{Enrolled}
+students, compared with 31 for \(k\)-NN. Table~\ref{tab:q2validation}
+compares overall results, and Table~\ref{tab:q2details} shows the
+class metrics and confusion counts. Macro one-vs-rest (OvR) ROC-AUC
+averages the three AUCs for ranking each class against the other two
+using predicted probabilities. Uniform voting with nine neighbors
+produces scores in steps of \(1/9\). There were 56 ties for the largest
+vote, resolved in class order.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Q2(c) student validation performance for the tuned families and majority dummy, \(n=885\).}
+\label{tab:q2validation}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Model & Macro-F1 & Accuracy & Macro OvR ROC-AUC \\
+\midrule
+\StudentValidation
+\bottomrule
+\end{tabular}
+\end{table}
+
+For the same stored LR scores, the \emph{Enrolled} OvR AUC was
+0.7564 and its argmax F1 was 0.4607. As a decision-rule illustration,
+assigning \emph{Enrolled} only when its probability is at least 0.50,
+and otherwise choosing the higher-scoring alternative, moved
+\emph{Enrolled} Precision from 39.5\% to 46.4\% and Recall from
+55.3\% to 40.3\%. The fitted probabilities stayed fixed. The
+class-weighting experiment instead changes the training objective.
+
+\FloatBarrier
+\subsection{Q3(b--e) Concrete baselines, complexity, and regularization}
+At the fixed settings, the linear models' mean CV RMSEs were within
+0.024 MPa. The depth-four tree had the lowest mean MAE, 8.129 MPa,
+alongside higher and more variable RMSE than the linear models
+(Table~\ref{tab:q3baselines}). Negative dummy \(R^2\) arises
+because the fold fit mean can differ from the evaluation mean.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Q3(b) concrete baselines on five training group folds. Mean \(\pm\) sample SD.}
+\label{tab:q3baselines}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Model & MAE (MPa) & RMSE (MPa) & \(R^2\) \\
+\midrule
+\ConcreteBaselines
+\bottomrule
+\end{tabular}
+\end{table}
+
+In bias--variance terms, the depth-one tree shows high bias and
+underfitting. It can make only one split, and its fit and group CV
+RMSE are both high (14.32 and 14.31 MPa). Both errors fall at moderate
+depths as the tree can represent more structure in the mixtures.
+From depth 12 to an unrestricted tree, fit RMSE fell from 1.38 to
+1.03 MPa while group CV RMSE rose from 8.92 to 9.20 MPa
+(Figure~\ref{fig:depth}). The widening gap is consistent with
+higher variance and overfitting as finer splits become more sensitive
+to the fit mixtures. The 0.284 MPa mean CV advantage of depth 12
+was concentrated in one fold and favored depth 12 in three of five folds.
+
+\reportfigure{outputs/q3c/q3c_complexity_curve.pdf}{0.77}{Q3(c) regression tree complexity. Fit and held-out RMSE on the five training group folds. Shading shows one sample standard deviation across folds.}{fig:depth}
+
+Selected Ridge and Lasso had mean CV RMSEs of 10.4776 and
+10.4602 MPa. Their margins over the next penalties were about
+0.0024 and 0.00004 MPa. On all 618 training rows, the \(L_2\)
+coefficient norms were 17.06 (OLS), 16.22 (Ridge), and 16.80 (Lasso).
+The selected Lasso retained all eight coefficients. Penalties of
+10 and above set all Lasso coefficients to zero in this grid.
+Water and superplasticizer had \(r=-0.668\) in training. Their two
+Ridge coefficient magnitudes increased even as the total norm fell.
+With correlated predictors, joint shrinkage can redistribute
+coefficients, and Lasso can favor one correlated predictor in a
+sparser fit. Coefficient sizes also depend on the other included
+predictors (Table~\ref{tab:coefs}).
+
+The 206-row validation comparison uses the settings selected on
+training folds. MAE gives the typical absolute error in MPa,
+RMSE gives large errors greater influence, and \(R^2\) compares
+squared error with predicting the same partition's mean.
+The depth-12 tree had validation MAE 7.025 MPa, RMSE 9.213 MPa,
+and \(R^2=0.7039\).
+
+\begin{table}[htbp]
+\centering\small
+\caption{Q3(e) frozen regressors on 206 held-out validation rows, in training CV order.}
+\label{tab:q3validation}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Model & MAE (MPa) & RMSE (MPa) & \(R^2\) \\
+\midrule
+\ConcreteValidation
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Q4(a--e) Trees, ensembles, and feature importance}
+In the initial comparison, GB led the untuned tree methods on
+validation Macro-F1 (0.6068) and Accuracy (0.7130). The already
+tuned LR reference had higher Macro-F1 (0.6375) and lower Accuracy
+(0.6791). Table~\ref{tab:q4baseline} gives the common evaluation.
+After tuning, the LR reference still leads the four trees in
+validation Macro-F1 (Table~\ref{tab:q4val}).
+
+\begin{table}[htbp]
+\centering\small
+\caption{Q4(a) initial configurations and Q2 LR reference. Training CV values show mean \(\pm\) sample SD across five folds. Validation has 885 students.}
+\label{tab:q4baseline}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Model & CV Macro-F1 & Validation Macro-F1 & Validation Accuracy \\
+\midrule
+\TreeBaselines
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Single tree.}
+The selected Gini configuration reached \(0.5857\pm0.0348\)
+in CV, compared with \(0.5629\pm0.0111\) at the initial setting.
+An unlimited-depth setting tied the winner and averaged 68.4
+leaves versus 66.0, so the rule chose depth 12. Across the 480
+paired fold comparisons, entropy minus Gini averaged \(-0.00048\)
+Macro-F1. The direction changed between the no-pruning and
+strongest-pruning slices, where the different impurity scales affect
+which leaves are retained.
+
+The separate depth-three illustration (Figure~\ref{fig:smalltree})
+shows three high-support paths through first-semester approvals and
+enrollment age. Approving at least six units and enrolling at age
+22 or below leads to 760 graduates among 916 training cases at
+leaf 13. Approving at most two units while enrolled in at least
+one leads to 423 dropouts among 496 cases at leaf 4. Approving at
+least six units at age 23 or older leads to 180 graduates among
+283 cases at leaf 14. In the latter branch the graduate share is
+63.6\%, compared with 83.0\% in the younger branch. These are
+within-leaf training frequencies.
+
+\reportfigure{report_assets/q4b_small_tree.pdf}{1.0}{Q4(b) depth-three decision tree for explaining paths. Node counts follow Dropout, Enrolled, Graduate order. Unit counts refer to the first semester.}{fig:smalltree}
+
+\paragraph{Random Forest.}
+Across matched grid slices, mean fit/held-out Macro-F1 was
+0.578/0.515 at depth 6 and 1.000/0.591 with unrestricted depth.
+The mean held-out score changed by less than 0.0013 when the
+tree count moved from 100 to either 50 or 200. Feature sampling
+and depth interact. The selected 100-tree depth-12 model, with all
+transformed columns eligible at each split, improved separate
+validation Macro-F1 from 0.5887 to 0.5961 over the initial RF.
+Both were correct on 623 of 885 cases. Bagging can reduce variance
+when averaged trees have partially independent errors. Across 4,950
+tree pairs at depth 12, using identical bootstrap draws and the same
+validation students, mean Pearson correlation of binary error
+indicators was 0.415 for square-root feature sampling and 0.463
+for all features. Mean single-tree Accuracy was 0.609 and 0.643,
+respectively, and forest Macro-F1 was 0.526 and 0.596. In this
+slice the more diverse trees were weaker individually.
+
+\paragraph{Bagging and boosting.}
+Random Forest fits trees separately on bootstrap samples and averages
+their class probabilities. Boosting builds each stage from the current
+ensemble. AdaBoost upweights misclassified examples for the next stump,
+and GB fits the next trees to the negative gradient of the current
+log loss. Figure~\ref{fig:boost} shows how the number and size of these
+sequential updates affect generalization. AdaBoost improved CV Macro-F1
+from 50 to 200 stages in 19 of 20 comparisons across the four learning
+rates and five folds. At 200 stages, GB with rate 1.0 had a mean fit--CV
+Macro-F1 gap of 0.392. Rate 0.1 gave higher CV Macro-F1 at 200 stages
+and was selected. The selected AdaBoost uses 200 stumps, and three-class
+GB uses 600 depth-three trees.
+
+\reportfigure{outputs/q4d/q4d_stage_curves.pdf}{1.0}{Q4(d) fit and held-out Macro-F1 across five training folds by boosting stage count and learning rate.}{fig:boost}
+
+\paragraph{Validation, timing, and importance.}
+The frozen DT and GB reached validation Macro-F1 of 0.6040 and
+0.6105. GB's fit was substantially slower on this workload.
+AdaBoost had the highest Accuracy among the Q4(e) candidates.
+We timed five independent pipeline fits on 2,654 training students and 30 batched predictions on 885 validation
+students after five warm-up calls. The data were already in memory,
+pipeline construction was outside the timer, and timings include
+preprocessing. We used one thread and rotated model order.
+Table~\ref{tab:q4val} reports the median with its IQR following in
+parentheses. DT and LR predictions both took about 2.4 ms.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Q4(e) frozen candidates on 885 clean validation students. Timing cells show median (IQR). Prediction times are for the whole batch.}
+\label{tab:q4val}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Model & Macro-F1 & Accuracy & Enrolled F1 & Fit (s) & Predict (ms) \\
+\midrule
+\TreeValidation
+\bottomrule
+\end{tabular}
+\end{table}
+
+First-semester approved units ranked first in validation permutation
+importance for every compared model. We shuffled one raw field at a
+time, used the same 30 permutations per field across models, and
+measured the clean-to-permuted Macro-F1 decrease. Built-in tree
+importance is summed across the transformed columns of each raw
+field (Table~\ref{tab:importance}). Split-based importance can favor
+fields offering more candidate splits. Correlated variables can share
+predictive information, leaving an individual shuffle with little
+apparent cost. In RF, grade average ranked third by built-in
+importance and fifteenth by permutation, with a mean drop near
+\(-0.002\). A shuffled field can also create implausible inputs.
+Shuffling enrolled units produced \(6{,}397/26{,}550\) cases
+with more approved than enrolled units versus \(0/885\) on clean
+validation. These effects describe model reliance under the
+perturbation and do not identify causal effects.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Q4(e) importance of first-semester approved units. Permutation results are mean and sample SD of 30 Macro-F1 drops. LR has no built-in tree importance.}
+\label{tab:importance}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Model & Drop & SD & Permutation rank & Built-in & Built-in rank \\
+\midrule
+\TreeImportance
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Q5(a) Common training CV for the finalists}
+LR led mean Macro-F1 and GB led mean Accuracy across the
+seven frozen settings (Table~\ref{tab:q5cv}). LR's mean Macro-F1
+advantage over GB was 0.0054, and LR led GB in three of five folds.
+These folds were used in the original selection grids. Their sample
+standard deviations describe fold-to-fold variation. Q5(c) uses
+separate validation predictions to assess the LR--GB contrast.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Q5(a) finalized student classifiers on the same five training folds. Mean \(\pm\) sample SD.}
+\label{tab:q5cv}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Model & Macro-F1 & Accuracy \\
+\midrule
+\FinalistCV
+\bottomrule
+\end{tabular}
+\end{table}
+\FloatBarrier
+\section{Error analysis, robustness, uncertainty, and limitations}
+
+\subsection{Q2(d) Class weighting and concealed errors}
+Across the five paired training folds, balanced weighting increased
+Macro-F1 by \(0.0205\pm0.0072\) and decreased Accuracy by
+\(0.0313\pm0.0078\). Each fold followed both directions. When
+the 2,654 out-of-fold predictions were pooled, \emph{Enrolled}
+Recall increased from 24.2\% to 50.6\% and Precision declined from
+44.9\% to 37.0\%. True positives increased from 115 to 241 of 476,
+and false positives from 141 to 410. Total correct predictions
+fell from 1,886 to 1,803. The unweighted model's Accuracy of
+0.711 conceals the missed 361 \emph{Enrolled} students.
+The pooled class effects are reported in Table~\ref{tab:q2weight}.
+If both \emph{Dropout} and \emph{Enrolled} trigger review, the
+balanced model captures 1,076 of 1,329 at-risk students versus 936,
+with 304 false alerts among graduates versus 151. This operational
+trade-off depends on review capacity and how the intervention is used.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Q2(d) pooled training out-of-fold results. Within each measure, U is unweighted and B is balanced.}
+\label{tab:q2weight}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{True positives} & \multicolumn{2}{c}{Precision} &
+\multicolumn{2}{c}{Recall} & \multicolumn{2}{c}{F1} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(l){8-9}
+Class & U & B & U & B & U & B & U & B \\
+\midrule
+\WeightingClasses
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Q2(e) Twelve validation errors}
+The frozen LR misclassified 284 of 885 validation students. For each
+of the six directed class confusions we reviewed the smallest and
+largest top-two probability margins (Table~\ref{tab:q2errors}).
+This samples both boundary cases and high-margin failures. It
+is a diagnostic sample. Frequencies cited below are from the full
+validation confusion cells or the stated training subgroup.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Q2(e) selected validation errors. Enrolled and approved units and grade are first-semester fields. The displayed margin for row 3275 rounds to zero.}
+\label{tab:q2errors}
+\begin{tabular}{@{}rlllrrrr@{}}
+\toprule
+Row ID & Actual & Predicted & Margin case & Margin & Enrolled & Approved & Grade \\
+\midrule
+\StudentErrors
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{itemize}
+\item \textbf{Successful students who later left.}
+Dropout cases predicted as Graduate had median six approvals and
+average grade 13.2. The approval rate was at least 0.8 for 34 of
+37 cases with a defined rate. Row 856 had six approvals in six
+enrolled units and a margin of 0.830. Strong first-semester results
+can coexist with later departure. Enrollment-time information on
+transfer intent, if collected before the prediction cutoff, could
+test whether such exits have a distinguishable profile.
+\item \textbf{Intermediate academic profiles.}
+Low-margin rows 4263 and 1185 both received \emph{Enrolled}
+predictions with partial completion. The median number of
+evaluations in misclassified \emph{Enrolled} predictions from the
+two extreme classes was 10, versus 6--7 for their correct
+predictions. Approval rate and evaluations per enrolled unit would
+represent those loads directly. A cost-sensitive review rule could
+also be validated against explicit alert costs.
+\item \textbf{Zeros with different meanings.}
+Row 3335, truly \emph{Enrolled}, had zero approvals despite six
+enrolled units. Among 15 validation graduates with zero enrolled
+units, 12 were predicted as Dropout and three as Enrolled. In the
+training out-of-fold predictions for the equivalent 45 graduates,
+only five were predicted as Graduate. Separate indicators for no
+recorded enrollment and no approvals under a positive load would
+let LR distinguish situations that share a zero grade.
+\item \textbf{Unusual load and credited units.}
+Rows 2918, 3275, and 2280 enrolled in 15, 15, and 18 units.
+Rows 2918 and 3275 were each near a decision boundary or competing
+class despite high approval counts. Interactions between approved,
+credited, and enrolled units would test whether these quantities
+carry different information for ordinary and unusually large loads.
+\end{itemize}
+
+For row 4263, enrolled-unit count, qualification type, and attendance
+accounted for positive contributions of 0.347, 0.327, and 0.130
+to the Enrolled--Dropout logit contrast relative to mean transformed
+training inputs. This decomposition describes the fitted decision.
+The proposed features and decision rule were left as hypotheses.
+Assessing them would require a fresh evaluation design because the
+current validation errors informed their construction.
+
+\FloatBarrier
+\subsection{Q3(e) Residual diagnostics}
+Figures~\ref{fig:predactual} and \ref{fig:resid} show the held-out
+validation predictions and residuals \(y-\widehat y\). The mean
+dummy forms a constant prediction band. The three linear fits
+have similar patterns and miss a strong specimen (row 383) by
+about 33.5 MPa. The tree reduces overall error and still exhibits
+local departures from the diagonal. Small leaf support helps
+explain its largest residuals (Table~\ref{tab:largeresid}).
+
+\reportfigure{outputs/q3e/q3e_pred_vs_actual.pdf}{0.91}{Q3(e) predicted versus actual compressive strength for the five frozen regressors on 206 validation rows.}{fig:predactual}
+\reportfigure{outputs/q3e/q3e_residual_vs_pred.pdf}{0.91}{Q3(e) validation residuals (actual minus prediction) versus predicted compressive strength. Positive residuals indicate underprediction.}{fig:resid}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Q3(e) five largest absolute validation residuals from the depth-12 tree. Components are rounded to \(\mathrm{kg/m^3}\). Strengths and residuals are in MPa. Leaf \(n\) counts training rows.}
+\label{tab:largeresid}
+\begin{tabular}{@{}rrrrrrrrr@{}}
+\toprule
+Row & Age (d) & Cement & Slag & Fly ash & Actual & Pred. & Residual & Leaf \(n\) \\
+\midrule
+\ConcreteResiduals
+\bottomrule
+\end{tabular}
+\end{table}
+
+Rows 394 and 383 contained 405 and 451 \(\mathrm{kg/m^3}\) cement
+without slag or fly ash and were underpredicted. The other three
+contained 124--200 \(\mathrm{kg/m^3}\) fly ash and were overpredicted.
+The largest three errors came from leaves with one training row
+each. Rows 859 and 1016 are two near-identical members of one
+validation group. Their shared leaf includes two training rows
+with about 101 and 122 \(\mathrm{kg/m^3}\) fly ash, versus about
+200 in both validation rows. All five were tested at 28 days, an
+age that occurs in 90 of 206 validation records. The error
+concentration describes those observations and motivates examining
+leaf support and mixture coverage.
+
+\subsection{Q5(b--c) Missing records and paired uncertainty}
+\label{sec:paired-validation}
+We simulated delayed availability of first-semester outcomes by
+setting all six academic fields to missing for the same
+0/89/221/443 validation students (nominally 0/10/25/50\%).
+The order starts from sorted row IDs permuted once with NumPy's
+seed-463 generator. Each severity extends the previous mask.
+All seven pipelines were fitted once on clean training and used
+their fitted medians. LR kept the highest Macro-F1 at all levels,
+from 0.6375 to 0.5458 (Figure~\ref{fig:robust}).
+GB had the smallest drop from its own clean level at 50\%
+(0.0787). Absolute performance with missing fields and loss
+relative to the clean starting point measure different properties.
+
+\reportfigure{outputs/q5b/q5b_macro_f1_vs_severity.pdf}{0.83}{Q5(b) validation Macro-F1 for shared, nested masks of missing first-semester academic records. Every point uses the same 885 students.}{fig:robust}
+
+On clean validation, LR minus GB Macro-F1 was \(+0.0271\).
+We sampled 885 individual students with replacement for each of
+5,000 replicates (seed 463), using the same sampled indices for
+both models and recomputing the difference in Macro-F1 on each
+paired draw. The 2.5th and 97.5th percentiles give a 95\% interval
+of \([-0.0060,+0.0600]\). The range supports differences in both
+directions within this validation comparison. It quantifies
+sampling variation conditional on the trained pipelines and
+the validation sample; refitting, tuning, institutional transfer,
+and final-test differences lie outside its scope.
+
+\paragraph{Threats to validity.}
+The student records come from one institution. The random student
+split estimates performance within this sample. Future cohorts and
+other institutions may have different programs, grading practices,
+and outcomes. The prediction cutoff uses field meanings because
+the released records lack individual administrative timestamps.
+The robustness study covers one randomly ordered mask and one
+joint block outage. Missingness can also be concentrated by course
+or academic profile. The weighted selection depends on the seven
+candidates, chosen scales, and qualitative rubrics.
+For concrete, the fixed group split protects against exact and
+near-repeat mixtures across partitions. Repeated measurements
+receive separate weight in the row-level metrics. The test results
+characterize the sampled held-out mixtures and curing ages.
+
+\FloatBarrier
+\section{Final model selection and test-set evaluation}
+
+\subsection{Q5(d) Multi-criteria decision}
+Clean and mean corrupted validation Macro-F1 received 40\% and
+25\%. Clean performance reflects standard operation with equal
+class weighting and corrupted performance reflects missing records.
+Interpretability received 15\%, reflecting decision review.
+Cost and implementation simplicity received 10\% each.
+We min--max scaled the two performance criteria over the seven
+candidates. Interpretability is an ordinal rubric of 1.00 for
+LR/DT (direct logit contributions or one path), 0.75 for GNB
+(likelihood contributions), 0.50 for \(k\)-NN (neighbors), and
+0.25 for ensembles (aggregation across trees). Cost averages
+reverse min--max scores of log median fit and prediction times,
+measured with the Q4(e) protocol in a common separate run.
+Implementation simplicity starts at 1 and deducts 0.5 each for
+custom transformations and storing training samples for inference.
+Constant quantitative criteria would score 0.5 for all candidates.
+Ties within \(10^{-12}\) go to higher clean Macro-F1, lower
+median prediction time, then alphabetical candidate ID.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Q5(d) pre-test decision table. Clean and corrupted columns show raw Macro-F1 before normalization. Corrupted is the mean over the three nonzero severities. The other criteria are on a 0--1 scale.}
+\label{tab:criteria}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Model & Clean & Corrupted & Interpretability & Cost & Simplicity & Total \\
+\midrule
+\SelectionScores
+\bottomrule
+\end{tabular}
+\end{table}
+
+LR ranked first with 0.9733 and DT second with 0.6648
+(Table~\ref{tab:criteria}). LR led both performance columns,
+shared the maximum interpretability and simplicity scores,
+and had a batch prediction time near 2.5 ms.
+LR also led all 15 weight scenarios (Table~\ref{tab:weights}).
+The smallest lead was 0.2177 and second place alternated
+between DT and GB. As an additional sensitivity check, replacing
+the corrupted absolute score by inverse scaled mean loss from
+clean kept LR first on the baseline weights. GB won when the
+robustness-priority weights \(25/45/10/10/10\) were used with
+that alternative definition. The primary rule uses absolute
+performance under corruption. The paired interval in Q5(c)
+qualifies the clean LR--GB performance comparison.
+
+\subsection{Q5(e) Frozen student test}
+We recorded the seven settings and the selection protocol before
+accessing the test outcomes. Each pipeline, including preprocessing,
+was fitted on the 3,539 combined development students and evaluated
+once on the same 885 test students. Table~\ref{tab:studenttest}
+follows the pre-test decision ranking. LR, the selected model,
+had the highest test Macro-F1 (0.6608). GB had the highest test
+Accuracy (0.7424) and macro OvR ROC-AUC (0.8596).
+
+\begin{table}[htbp]
+\centering\small
+\caption{Q5(e) final student test results, \(n=885\), ordered by pre-test rank. The asterisk marks the pre-test choice.}
+\label{tab:studenttest}
+\begin{tabular}{@{}rlrrr@{}}
+\toprule
+Rank & Candidate & Macro-F1 & Accuracy & Macro OvR ROC-AUC \\
+\midrule
+\StudentTest
+\bottomrule
+\end{tabular}
+\end{table}
+
+The selected LR's \emph{Enrolled} Precision and Recall were
+0.3957 and 0.5849. It correctly captured 93 of 159 students in
+that class. If an \emph{Enrolled} prediction triggered review,
+235 students would be flagged and fewer than four in ten would
+actually be \emph{Enrolled}.
+Table~\ref{tab:lrtest} gives the complete class results and confusion
+matrix; the other six candidates appear in Table~\ref{tab:othertest}.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Selected LR on the student test. Confusion counts are actual rows by predicted columns, with D = Dropout, E = Enrolled and G = Graduate.}
+\label{tab:lrtest}
+\ClassHeader
+\SelectedTestClasses
+\ClassFooter
+\end{table}
+
+The LR--GB test Macro-F1 difference of 0.0069 describes one held-out
+split from a single institution. The paired bootstrap interval in
+Section~\ref{sec:paired-validation} applies to the separate validation
+comparison. The multi-criteria rule selected LR before the test was
+scored.
+
+\subsection{Q3 final concrete test}
+The depth-12 tree was selected by lowest grouped training CV RMSE
+(8.920 MPa). After testing the execution path on synthetic data,
+we refitted the five frozen models on 824 development rows and
+evaluated them once on the same 206 group-disjoint test rows.
+The tree had the lowest MAE and RMSE and the highest \(R^2\) in
+this split (Table~\ref{tab:concretetest}). The three linear
+regressors' test RMSEs ranged from 10.240 to 10.290 MPa.
+Together with the group CV depth curve, the results favor a
+finite-depth nonlinear model on the observed mixture distribution.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Q3 final concrete test results, \(n=206\), ordered by training CV rank. The asterisk marks the pre-test choice.}
+\label{tab:concretetest}
+\begin{tabular}{@{}rlrrr@{}}
+\toprule
+Rank & Candidate & MAE (MPa) & RMSE (MPa) & \(R^2\) \\
+\midrule
+\ConcreteTest
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{LLM Usage Disclosure}
+
+Claude Code (Opus 5.5) implemented experiments and produced the
+saved artifacts from the protocols below. Codex helped design and
+audit the experiments, independently checked saved predictions and
+data boundaries, drafted report text and interpretations from
+the records, and assembled the LaTeX tables and document.
+Gemini provided a secondary review of specific Q1 report and Q2
+error-analysis findings shared by the student. The project records
+contain the task prompts, outputs, and verification details.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Representative prompt summaries and resulting assistance.}
+\setlength{\emergencystretch}{3em}
+\begin{tabular}{@{}lp{0.41\linewidth}p{0.40\linewidth}@{}}
+\toprule
+Scope & Prompt summary & Contribution \\
+\midrule
+Q1 & \disclosuretext{Audit both archives, fix and verify splits, and implement fold-local preprocessing and a paired leakage demonstration.} &
+\disclosuretext{Claude wrote code and assets. Codex checked memberships, transformations, and out-of-fold results.} \\
+Q2 & \disclosuretext{Fit and tune baselines, compare class weights, and analyze 12 validation errors.} &
+\disclosuretext{Claude wrote experiment scripts. Codex checked metrics and test isolation. Gemini commented on the error analysis.} \\
+Q3 & \disclosuretext{Audit concrete data, compare models, depths, and penalties, and diagnose residuals. Run the frozen test once.} &
+\disclosuretext{Claude implemented the experiments and final run. Codex verified group separation, metrics, and hashes.} \\
+Q4 & \disclosuretext{Compare tree criteria, ensemble settings, feature importance, and timings on the fixed protocol.} &
+\disclosuretext{Claude implemented the sweeps, diagrams, and timings. Codex reproduced fits, importance, and comparisons.} \\
+Q5 & \disclosuretext{Evaluate shared masks, paired bootstrap, weighted rankings, and all frozen student candidates once on test.} &
+\disclosuretext{Claude implemented the runs. Codex verified sampling, rankings, prediction metrics, and hashes.} \\
+Report & \disclosuretext{Begin the report using the completed, audited experiments.} &
+\disclosuretext{Codex integrated tables, drafted sections and interpretations, and checked the compiled PDF.} \\
+\bottomrule
+\end{tabular}
+\end{table}
+\FloatBarrier
+\begin{thebibliography}{9}
+\bibitem{uci-student}
+Realinho, V., Vieira Martins, M., Machado, J., and Baptista, L. (2021).
+\emph{Predict Students' Dropout and Academic Success}.
+UCI Machine Learning Repository. \url{https://doi.org/10.24432/C5MC89}
+
+\bibitem{student-paper}
+Realinho, V., Machado, J., Baptista, L., and Martins, M. V. (2022).
+Predicting Student Dropout and Academic Success.
+\emph{Data}, 7(11), 146. \url{https://doi.org/10.3390/data7110146}
+
+\bibitem{uci-concrete}
+Yeh, I.-C. (1998). \emph{Concrete Compressive Strength}.
+UCI Machine Learning Repository. \url{https://doi.org/10.24432/C5PK67}
+
+\bibitem{yeh}
+Yeh, I.-C. (1998). Modeling of strength of high-performance concrete using
+artificial neural networks. \emph{Cement and Concrete Research}, 28(12),
+1797--1808. \url{https://doi.org/10.1016/S0008-8846(98)00165-3}
+
+\bibitem{scikit-learn}
+Pedregosa, F., et al. (2011). Scikit-learn: Machine Learning in Python.
+\emph{Journal of Machine Learning Research}, 12, 2825--2830.
+\url{https://jmlr.org/papers/v12/pedregosa11a.html}
+\end{thebibliography}
+
+\appendix
+\section{Reproduction commands and configuration}
+
+\paragraph{Code and data.}
+The source code and recorded results are available in the
+\href{https://github.com/egemenilerigelen/CENG463_TakeHome_310201065}{GitHub repository}.
+The UCI source archives, licenses, and SHA-256 records are listed in
+\path{data/raw/SOURCES.json}.
+Both datasets are licensed under CC BY 4.0.
+Source archives were retained as received. Parsing, partitioning, and
+model preprocessing create the derived artifacts.
+
+\paragraph{Development reproduction.}
+From the project root in a fresh copy, run the following in order.
+\path{run_stage1.sh} verifies the original data and writes processed
+data, audit files, and fixed split metadata under \path{outputs/}.
+Subsequent commands write to the matching question directories.
+The shared environment and grid definitions are given in Section~\ref{sec:scheme}.
+{\small
+\begin{verbatim}
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+bash run_stage1.sh
+
+p=.venv/bin/python
+$p scripts/check_preprocessing.py
+$p scripts/q1d_leakage_demo.py
+$p scripts/q2a_baselines.py
+$p scripts/q2b_tuning.py
+$p scripts/q2c_validation.py
+$p scripts/q2d_class_weight.py
+$p scripts/q2e_error_analysis.py
+
+$p scripts/q3a_data_audit.py
+$p scripts/q3b_baselines.py
+$p scripts/q3c_tree_depth.py
+$p scripts/q3d_regularization.py
+$p scripts/q3e_validation.py
+
+$p scripts/q4a_baselines.py
+$p scripts/q4b_tree_tuning.py
+$p scripts/q4c_random_forest.py
+$p scripts/q4d_boosting.py
+$p scripts/q4e_validation_importance.py
+
+$p scripts/q5a_finalists.py
+$p scripts/q5b_robustness.py
+$p scripts/q5c_bootstrap.py
+$p scripts/q5d_selection.py
+\end{verbatim}
+}
+For the recorded Q5(d) decision, keep the original timings. Verify the
+scoring without new fits by using the following command from the copy
+containing the recorded Q5 tables.
+{\small
+\begin{verbatim}
+$p scripts/q5d_selection.py --from-timing outputs/q5d \
+  --out-dir outputs/q5d_rescore
+\end{verbatim}
+}
+For the extra robustness definition, replace the robustness criterion
+by the reverse min--max score of clean Macro-F1 minus the mean
+corrupted Macro-F1. Reapply each weight vector in
+\path{outputs/q5d/q5d_scenarios.csv} to the adjusted criterion
+and the other four saved Q5(d) scores.
+
+\paragraph{Preserved final runs.}
+The canonical test evidence is in \path{outputs/q5e_final/}
+and \path{outputs/q3_final/}. The candidate settings, source hashes
+and rules are in \path{outputs/q5e/q5e_frozen_manifest.json}
+and \path{outputs/q3/q3_frozen_manifest.json}. The recorded
+commands below document the completed runs. The final mode requires
+the hash-bound frozen inputs and an unused canonical output directory.
+The reports can be reproduced directly from the saved test predictions.
+Keep the frozen sources and final output directories with the report,
+since regenerated development logs and timings can have different bytes.
+{\small
+\begin{verbatim}
+# Recorded commands for the two one-time final evaluations
+$p scripts/q5e_final.py --mode final --confirm-final-test
+$p scripts/q3_final.py --mode final --confirm-final-test
+
+# Inspect completed concrete outputs without an additional fit
+$p scripts/q3_final.py --verify outputs/q3_final
+\end{verbatim}
+}
+For either task, use the recorded fit membership and test predictions to
+verify partition separation, candidate counts, and reported metrics.
+Read the student test probabilities with pandas
+\texttt{float\_precision="round\_trip"} when recomputing AUC.
+The outer SHA-256 records are in
+\path{outputs/q5e_final_run/q5e_final_outputs.sha256} and
+\path{outputs/q3_final_hashes/q3_final_sha256.txt}.
+The student rehearsal used training and validation students, while
+the concrete rehearsal used synthetic groups.
+
+\paragraph{Numerical diagnostics.}
+Some dense matrix operations emitted \texttt{matmul} runtime warnings
+on macOS arm64, including 360 LR warnings in the student test and
+12 warnings in the concrete final linear fits or predictions. The
+saved results were finite and passed metric and output checks.
+A sparse Q1(d) check reproduced all class predictions. Independent
+development checks used direct products for linear predictions and
+a Cholesky solution for Ridge, with maximum differences of order
+\(10^{-14}\) MPa in Q3(b) predictions and \(10^{-13}\) in Ridge
+coefficients. Student LR uses the fixed tolerance \(10^{-4}\);
+a tighter-tolerance check changed one of 885 validation decisions.
+This check did not enter model selection.
+
+\paragraph{Report build.}
+The two table generators read saved results. The Q2--Q5 table
+generator also writes a SHA-256 inventory of the source CSVs.
+The experiment plots are embedded directly from their saved PDFs.
+The report was compiled with Tectonic.
+{\small
+\begin{verbatim}
+$p scripts/q1e_report_assets.py
+$p scripts/report_assets_q2q5.py
+tectonic --outdir report_assets \
+  report_assets/q1e_protocol_diagram.tex
+tectonic report.tex
+\end{verbatim}
+}
+
+\clearpage
+\section{Detailed classification and selection results}
+\setcounter{totalnumber}{5}
+\setcounter{topnumber}{5}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Q2(c) class-level validation metrics and confusion matrices. Counts are actual rows by predicted columns. D = Dropout, E = Enrolled, G = Graduate.}
+\label{tab:q2details}
+\ClassHeader
+\StudentValidationClasses
+\ClassFooter
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Q3(d) coefficients of final training fits in MPa per standard deviation of the predictor. VIF is the training variance inflation factor.}
+\label{tab:coefs}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Input & OLS & Ridge & Lasso & VIF \\
+\midrule
+\ConcreteCoefficients
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Q5(d) timing protocol applied to all seven Q5 candidates. Median (IQR) in milliseconds, with 2,654 training rows for fitting and 885 validation rows for batch prediction. These are the timings used in Q5(d).}
+\label{tab:q5times}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Model & Fit (ms) & Predict (ms) \\
+\midrule
+\SelectionTimings
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Q5(d) weight sensitivity. Weights in percent follow clean, robustness, interpretability, cost, simplicity order. Plus or minus 10 denotes percentage points, with the other weights rescaled proportionally. The lead is the difference in the first and second weighted totals.}
+\label{tab:weights}
+\begin{tabular}{@{}llllr@{}}
+\toprule
+Scenario & Weights & First & Second & Lead \\
+\midrule
+\WeightScenarios
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Q5(e) class metrics and confusion matrices for the other six frozen student test candidates. Counts are actual rows by predicted columns. D = Dropout, E = Enrolled, G = Graduate.}
+\label{tab:othertest}
+\ClassHeader
+\OtherTestClasses
+\ClassFooter
+\end{table}
+
+
+
+\end{document}

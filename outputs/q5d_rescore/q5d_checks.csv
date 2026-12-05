@@ -1,0 +1,72 @@
+candidate_id,check,pass,source,detail
+,q5a manifest: exactly the seven finalists,True,outputs/q5a/q5a_candidate_manifest.json,"['adaboost', 'decision_tree', 'gnb', 'gradient_boosting', 'knn', 'logreg', 'random_forest']"
+lr_C0.1_cwbalanced,q5a manifest: candidate id and frozen settings == task table,True,outputs/q5a/q5a_candidate_manifest.json,lr_C0.1_cwbalanced
+lr_C0.1_cwbalanced,q5a manifest: selection file SHA-256 unchanged,True,outputs/q2b/q2b_selected.json,58f3a2a5b2c81e55
+gnb_vs1e-03_raw,q5a manifest: candidate id and frozen settings == task table,True,outputs/q5a/q5a_candidate_manifest.json,gnb_vs1e-03_raw
+gnb_vs1e-03_raw,q5a manifest: selection file SHA-256 unchanged,True,outputs/q2b/q2b_selected.json,58f3a2a5b2c81e55
+knn_k9_uniform_b0.5,q5a manifest: candidate id and frozen settings == task table,True,outputs/q5a/q5a_candidate_manifest.json,knn_k9_uniform_b0.5
+knn_k9_uniform_b0.5,q5a manifest: selection file SHA-256 unchanged,True,outputs/q2b/q2b_selected.json,58f3a2a5b2c81e55
+dt_gini_d12_leaf15_ccp0.0005,q5a manifest: candidate id and frozen settings == task table,True,outputs/q5a/q5a_candidate_manifest.json,dt_gini_d12_leaf15_ccp0.0005
+dt_gini_d12_leaf15_ccp0.0005,q5a manifest: selection file SHA-256 unchanged,True,outputs/q4b/q4b_selection.json,d0c57bc4e15188ee
+rf_n100_d12_mf1.0,q5a manifest: candidate id and frozen settings == task table,True,outputs/q5a/q5a_candidate_manifest.json,rf_n100_d12_mf1.0
+rf_n100_d12_mf1.0,q5a manifest: selection file SHA-256 unchanged,True,outputs/q4c/q4c_selection_frozen.json,efd50df49942f9fb
+ada_n200_lr1,q5a manifest: candidate id and frozen settings == task table,True,outputs/q5a/q5a_candidate_manifest.json,ada_n200_lr1
+ada_n200_lr1,q5a manifest: selection file SHA-256 unchanged,True,outputs/q4d/q4d_selection_frozen.json,7a8a13db9b93f4eb
+gb_n200_lr0.1,q5a manifest: candidate id and frozen settings == task table,True,outputs/q5a/q5a_candidate_manifest.json,gb_n200_lr0.1
+gb_n200_lr0.1,q5a manifest: selection file SHA-256 unchanged,True,outputs/q4d/q4d_selection_frozen.json,7a8a13db9b93f4eb
+lr_C0.1_cwbalanced,q5b scores: levels 0/10/25/50 present once,True,outputs/q5b/q5b_scores.csv,"[0, 10, 25, 50]"
+lr_C0.1_cwbalanced,q5b scores: level 0% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+lr_C0.1_cwbalanced,q5b scores: level 10% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+lr_C0.1_cwbalanced,q5b scores: level 25% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+lr_C0.1_cwbalanced,q5b scores: level 50% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+gnb_vs1e-03_raw,q5b scores: levels 0/10/25/50 present once,True,outputs/q5b/q5b_scores.csv,"[0, 10, 25, 50]"
+gnb_vs1e-03_raw,q5b scores: level 0% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+gnb_vs1e-03_raw,q5b scores: level 10% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+gnb_vs1e-03_raw,q5b scores: level 25% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+gnb_vs1e-03_raw,q5b scores: level 50% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=5.6e-17
+knn_k9_uniform_b0.5,q5b scores: levels 0/10/25/50 present once,True,outputs/q5b/q5b_scores.csv,"[0, 10, 25, 50]"
+knn_k9_uniform_b0.5,q5b scores: level 0% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+knn_k9_uniform_b0.5,q5b scores: level 10% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+knn_k9_uniform_b0.5,q5b scores: level 25% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+knn_k9_uniform_b0.5,q5b scores: level 50% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+dt_gini_d12_leaf15_ccp0.0005,q5b scores: levels 0/10/25/50 present once,True,outputs/q5b/q5b_scores.csv,"[0, 10, 25, 50]"
+dt_gini_d12_leaf15_ccp0.0005,q5b scores: level 0% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+dt_gini_d12_leaf15_ccp0.0005,q5b scores: level 10% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+dt_gini_d12_leaf15_ccp0.0005,q5b scores: level 25% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+dt_gini_d12_leaf15_ccp0.0005,q5b scores: level 50% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=5.6e-17
+rf_n100_d12_mf1.0,q5b scores: levels 0/10/25/50 present once,True,outputs/q5b/q5b_scores.csv,"[0, 10, 25, 50]"
+rf_n100_d12_mf1.0,q5b scores: level 0% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+rf_n100_d12_mf1.0,q5b scores: level 10% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+rf_n100_d12_mf1.0,q5b scores: level 25% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+rf_n100_d12_mf1.0,q5b scores: level 50% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+ada_n200_lr1,q5b scores: levels 0/10/25/50 present once,True,outputs/q5b/q5b_scores.csv,"[0, 10, 25, 50]"
+ada_n200_lr1,q5b scores: level 0% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+ada_n200_lr1,q5b scores: level 10% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+ada_n200_lr1,q5b scores: level 25% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+ada_n200_lr1,q5b scores: level 50% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+gb_n200_lr0.1,q5b scores: levels 0/10/25/50 present once,True,outputs/q5b/q5b_scores.csv,"[0, 10, 25, 50]"
+gb_n200_lr0.1,q5b scores: level 0% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+gb_n200_lr0.1,q5b scores: level 10% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+gb_n200_lr0.1,q5b scores: level 25% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+gb_n200_lr0.1,q5b scores: level 50% Macro-F1 recomputed from Q5(b) predictions,True,outputs/q5b/q5b_scores.csv / outputs/q5b/q5b_predictions.csv,rows=885 |d|=0.0e+00
+lr_C0.1_cwbalanced|gb_n200_lr0.1,"q5c summary: LR - GB note values (+0.0271, [-0.0060, +0.0600])",True,outputs/q5c/q5c_summary.json,"+0.0271 [-0.0060, +0.0600]"
+,score-only: output directory differs from the timing directory,True,,outputs/q5d
+,weights sum to 1 and are non-negative: baseline,True,,"[0.4, 0.25, 0.15, 0.1, 0.1]"
+,weights sum to 1 and are non-negative: performance_priority,True,,"[0.6, 0.15, 0.1, 0.1, 0.05]"
+,weights sum to 1 and are non-negative: robustness_priority,True,,"[0.25, 0.45, 0.1, 0.1, 0.1]"
+,weights sum to 1 and are non-negative: cost_priority,True,,"[0.25, 0.2, 0.1, 0.35, 0.1]"
+,weights sum to 1 and are non-negative: interpretability_priority,True,,"[0.25, 0.2, 0.35, 0.1, 0.1]"
+,weights sum to 1 and are non-negative: baseline_clean_plus10,True,,"[0.5, 0.2083, 0.125, 0.0833, 0.0833]"
+,weights sum to 1 and are non-negative: baseline_clean_minus10,True,,"[0.3, 0.2917, 0.175, 0.1167, 0.1167]"
+,weights sum to 1 and are non-negative: baseline_robustness_plus10,True,,"[0.3467, 0.35, 0.13, 0.0867, 0.0867]"
+,weights sum to 1 and are non-negative: baseline_robustness_minus10,True,,"[0.4533, 0.15, 0.17, 0.1133, 0.1133]"
+,weights sum to 1 and are non-negative: baseline_interpretability_plus10,True,,"[0.3529, 0.2206, 0.25, 0.0882, 0.0882]"
+,weights sum to 1 and are non-negative: baseline_interpretability_minus10,True,,"[0.4471, 0.2794, 0.05, 0.1118, 0.1118]"
+,weights sum to 1 and are non-negative: baseline_cost_plus10,True,,"[0.3556, 0.2222, 0.1333, 0.2, 0.0889]"
+,weights sum to 1 and are non-negative: baseline_cost_minus10,True,,"[0.4444, 0.2778, 0.1667, 0.0, 0.1111]"
+,weights sum to 1 and are non-negative: baseline_complexity_plus10,True,,"[0.3556, 0.2222, 0.1333, 0.0889, 0.2]"
+,weights sum to 1 and are non-negative: baseline_complexity_minus10,True,,"[0.4444, 0.2778, 0.1667, 0.1111, 0.0]"
+,"criteria table: 7 candidates x 5 criteria, all scores in [0, 1]",True,,7
+,"scenario tables: 15 scenarios (5 named + 10 one-axis +-10 pp), 7 ranks each",True,,15
+,timing summary: fit n=5 and predict n=30 for every model,True,,
+,score-only: tables recomputed from the saved timings == saved tables,True,outputs/q5d,"{'q5d_timing_summary.csv': True, 'q5d_criteria.csv': True, 'q5d_scenarios.csv': True, 'q5d_scenario_rankings.csv': True}"
