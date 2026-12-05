@@ -546,6 +546,15 @@ Model & Macro-F1 & Accuracy & Macro OvR ROC-AUC \\
 \end{tabular}
 \end{table}
 
+\begin{table}[htbp]
+\centering\small
+\caption{Q2(c) class-level validation metrics and confusion matrices. Counts are actual rows by predicted columns. D = Dropout, E = Enrolled, G = Graduate.}
+\label{tab:q2details}
+\ClassHeader
+\StudentValidationClasses
+\ClassFooter
+\end{table}
+
 For the same stored LR scores, the \emph{Enrolled} OvR AUC was
 0.7564 and its argmax F1 was 0.4607. As a decision-rule illustration,
 assigning \emph{Enrolled} only when its probability is at least 0.50,
@@ -600,6 +609,19 @@ With correlated predictors, joint shrinkage can redistribute
 coefficients, and Lasso can favor one correlated predictor in a
 sparser fit. Coefficient sizes also depend on the other included
 predictors (Table~\ref{tab:coefs}).
+
+\begin{table}[htbp]
+\centering\small
+\caption{Q3(d) coefficients of final training fits in MPa per standard deviation of the predictor. VIF is the training variance inflation factor.}
+\label{tab:coefs}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Input & OLS & Ridge & Lasso & VIF \\
+\midrule
+\ConcreteCoefficients
+\bottomrule
+\end{tabular}
+\end{table}
 
 The 206-row validation comparison uses the settings selected on
 training folds. MAE gives the typical absolute error in MPa,
@@ -770,7 +792,6 @@ Model & Macro-F1 & Accuracy \\
 \bottomrule
 \end{tabular}
 \end{table}
-\FloatBarrier
 \section{Error analysis, robustness, uncertainty, and limitations}
 
 \subsection{Q2(d) Class weighting and concealed errors}
@@ -982,6 +1003,19 @@ Model & Clean & Corrupted & Interpretability & Cost & Simplicity & Total \\
 \end{tabular}
 \end{table}
 
+\begin{table}[htbp]
+\centering\small
+\caption{Q5(d) timing protocol applied to all seven Q5 candidates. Median (IQR) in milliseconds, with 2,654 training rows for fitting and 885 validation rows for batch prediction. These are the timings used in Q5(d).}
+\label{tab:q5times}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Model & Fit (ms) & Predict (ms) \\
+\midrule
+\SelectionTimings
+\bottomrule
+\end{tabular}
+\end{table}
+
 LR ranked first with 0.9733 and DT second with 0.6648
 (Table~\ref{tab:criteria}). LR led both performance columns,
 shared the maximum interpretability and simplicity scores,
@@ -995,6 +1029,19 @@ robustness-priority weights \(25/45/10/10/10\) were used with
 that alternative definition. The primary rule uses absolute
 performance under corruption. The paired interval in Q5(c)
 qualifies the clean LR--GB performance comparison.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Q5(d) weight sensitivity. Weights in percent follow clean, robustness, interpretability, cost, simplicity order. Plus or minus 10 denotes percentage points, with the other weights rescaled proportionally. The lead is the difference in the first and second weighted totals.}
+\label{tab:weights}
+\begin{tabular}{@{}llllr@{}}
+\toprule
+Scenario & Weights & First & Second & Lead \\
+\midrule
+\WeightScenarios
+\bottomrule
+\end{tabular}
+\end{table}
 
 \subsection{Q5(e) Frozen student test}
 We recorded the seven settings and the selection protocol before
@@ -1026,12 +1073,21 @@ actually be \emph{Enrolled}.
 Table~\ref{tab:lrtest} gives the complete class results and confusion
 matrix; the other six candidates appear in Table~\ref{tab:othertest}.
 
-\begin{table}[htbp]
+\begin{table}[!htbp]
 \centering\small
 \caption{Selected LR on the student test. Confusion counts are actual rows by predicted columns, with D = Dropout, E = Enrolled and G = Graduate.}
 \label{tab:lrtest}
 \ClassHeader
 \SelectedTestClasses
+\ClassFooter
+\end{table}
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Q5(e) class metrics and confusion matrices for the other six frozen student test candidates. Counts are actual rows by predicted columns. D = Dropout, E = Enrolled, G = Graduate.}
+\label{tab:othertest}
+\ClassHeader
+\OtherTestClasses
 \ClassFooter
 \end{table}
 
@@ -1065,6 +1121,7 @@ Rank & Candidate & MAE (MPa) & RMSE (MPa) & \(R^2\) \\
 \end{tabular}
 \end{table}
 
+\newpage
 \section{LLM Usage Disclosure}
 
 Claude Code (Opus 5.5) implemented experiments and produced the
@@ -1122,9 +1179,9 @@ bash run_stage1.sh
 tectonic report.tex
 \end{verbatim}
 }
-The \href{https://github.com/egemenilerigelen/CENG463_TakeHome_310201065/blob/main/README.md\#reproduction-and-verification}{reproduction guide}
-gives the complete Q1--Q5 command sequence and the checks for both
-preserved final evaluations.
+See \href{https://github.com/egemenilerigelen/CENG463_TakeHome_310201065/blob/main/README.md\#reproduction-and-verification}{\texttt{README.md} --- Reproduction and verification}
+for the complete Q1--Q5 command sequence and the checks for both preserved
+final evaluations.
 
 \begingroup
 % Keep the bibliography within Section 9 without a second section number.
@@ -1155,70 +1212,5 @@ Pedregosa, F., et al. (2011). Scikit-learn: Machine Learning in Python.
 \url{https://jmlr.org/papers/v12/pedregosa11a.html}
 \end{thebibliography}
 \endgroup
-
-\clearpage
-\appendix
-\section{Detailed classification and selection results}
-\setcounter{totalnumber}{5}
-\setcounter{topnumber}{5}
-
-\begin{table}[htbp]
-\centering\small
-\caption{Q2(c) class-level validation metrics and confusion matrices. Counts are actual rows by predicted columns. D = Dropout, E = Enrolled, G = Graduate.}
-\label{tab:q2details}
-\ClassHeader
-\StudentValidationClasses
-\ClassFooter
-\end{table}
-
-\begin{table}[htbp]
-\centering\small
-\caption{Q3(d) coefficients of final training fits in MPa per standard deviation of the predictor. VIF is the training variance inflation factor.}
-\label{tab:coefs}
-\begin{tabular}{@{}lrrrr@{}}
-\toprule
-Input & OLS & Ridge & Lasso & VIF \\
-\midrule
-\ConcreteCoefficients
-\bottomrule
-\end{tabular}
-\end{table}
-
-\begin{table}[htbp]
-\centering\small
-\caption{Q5(d) timing protocol applied to all seven Q5 candidates. Median (IQR) in milliseconds, with 2,654 training rows for fitting and 885 validation rows for batch prediction. These are the timings used in Q5(d).}
-\label{tab:q5times}
-\begin{tabular}{@{}lrr@{}}
-\toprule
-Model & Fit (ms) & Predict (ms) \\
-\midrule
-\SelectionTimings
-\bottomrule
-\end{tabular}
-\end{table}
-
-\begin{table}[htbp]
-\centering\small
-\caption{Q5(d) weight sensitivity. Weights in percent follow clean, robustness, interpretability, cost, simplicity order. Plus or minus 10 denotes percentage points, with the other weights rescaled proportionally. The lead is the difference in the first and second weighted totals.}
-\label{tab:weights}
-\begin{tabular}{@{}llllr@{}}
-\toprule
-Scenario & Weights & First & Second & Lead \\
-\midrule
-\WeightScenarios
-\bottomrule
-\end{tabular}
-\end{table}
-
-\begin{table}[htbp]
-\centering\small
-\caption{Q5(e) class metrics and confusion matrices for the other six frozen student test candidates. Counts are actual rows by predicted columns. D = Dropout, E = Enrolled, G = Graduate.}
-\label{tab:othertest}
-\ClassHeader
-\OtherTestClasses
-\ClassFooter
-\end{table}
-
-
 
 \end{document}
