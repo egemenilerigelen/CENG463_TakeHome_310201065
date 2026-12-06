@@ -1,6 +1,6 @@
 # CENG 463 Machine Learning Take-Home Midterm
 
-[Report PDF](report.pdf) · [LaTeX source](report.tex)
+[Report PDF](Midterm_Report.pdf) · [LaTeX source](Midterm_Report.tex)
 
 The student outcome classification experiments cover Q1, Q2, Q4, and Q5. The concrete strength regression experiments cover Q3. The repository includes fixed partitions, model selection records, saved tables and figures, and predictions from the two completed final evaluations.
 
@@ -11,7 +11,7 @@ Use Python 3.9.6 to match the recorded environment. From the repository root:
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
-tectonic report.tex
+tectonic Midterm_Report.tex
 ```
 
 The report builds from the supplied figures and table sources. Section 4 of the report specifies the validation schemes, tuning grids, random seeds, and computing environment. The recorded timing environment was macOS arm64 on an Apple M5 with 16 GB of memory and a one-thread limit for timed fits and predictions.
@@ -99,7 +99,7 @@ $p scripts/q1e_report_assets.py
 $p scripts/report_assets_q2q5.py
 tectonic --outdir report_assets \
   report_assets/q1e_protocol_diagram.tex
-tectonic report.tex
+tectonic Midterm_Report.tex
 ```
 
 ## Data sources
