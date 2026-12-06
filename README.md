@@ -6,7 +6,9 @@ The student outcome classification experiments cover Q1, Q2, Q4, and Q5. The con
 
 ## Setup and report
 
-Use Python 3.9.6 to match the recorded environment. From the repository root:
+**Reproduction note.** Use Python 3.9.6 and install the pinned dependencies from `requirements.txt`. Data preparation and all 21 development scripts completed in about six minutes on macOS arm64 from a fresh copy of the submission ZIP. The documented commands use Bash and Unix-style paths. To check the preserved final test results, use the commands under **Preserved final runs**. See **Numerical diagnostics** for the `matmul` warnings observed during the runs.
+
+From the repository root:
 
 ```sh
 python3 -m venv .venv
