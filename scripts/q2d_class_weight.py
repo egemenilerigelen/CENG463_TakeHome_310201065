@@ -47,6 +47,11 @@ def check(name, ok, detail=""):
     print(f"[{'PASS' if ok else 'FAIL'}] {name} {detail}")
 
 
+def json_records(frame):
+    """DataFrame rows as dicts with missing values as None, so JSON gets null instead of NaN."""
+    return frame.astype(object).where(frame.notna(), None).to_dict("records")
+
+
 def per_class(y, p):
     prec, rec, f1, sup = precision_recall_fscore_support(y, p, labels=CLASSES, zero_division=0)
     npred = [int((p == c).sum()) for c in CLASSES]
@@ -236,8 +241,8 @@ def main():
         "conditions": COND, "fixed": "C=1, scaled preprocessing, lbfgs L2, same 5 saved train folds",
         "source": "outputs/q2b/q2b_oof_predictions.csv (no refit)",
         "rows_used": "2,654 train OOF predictions; validation and final test not used",
-        "fold_summary": fsum.to_dict("records"), "pooled": pooled.to_dict("records"),
-        "pooled_risk_summary": risk.to_dict("records"),
+        "fold_summary": json_records(fsum), "pooled": json_records(pooled),
+        "pooled_risk_summary": json_records(risk),
         "n_checks": len(checks), "n_failed": n_fail,
         "inputs_sha256": {"student_splits.csv": sha256_file(C.SPLIT_DIR / "student_splits.csv"),
                           **{f: sha256_file(Q2B / f) for f in ("q2b_oof_predictions.csv", "q2b_fit_log.csv",
@@ -247,7 +252,8 @@ def main():
                         "numpy": np.__version__, "pandas": pd.__version__},
     }
     with open(OUT / "q2d_report.json", "w", encoding="utf-8") as f:
-        json.dump(report, f, indent=2, ensure_ascii=False, default=lambda o: None if pd.isna(o) else o)
+        json.dump(report, f, indent=2, ensure_ascii=False, allow_nan=False,
+                  default=lambda o: None if pd.isna(o) else o)
 
     pd.set_option("display.width", 220)
     print("\n", wt.round(6).to_string(index=False))

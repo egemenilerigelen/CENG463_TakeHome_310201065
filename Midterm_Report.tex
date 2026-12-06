@@ -754,8 +754,10 @@ log loss. Figure~\ref{fig:boost} shows how the number and size of these
 sequential updates affect generalization. AdaBoost improved CV Macro-F1
 from 50 to 200 stages in 19 of 20 comparisons across the four learning
 rates and five folds. At 200 stages, GB with rate 1.0 had a mean fit--CV
-Macro-F1 gap of 0.392. Rate 0.1 gave higher CV Macro-F1 at 200 stages
-and was selected. The selected AdaBoost uses 200 stumps, and three-class
+Macro-F1 gap of 0.392. At 200 stages, each selected rate led the
+next-best rate by a small margin. AdaBoost reached a mean CV Macro-F1 of
+0.5732 at rate 1.0 versus 0.5694 at rate 0.5, and GB reached 0.6312 at
+rate 0.1 versus 0.6223 at rate 0.5. The selected AdaBoost uses 200 stumps, and three-class
 GB uses 600 depth-three trees.
 
 \reportfigure{outputs/q4d/q4d_stage_curves.pdf}{1.0}{Q4(d) fit and held-out Macro-F1 across five training folds by boosting stage count and learning rate.}{fig:boost}
@@ -1017,7 +1019,11 @@ Clean and mean corrupted validation Macro-F1 received 40\% and
 25\%. Clean performance reflects standard operation with equal
 class weighting and corrupted performance reflects missing records.
 Interpretability received 15\%, reflecting decision review.
-Cost and implementation simplicity received 10\% each.
+Cost and implementation simplicity received 10\% each. Cost covers
+fit and prediction time, while simplicity covers the extra components
+needed to deploy and maintain a pipeline. We gave these two separate
+operational burdens equal priority as a design choice, not as a
+measured cost--benefit optimum.
 We min--max scaled the two performance criteria over the seven
 candidates. Interpretability is an ordinal rubric of 1.00 for
 LR/DT (direct logit contributions or one path), 0.75 for GNB

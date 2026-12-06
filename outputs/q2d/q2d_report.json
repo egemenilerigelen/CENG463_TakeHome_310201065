@@ -15,8 +15,8 @@
       "fold_sd_sample": 0.017390715604146775,
       "min": 0.5826130259166328,
       "max": 0.6243386243386243,
-      "n_folds_positive": NaN,
-      "n_folds_negative": NaN
+      "n_folds_positive": null,
+      "n_folds_negative": null
     },
     {
       "metric": "macro_f1",
@@ -25,8 +25,8 @@
       "fold_sd_sample": 0.017820752946177878,
       "min": 0.6055368794397838,
       "max": 0.6494676655828131,
-      "n_folds_positive": NaN,
-      "n_folds_negative": NaN
+      "n_folds_positive": null,
+      "n_folds_negative": null
     },
     {
       "metric": "macro_f1",
@@ -45,8 +45,8 @@
       "fold_sd_sample": 0.014862595231182569,
       "min": 0.6911487758945386,
       "max": 0.7231638418079096,
-      "n_folds_positive": NaN,
-      "n_folds_negative": NaN
+      "n_folds_positive": null,
+      "n_folds_negative": null
     },
     {
       "metric": "accuracy",
@@ -55,8 +55,8 @@
       "fold_sd_sample": 0.013428608550544096,
       "min": 0.6629001883239172,
       "max": 0.6986817325800376,
-      "n_folds_positive": NaN,
-      "n_folds_negative": NaN
+      "n_folds_positive": null,
+      "n_folds_negative": null
     },
     {
       "metric": "accuracy",
