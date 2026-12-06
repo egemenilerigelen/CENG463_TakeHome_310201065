@@ -98,15 +98,17 @@ Academic Success dataset, which represents 4,424 students at a Portuguese
 higher education institution \cite{uci-student,student-paper}. The three
 outcomes are \emph{Dropout}, \emph{Enrolled}, and \emph{Graduate}. The source
 definition of dropout includes students who change field or institution
-\cite{student-paper}. Among the 36 raw predictors, nine are nominal, eight are
-binary, one is ordinal, and 18 are numeric. Table~\ref{tab:partition-counts}
+\cite{student-paper}. The UCI release used here contains 36 raw predictors,
+comprising nine nominal, eight binary, one ordinal, and 18 numeric variables.
+Table~\ref{tab:partition-counts}
 gives the overall class distribution and the counts in each partition.
 
 \paragraph{Concrete strength regression.}
 Can mixture composition and curing age predict compressive strength for
 unseen mixtures, and how do model complexity and regularization affect
 that prediction? Q3 uses the UCI Concrete Compressive Strength dataset
-with 1,030 measurements \cite{uci-concrete,yeh}. Inputs are seven
+with 1,030 measurements \cite{uci-concrete}. UCI lists Yeh's original
+study as the dataset's introductory paper \cite{yeh}. Inputs are seven
 mixture components in \(\mathrm{kg/m^3}\) and age in days. The target
 is measured compressive strength in MPa.
 
@@ -515,10 +517,10 @@ Regression tree & Depth 12 \\
 The primary seed is 463 for splits, randomized fits, shared
 permutations, robustness masks, and bootstrap resampling.
 The Q1 sampling comparison uses seeds 463--492. Runs used macOS
-arm64 on an Apple M5 with 16 GB memory, Python 3.9.6, NumPy 2.0.2 \cite{numpy},
-pandas 2.3.3 \cite{pandas}, scikit-learn 1.6.1 \cite{scikit-learn},
-SciPy 1.13.1 \cite{scipy}, joblib 1.5.3, xlrd 2.0.2,
-matplotlib 3.9.4 \cite{matplotlib}, and threadpoolctl 3.7.0.
+arm64 on an Apple M5 with 16 GB memory, Python 3.9.6, NumPy 2.0.2,
+pandas 2.3.3, scikit-learn 1.6.1 \cite{scikit-learn},
+SciPy 1.13.1, joblib 1.5.3, xlrd 2.0.2,
+matplotlib 3.9.4, and threadpoolctl 3.7.0.
 
 \FloatBarrier
 \section{Results and interpretation}
@@ -1251,24 +1253,6 @@ Pedregosa, F., et al. (2011). Scikit-learn: Machine Learning in Python.
 \emph{Journal of Machine Learning Research}, 12, 2825--2830.
 \url{https://jmlr.org/papers/v12/pedregosa11a.html}
 
-\bibitem{numpy}
-Harris, C. R., et al. (2020). Array programming with NumPy.
-\emph{Nature}, 585, 357--362. \url{https://doi.org/10.1038/s41586-020-2649-2}
-
-\bibitem{pandas}
-McKinney, W. (2010). Data structures for statistical computing in Python.
-\emph{Proceedings of the 9th Python in Science Conference}, 56--61.
-\url{https://doi.org/10.25080/Majora-92bf1922-00a}
-
-\bibitem{scipy}
-Virtanen, P., et al. (2020). SciPy 1.0: Fundamental algorithms for scientific
-computing in Python. \emph{Nature Methods}, 17, 261--272.
-\url{https://doi.org/10.1038/s41592-019-0686-2}
-
-\bibitem{matplotlib}
-Hunter, J. D. (2007). Matplotlib: A 2D graphics environment.
-\emph{Computing in Science \& Engineering}, 9(3), 90--95.
-\url{https://doi.org/10.1109/MCSE.2007.55}
 \end{thebibliography}
 \endgroup
 
