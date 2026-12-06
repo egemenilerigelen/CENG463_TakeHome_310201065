@@ -871,15 +871,19 @@ Class & U & B & U & B & U & B & U & B \\
 
 \subsection{Q2(e) Twelve validation errors}
 The frozen LR misclassified 284 of 885 validation students. For each
-of the six directed class confusions we reviewed the smallest and
-largest top-two probability margins (Table~\ref{tab:q2errors}).
-This samples both boundary cases and high-margin failures. It
-is a diagnostic sample. Frequencies cited below are from the full
+of the six directed class confusions, we reviewed the cases with the
+smallest and largest differences between the predicted-class and
+true-class probabilities (Table~\ref{tab:q2errors}). This
+diagnostic sample covers both boundary cases and high-margin failures.
+The shared loader first checks that the raw archive and the split file
+agree on every label, then drops the test rows. The LR was refitted on
+training rows only, and all reviewed errors are validation rows.
+Frequencies cited below are from the full
 validation confusion cells or the stated training subgroup.
 
 \begin{table}[htbp]
 \centering\small
-\caption{Q2(e) selected validation errors. Enrolled and approved units and grade are first-semester fields. The displayed margin for row 3275 rounds to zero.}
+\caption{Q2(e) selected validation errors. Margin is the predicted-class minus the true-class probability; it rounds to zero for row 3275. Unit counts and grade are first-semester fields.}
 \label{tab:q2errors}
 \begin{tabular}{@{}rlllrrrr@{}}
 \toprule
@@ -1016,8 +1020,9 @@ characterize the sampled held-out mixtures and curing ages.
 
 \subsection{Q5(d) Multi-criteria decision}
 Clean and mean corrupted validation Macro-F1 received 40\% and
-25\%. Clean performance reflects standard operation with equal
-class weighting and corrupted performance reflects missing records.
+25\%, the latter reflecting missing records. Macro-F1 gives each
+class equal weight when evaluating performance on the clean
+validation set.
 Interpretability received 15\%, reflecting decision review.
 Cost and implementation simplicity received 10\% each. Cost covers
 fit and prediction time, while simplicity covers the extra components
