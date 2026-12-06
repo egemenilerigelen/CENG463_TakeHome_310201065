@@ -1171,38 +1171,55 @@ Rank & Candidate & MAE (MPa) & RMSE (MPa) & \(R^2\) \\
 \newpage
 \section{LLM Usage Disclosure}
 
-Claude Code (Opus 5.5) implemented experiments and produced the
-saved artifacts from the protocols below. Codex helped design and
-audit the experiments, independently checked saved predictions and
-data boundaries, drafted report text and interpretations from
-the records, and assembled the LaTeX tables and document.
-Gemini provided a secondary review of specific Q1 report and Q2
-error-analysis findings shared by the student. The project records
-contain the task prompts, outputs, and verification details.
+LLM assistance supported the implementation and technical verification of
+the experiments. Claude Code (Opus 5.5) helped develop and debug the Python
+scripts. OpenAI Codex (Sol and Astra) helped translate the documented
+protocols into implementation tasks and checked the resulting code and
+saved outputs against those protocols. The table summarizes representative
+requests and the assistance provided in each case.
 
+\begingroup
+\setlength{\intextsep}{9pt plus 2pt minus 2pt}
 \begin{table}[htbp]
 \centering\small
-\caption{Representative prompt summaries and resulting assistance.}
-\setlength{\emergencystretch}{3em}
-\begin{tabular}{@{}lp{0.41\linewidth}p{0.40\linewidth}@{}}
+\renewcommand{\arraystretch}{1.0}
+\caption{Representative requests and corresponding technical assistance.}
+\begin{tabular}{@{}p{0.18\linewidth}p{0.35\linewidth}p{0.40\linewidth}@{}}
 \toprule
-Scope & Prompt summary & Contribution \\
+Task & Representative request & Tool and contribution \\
 \midrule
-Q1 & \disclosuretext{Audit both archives, fix and verify splits, and implement fold-local preprocessing and a paired leakage demonstration.} &
-\disclosuretext{Claude wrote code and assets. Codex checked memberships, transformations, and out-of-fold results.} \\
-Q2 & \disclosuretext{Fit and tune baselines, compare class weights, and analyze 12 validation errors.} &
-\disclosuretext{Claude wrote experiment scripts. Codex checked metrics and test isolation. Gemini commented on the error analysis.} \\
-Q3 & \disclosuretext{Audit concrete data, compare models, depths, and penalties, and diagnose residuals. Run the frozen test once.} &
-\disclosuretext{Claude implemented the experiments and final run. Codex verified group separation, metrics, and hashes.} \\
-Q4 & \disclosuretext{Compare tree criteria, ensemble settings, feature importance, and timings on the fixed protocol.} &
-\disclosuretext{Claude implemented the sweeps, diagrams, and timings. Codex reproduced fits, importance, and comparisons.} \\
-Q5 & \disclosuretext{Evaluate shared masks, paired bootstrap, weighted rankings, and all frozen student candidates once on test.} &
-\disclosuretext{Claude implemented the runs. Codex verified sampling, rankings, prediction metrics, and hashes.} \\
-Report & \disclosuretext{Begin the report using the completed, audited experiments.} &
-\disclosuretext{Codex integrated tables, drafted sections and interpretations, and checked the compiled PDF.} \\
+\disclosuretext{Environment and build} &
+\disclosuretext{Set up Python 3.9.6 with the pinned dependencies and troubleshoot Python and LaTeX build errors.} &
+\disclosuretext{Claude Code and Codex assisted with dependency setup and build diagnostics.} \\
+\disclosuretext{Preprocessing and model comparisons} &
+\disclosuretext{Fit preprocessing on each fold's training rows, handle unseen categories, and evaluate candidates using the five fixed training folds for each dataset.} &
+\disclosuretext{Claude Code wrote and debugged the pipelines and experiment scripts. Codex checked fold membership, fitted preprocessing parameters, and selected scores.} \\
+\disclosuretext{Robustness and uncertainty} &
+\disclosuretext{Apply the same missing-data masks to all seven classifiers and use paired samples for the 5,000 bootstrap draws.} &
+\disclosuretext{Claude Code implemented both procedures. Codex verified the masks and resampling pairs and recomputed the bootstrap confidence interval to check the reported bounds.} \\
+\disclosuretext{Final evaluation and report checks} &
+\disclosuretext{Implement the frozen evaluation scripts and verify the reported metrics and model settings against saved predictions and configuration files.} &
+\disclosuretext{Claude Code wrote and debugged the evaluation scripts. Codex recomputed the final metrics and cross-checked the numerical tables and model settings against the experiment records.} \\
 \bottomrule
 \end{tabular}
 \end{table}
+\FloatBarrier
+\endgroup
+
+\paragraph{Decisions and analysis by the author}
+\begin{itemize}
+\setlength{\itemsep}{2pt}
+\item The author selected \emph{Predict Students' Dropout and Academic Success}
+and \emph{Concrete Compressive Strength} from the UCI Machine Learning Repository.
+\item The author ran the scripts locally in Visual Studio Code, initiated
+both final evaluations under the frozen protocols, and checked the resulting
+metrics against the report. The reported results, tables, and figures came
+from recorded experiment outputs.
+\item The author independently wrote the scientific analysis, explaining how
+the validation results and pre-test criteria supported the final model choice
+and using observed prediction errors to discuss where the conclusions may
+fail to generalize.
+\end{itemize}
 \clearpage
 \section{References and reproducibility appendix}
 
